@@ -319,9 +319,6 @@ h2 { font-size: clamp(2.35rem, 5vw, 4.2rem); font-weight: 790; }
 .site-header { background: #101017f5; border-color: var(--hairline); }
 .header-row { min-height: 66px; }
 .site-header .brand { gap: 9px; align-items: center; text-decoration: none; }
-.site-header .brand img { width: 39px; height: 39px; }
-.brand b { font: 700 italic 2.15rem/.9 var(--display); letter-spacing: -.045em; }
-.brand b span { color: #ffadd3; }
 .header-release { color: #fff4f5; border-color: var(--hairline); border-radius: 30px; padding: 6px 16px; }
 .platform-mark { width: 13px; height: 13px; background: linear-gradient(90deg,transparent 45%,#101017 45% 55%,transparent 55%),linear-gradient(0deg,transparent 45%,#101017 45% 55%,transparent 55%),#ffc6d7; }
 .cover { isolation: isolate; position: relative; overflow: hidden; background: #12101b; }
@@ -387,8 +384,6 @@ h2 { font-size:clamp(2.8rem,5.2vw,5rem); line-height:.99; letter-spacing:-.026em
 }
 @media (max-width:680px) {
   .header-row { min-height:0; }
-  .site-header .brand img { width:31px; height:31px; }
-  .site-header .brand b { font-size:1.8rem; }
   .cover-inner { min-height:0; padding-top:clamp(190px,56vw,330px); padding-bottom:30px; }
   .cover-art { width:100%; height:clamp(260px,90vw,590px); object-position:65% 23%; }
   .cover-shade { background:linear-gradient(0deg,#12101b 0%,#12101b 42%,#12101bef 51%,#12101b5c 71%,transparent 87%); }
