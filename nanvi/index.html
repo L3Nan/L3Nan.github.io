@@ -13,7 +13,7 @@
   <link rel="canonical" href="https://l3nan.github.io/nanvi/">
   <link rel="icon" href="./assets/icone-nanvi.ico" sizes="16x16 32x32 48x48 64x64" type="image/x-icon">
   <link rel="stylesheet" href="./site.css?v=3">
-  <script src="./site.js?v=3" defer></script>
+  <script src="./site.js?v=4" defer></script>
 </head>
 <body id="topo">
   <a class="skip" href="#principal">Pular para o conteúdo</a>
@@ -79,6 +79,10 @@
                 <summary><strong>Veículo compartilhado</strong><span>Concluída</span></summary>
                 <p><strong>Passou em três cenários simulados.</strong> Motorista e passageiro dividiram o carro, transferiram a direção e recuperaram a posição após atraso e perda de mensagens. O assento foi liberado na queda do motorista.</p>
               </details>
+              <details data-state="ongoing" open>
+                <summary><strong>Repetição da bateria local</strong><span>Em andamento</span></summary>
+                <p><strong>Primeira rodada aprovada.</strong> Passaram 76 testes Rust e 37 de interface com o jogo fechado. A sala chegou a 2/2 e os três cenários de atraso e perda de mensagens terminaram com erro zero de posição e direção. Falta repetir a bateria em outra máquina com a mesma versão.</p>
+              </details>
               <details data-state="ongoing">
                 <summary><strong>Avatares e veículos no jogo</strong><span>Em andamento</span></summary>
                 <p><strong>Teste em preparação.</strong> A ponte com o jogo precisa criar, atualizar e remover os avatares e veículos remotos a partir dos estados recebidos na sessão.</p>
@@ -107,13 +111,17 @@
                 <summary><strong>Validação dos módulos</strong><span>Concluída</span></summary>
                 <p><strong>Passou em teste isolado.</strong> O núcleo recusou módulos com versão incompatível, arquivo alterado ou formato inválido.</p>
               </details>
-              <details data-state="ongoing">
-                <summary><strong>Preparação da sessão</strong><span>Em andamento</span></summary>
-                <p><strong>Testes isolados passaram.</strong> A preparação instala e remove os arquivos gerenciados pelo NanVI e preserva os mods do usuário. Falta confirmar esse fluxo na abertura normal pelo launcher.</p>
+              <details data-state="done">
+                <summary><strong>Preparação e limpeza da sessão</strong><span>Concluída</span></summary>
+                <p><strong>Passou no launcher com o jogo fechado.</strong> Ao entrar, o NanVI preparou os arquivos da sessão. Ao sair, limpou os arquivos gerenciados e preservou os mods do jogador.</p>
+              </details>
+              <details data-state="done">
+                <summary><strong>Recarga e isolamento de módulos</strong><span>Concluída</span></summary>
+                <p><strong>Passou em teste isolado.</strong> Um módulo travado foi isolado enquanto outro seguiu funcionando. A recarga também recusou um arquivo com verificação de integridade inválida.</p>
               </details>
               <details data-state="pending">
                 <summary><strong>Execução no motor</strong><span>Pendente</span></summary>
-                <p><strong>Teste integrado pendente.</strong> Verificar se o motor inicia, atualiza e encerra o módulo durante a sessão e se o launcher limpa os arquivos ao sair.</p>
+                <p><strong>Teste integrado pendente.</strong> Verificar se o LARP 1.2.0 inicia, atualiza e encerra o módulo durante uma sessão dentro do jogo.</p>
               </details>
             </div>
           </article>
@@ -144,7 +152,7 @@
             </details>
             <details id="etapa-loader" name="etapas">
               <summary><span class="stage-label"><span class="stage-dot living" aria-hidden="true"></span><span>NanVI Mod Loader</span></span><span class="stage-state living-text">Em integração</span></summary>
-              <div class="stage-detail"><p>Estamos integrando o carregador próprio de módulos. Ele prepara os componentes de cada sessão e cuida de iniciar, acompanhar e encerrar a conexão com o jogo.</p><p><strong>Próxima prova</strong> Confirmar o ciclo completo do módulo em um ambiente de teste.</p></div>
+              <div class="stage-detail"><p>O launcher já prepara e limpa os arquivos dos módulos ao entrar e sair da sala em testes locais. O catálogo reconhece os pacotes Windows do LARP 1.2.0 para NVIDIA e AMD.</p><p><strong>Próxima prova</strong> Confirmar o ciclo completo do módulo dentro do motor durante uma partida.</p></div>
             </details>
             <details id="etapa-multi" name="etapas" open>
               <summary><span class="stage-label"><span class="stage-dot living" aria-hidden="true"></span><span>mult-nanVi</span></span><span class="stage-state living-text">Em desenvolvimento</span></summary>

@@ -30,7 +30,7 @@ const agents = {
       {
         label: 'Como funciona o Mod Loader?',
         terms: ['mod loader', 'modloader', 'loader', 'carregador', 'modulo', 'modulos', 'dll'],
-        answer: 'O NanVI Mod Loader é o carregador próprio que estamos integrando. Ele prepara os módulos de cada sessão e coordena a inicialização, a execução e a limpeza da integração com o jogo.',
+        answer: 'O NanVI Mod Loader já prepara e limpa os arquivos da sessão em testes com o launcher e o jogo fechado. A execução dos módulos dentro do motor segue em validação.',
         link: ['Ver a etapa do Mod Loader', '#etapa-loader'],
       },
       {
