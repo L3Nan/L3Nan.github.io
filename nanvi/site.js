@@ -223,3 +223,79 @@ for (const filter of progressFilters) {
   });
 }
 progressToolbar.hidden = false;
+
+const opening = document.querySelector('#startup');
+const replay = document.querySelector('#replay');
+const pageContent = document.querySelector('#page');
+const skipOpening = document.querySelector('#skip-opening');
+const motion = matchMedia('(prefers-reduced-motion: reduce)');
+const coverArt = document.querySelector('.cover-art');
+const openingSprite = new Image();
+openingSprite.src = './assets/nanvi-opening.png';
+let closeOpening = null;
+
+function playOpening(manual) {
+  if (closeOpening || (!manual && motion.matches)) return;
+  const controller = new AbortController();
+  const options = { signal: controller.signal };
+  const returnFocus = manual ? replay : document.querySelector('#principal');
+  opening.classList.remove('playing', 'fallback');
+  coverArt.classList.remove('arrive');
+  opening.hidden = false;
+  pageContent.inert = true;
+  skipOpening.focus({ preventScroll: true });
+  let fallbackTimer;
+  let finishTimer;
+
+  function finish() {
+    if (controller.signal.aborted) return;
+    controller.abort();
+    clearTimeout(fallbackTimer);
+    clearTimeout(finishTimer);
+    opening.hidden = true;
+    pageContent.inert = false;
+    returnFocus.focus({ preventScroll: true });
+    coverArt.classList.add('arrive');
+    closeOpening = null;
+  }
+  closeOpening = finish;
+  function start(fallback) {
+    if (controller.signal.aborted || opening.classList.contains('playing')) return;
+    clearTimeout(fallbackTimer);
+    opening.classList.toggle('fallback', fallback);
+    opening.classList.add('playing');
+    finishTimer = setTimeout(finish, 1900);
+  }
+  skipOpening.addEventListener('click', finish, options);
+  window.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') { event.preventDefault(); finish(); }
+    if (event.key === 'Tab') { event.preventDefault(); skipOpening.focus(); }
+  }, options);
+  motion.addEventListener('change', (event) => { if (event.matches) finish(); }, options);
+  opening.addEventListener('animationend', (event) => {
+    if (event.target === opening && event.animationName === 'boot-finish') finish();
+  }, options);
+  fallbackTimer = setTimeout(() => start(true), 240);
+  openingSprite.decode().then(() => start(false), () => start(true));
+}
+
+replay.hidden = false;
+replay.addEventListener('click', () => playOpening(true));
+let firstVisit = true;
+try {
+  firstVisit = !sessionStorage.getItem('nanvi-opening-seen');
+  sessionStorage.setItem('nanvi-opening-seen', '1');
+} catch { /* Private browsing may disable session storage. */ }
+if (firstVisit && !location.hash) playOpening(false);
+
+if (!motion.matches && 'IntersectionObserver' in window) {
+  const observer = new IntersectionObserver((entries) => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      entry.target.classList.add('in-view');
+      observer.unobserve(entry.target);
+    }
+  }, { threshold: .08 });
+  document.querySelectorAll('.section-heading,.progress-track,.component,.release-panel')
+    .forEach((element) => observer.observe(element));
+}
