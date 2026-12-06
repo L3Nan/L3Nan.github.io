@@ -91,8 +91,7 @@
   gap: 13px;
   opacity: 0;
 }
-.boot-signature strong { font-size: 1.05rem; letter-spacing: .22em; }
-.boot-signature strong span { color: #ff9cd7; }
+.boot-signature img { width: clamp(82px, 22vw, 132px); height: auto; }
 .boot-rule {
   width: 76px;
   height: 1px;
