@@ -11,9 +11,9 @@
   <meta property="og:image" content="https://l3nan.github.io/nanvi/assets/coastal-dusk.webp">
   <title>NanVI · O online em desenvolvimento</title>
   <link rel="canonical" href="https://l3nan.github.io/nanvi/">
-  <link rel="icon" href="./assets/nanvi.webp" type="image/webp">
-  <link rel="stylesheet" href="./site.css?v=2">
-  <script src="./site.js?v=2" defer></script>
+  <link rel="icon" href="./assets/icone-nanvi.ico" sizes="16x16 32x32 48x48 64x64" type="image/x-icon">
+  <link rel="stylesheet" href="./site.css?v=3">
+  <script src="./site.js?v=3" defer></script>
 </head>
 <body id="topo">
   <a class="skip" href="#principal">Pular para o conteúdo</a>
@@ -21,7 +21,7 @@
     <div class="shell header-row">
       <a class="brand" href="#topo" aria-label="NanVI, início"><img src="./assets/nanvi.webp" width="185" height="82" alt="NanVI"></a>
       <nav aria-label="Navegação principal">
-        <a href="#desenvolvimento">Etapas</a>
+        <a href="#progresso">Progresso</a>
         <a href="#projeto">O projeto</a>
         <a href="#agentes">Agentes</a>
       </nav>
@@ -36,7 +36,7 @@
         <h1 id="hero-title">O online<br>do <span>NanVI.</span></h1>
         <p class="hero-summary">Estamos criando o <strong>mult-nanVi</strong>, nosso multiplayer para GTA VI, e o <strong>NanVI Mod Loader</strong>, que conecta essa integração ao jogo.</p>
         <div class="actions">
-          <a class="button button-primary" href="#desenvolvimento">Ver etapas do projeto</a>
+          <a class="button button-primary" href="#progresso">Ver progresso do projeto</a>
           <a class="button button-secondary" href="#agentes">Perguntar aos agentes</a>
         </div>
         <p class="hero-platform">Windows <span>·</span> Lançamento em breve</p>
@@ -45,6 +45,81 @@
         <img src="./assets/coastal-dusk.webp" width="1536" height="1024" alt="" fetchpriority="high">
         <figcaption>Arte conceitual</figcaption>
       </figure>
+    </section>
+
+    <section class="progress-section" id="progresso" aria-labelledby="progress-title">
+      <div class="shell section">
+        <div class="section-heading">
+          <h2 id="progress-title">Painel de progresso.</h2>
+          <p>Acompanhe os marcos do multiplayer e do carregador próprio. Abra cada etapa para ver o teste e o resultado.</p>
+        </div>
+        <div class="progress-toolbar" role="group" aria-label="Filtrar etapas por status" hidden>
+          <button type="button" data-filter="all" aria-pressed="true">Todas</button>
+          <button type="button" data-filter="done" aria-pressed="false">Concluídas</button>
+          <button type="button" data-filter="ongoing" aria-pressed="false">Em andamento</button>
+          <button type="button" data-filter="pending" aria-pressed="false">Pendentes</button>
+          <p class="sr-only" role="status" data-filter-result></p>
+        </div>
+        <div class="progress-grid">
+          <article class="progress-track" aria-labelledby="track-online">
+            <header class="progress-track-head">
+              <h3 id="track-online">mult-nanVi</h3>
+              <p>Salas, jogadores e veículos</p>
+              <div class="progress-overview" hidden>
+                <div class="progress-segments" aria-hidden="true"></div>
+                <p class="progress-totals"></p>
+              </div>
+            </header>
+            <div class="progress-milestones">
+              <details data-state="done" open>
+                <summary><strong>Sala e reconexão</strong><span>Concluída</span></summary>
+                <p><strong>Passou em simulação.</strong> Dois clientes ocuparam a mesma sala (2/2), trocaram mensagens e reconectaram sem duplicar o jogador.</p>
+              </details>
+              <details data-state="done">
+                <summary><strong>Veículo compartilhado</strong><span>Concluída</span></summary>
+                <p><strong>Passou em três cenários simulados.</strong> Motorista e passageiro dividiram o carro, transferiram a direção e recuperaram a posição após atraso e perda de mensagens. O assento foi liberado na queda do motorista.</p>
+              </details>
+              <details data-state="ongoing">
+                <summary><strong>Avatares e veículos no jogo</strong><span>Em andamento</span></summary>
+                <p><strong>Teste em preparação.</strong> A ponte com o jogo precisa criar, atualizar e remover os avatares e veículos remotos a partir dos estados recebidos na sessão.</p>
+              </details>
+              <details data-state="pending">
+                <summary><strong>Partida em dois PCs</strong><span>Pendente</span></summary>
+                <p><strong>Teste pendente.</strong> Confirmar a conexão entre os PCs, a presença dos dois avatares, o mesmo carro em movimento, a troca de motorista e a volta à sessão. Repetir com anfitrião e convidado invertidos.</p>
+              </details>
+            </div>
+          </article>
+          <article class="progress-track" aria-labelledby="track-loader">
+            <header class="progress-track-head">
+              <h3 id="track-loader">NanVI Mod Loader</h3>
+              <p>Carregamento e execução de módulos</p>
+              <div class="progress-overview" hidden>
+                <div class="progress-segments" aria-hidden="true"></div>
+                <p class="progress-totals"></p>
+              </div>
+            </header>
+            <div class="progress-milestones">
+              <details data-state="done" open>
+                <summary><strong>Ciclo de vida do núcleo</strong><span>Concluída</span></summary>
+                <p><strong>Passou em teste isolado.</strong> Um módulo de teste iniciou, recebeu atualizações e encerrou. O teste também verificou a ordem de inicialização e encerramento.</p>
+              </details>
+              <details data-state="done">
+                <summary><strong>Validação dos módulos</strong><span>Concluída</span></summary>
+                <p><strong>Passou em teste isolado.</strong> O núcleo recusou módulos com versão incompatível, arquivo alterado ou formato inválido.</p>
+              </details>
+              <details data-state="ongoing">
+                <summary><strong>Preparação da sessão</strong><span>Em andamento</span></summary>
+                <p><strong>Testes isolados passaram.</strong> A preparação instala e remove os arquivos gerenciados pelo NanVI e preserva os mods do usuário. Falta confirmar esse fluxo na abertura normal pelo launcher.</p>
+              </details>
+              <details data-state="pending">
+                <summary><strong>Execução no motor</strong><span>Pendente</span></summary>
+                <p><strong>Teste integrado pendente.</strong> Verificar se o motor inicia, atualiza e encerra o módulo durante a sessão e se o launcher limpa os arquivos ao sair.</p>
+              </details>
+            </div>
+          </article>
+        </div>
+        <a class="progress-roadmap-link" href="#desenvolvimento">Ver a sequência até o lançamento <span aria-hidden="true">↓</span></a>
+      </div>
     </section>
 
     <section class="roadmap-section" id="desenvolvimento" aria-labelledby="roadmap-title">

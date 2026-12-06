@@ -65,8 +65,8 @@ const agents = {
       {
         label: 'Onde acompanho as próximas etapas?',
         terms: ['etapa', 'etapas', 'progresso', 'roadmap', 'andamento', 'cronograma'],
-        answer: 'Na seção Etapas, a página indica o que foi validado em simulação, o que está em integração e quais provas vêm antes da liberação.',
-        link: ['Abrir as etapas do projeto', '#desenvolvimento'],
+        answer: 'O painel de progresso mostra os marcos do mult-nanVi e do Mod Loader. Abra uma etapa para conferir o resultado do teste ou a verificação que ainda falta.',
+        link: ['Abrir o painel de progresso', '#progresso'],
       },
     ],
   },
@@ -179,3 +179,47 @@ markOpenStage();
 
 selectAgent(activeAgent);
 form.hidden = false;
+
+const progressToolbar = document.querySelector('.progress-toolbar');
+const progressFilters = [...progressToolbar.querySelectorAll('[data-filter]')];
+const milestones = [...document.querySelectorAll('.progress-milestones details')];
+
+for (const track of document.querySelectorAll('.progress-track')) {
+  const trackMilestones = [...track.querySelectorAll('details[data-state]')];
+  const segments = track.querySelector('.progress-segments');
+  for (const milestone of trackMilestones) {
+    const segment = document.createElement('span');
+    segment.dataset.state = milestone.dataset.state;
+    segments.append(segment);
+  }
+
+  const totals = track.querySelector('.progress-totals');
+  const singularLabels = { done: 'concluída', ongoing: 'em andamento', pending: 'pendente' };
+  for (const filter of progressFilters.slice(1)) {
+    const state = filter.dataset.filter;
+    const count = trackMilestones.filter((milestone) => milestone.dataset.state === state).length;
+    const total = document.createElement('span');
+    total.dataset.state = state;
+    const number = document.createElement('strong');
+    number.textContent = count;
+    total.append(number, ' ' + (count === 1 ? singularLabels[state] : filter.textContent.toLowerCase()));
+    totals.append(total);
+  }
+  track.querySelector('.progress-overview').hidden = false;
+}
+
+for (const filter of progressFilters) {
+  filter.addEventListener('click', () => {
+    const state = filter.dataset.filter;
+    for (const button of progressFilters) {
+      button.setAttribute('aria-pressed', String(button === filter));
+    }
+    let visible = 0;
+    for (const milestone of milestones) {
+      milestone.hidden = state !== 'all' && milestone.dataset.state !== state;
+      if (!milestone.hidden) visible += 1;
+    }
+    progressToolbar.querySelector('[data-filter-result]').textContent = visible + ' etapas exibidas.';
+  });
+}
+progressToolbar.hidden = false;
