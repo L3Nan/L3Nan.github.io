@@ -281,12 +281,7 @@ function playOpening(manual) {
 
 replay.hidden = false;
 replay.addEventListener('click', () => playOpening(true));
-let firstVisit = true;
-try {
-  firstVisit = !sessionStorage.getItem('nanvi-opening-seen');
-  sessionStorage.setItem('nanvi-opening-seen', '1');
-} catch { /* Private browsing may disable session storage. */ }
-if (firstVisit && !location.hash) playOpening(false);
+if (!location.hash) playOpening(false);
 
 if (!motion.matches && 'IntersectionObserver' in window) {
   const observer = new IntersectionObserver((entries) => {
