@@ -3,17 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#100a17">
-  <meta name="description" content="Conheça o NanVI, launcher Windows para sessões multiplayer. Veja o estado do projeto, converse com os agentes guias e acesse os downloads.">
-  <meta property="og:title" content="NanVI · Launcher e multiplayer">
-  <meta property="og:description" content="O launcher, o piloto online e o desenvolvimento do mult-nanVi.">
+  <meta name="theme-color" content="#0e0b12">
+  <meta name="description" content="Acompanhe o desenvolvimento do mult-nanVi, do NanVI Mod Loader e do launcher para Windows.">
+  <meta property="og:title" content="NanVI · O online em desenvolvimento">
+  <meta property="og:description" content="Os marcos de desenvolvimento do multiplayer próprio do NanVI.">
   <meta property="og:url" content="https://l3nan.github.io/nanvi/">
-  <meta property="og:image" content="https://l3nan.github.io/nanvi/assets/skyline.webp">
-  <title>NanVI · Launcher e multiplayer</title>
+  <meta property="og:image" content="https://l3nan.github.io/nanvi/assets/coastal-dusk.webp">
+  <title>NanVI · O online em desenvolvimento</title>
   <link rel="canonical" href="https://l3nan.github.io/nanvi/">
   <link rel="icon" href="./assets/nanvi.webp" type="image/webp">
-  <link rel="stylesheet" href="./site.css">
-  <script src="./site.js" defer></script>
+  <link rel="stylesheet" href="./site.css?v=2">
+  <script src="./site.js?v=2" defer></script>
 </head>
 <body id="topo">
   <a class="skip" href="#principal">Pular para o conteúdo</a>
@@ -21,55 +21,95 @@
     <div class="shell header-row">
       <a class="brand" href="#topo" aria-label="NanVI, início"><img src="./assets/nanvi.webp" width="185" height="82" alt="NanVI"></a>
       <nav aria-label="Navegação principal">
+        <a href="#desenvolvimento">Etapas</a>
         <a href="#projeto">O projeto</a>
         <a href="#agentes">Agentes</a>
-        <a href="#desenvolvimento">Desenvolvimento</a>
       </nav>
-      <a class="button button-outline header-download" href="#downloads">Downloads</a>
+      <a class="header-release" href="#lancamento">Versão Windows <span class="indicator" aria-hidden="true"></span></a>
     </div>
   </header>
 
   <main id="principal">
-    <section class="hero" aria-labelledby="hero-title">
-      <img class="hero-image" src="./assets/skyline.webp" width="1760" height="587" alt="" fetchpriority="high">
-      <div class="shell hero-content">
-        <p class="eyebrow"><span class="status-dot"></span> NanVI para Windows</p>
-        <h1 id="hero-title">Seu launcher<br><span>multiplayer.</span></h1>
-        <p class="hero-summary">Crie sessões, convide amigos e acompanhe o desenvolvimento do mult-nanVi, a integração multiplayer própria para GTA VI.</p>
+    <section class="shell hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="project-status"><span class="indicator" aria-hidden="true"></span> Em desenvolvimento</p>
+        <h1 id="hero-title">O online<br>do <span>NanVI.</span></h1>
+        <p class="hero-summary">Estamos criando o <strong>mult-nanVi</strong>, nosso multiplayer para GTA VI, e o <strong>NanVI Mod Loader</strong>, que conecta essa integração ao jogo.</p>
         <div class="actions">
-          <a class="button button-primary" href="#downloads">Baixar o launcher</a>
-          <a class="button button-glass" href="#agentes">Perguntar aos agentes</a>
+          <a class="button button-primary" href="#desenvolvimento">Ver etapas do projeto</a>
+          <a class="button button-secondary" href="#agentes">Perguntar aos agentes</a>
+        </div>
+        <p class="hero-platform">Windows <span>·</span> Lançamento em breve</p>
+      </div>
+      <figure class="hero-visual">
+        <img src="./assets/coastal-dusk.webp" width="1536" height="1024" alt="" fetchpriority="high">
+        <figcaption>Arte conceitual</figcaption>
+      </figure>
+    </section>
+
+    <section class="roadmap-section" id="desenvolvimento" aria-labelledby="roadmap-title">
+      <div class="shell section">
+        <div class="section-heading">
+          <p class="eyebrow">Desenvolvimento</p>
+          <h2 id="roadmap-title">Etapas até o online.</h2>
+          <p>Veja o que já passou na simulação, o que estamos integrando e o que precisa ser comprovado antes da liberação.</p>
+        </div>
+        <div class="roadmap">
+          <ol class="stage-rail" aria-label="Ir para uma etapa">
+            <li><a href="#etapa-base" class="rail-step validated"><span>Validação interna</span><strong>Salas</strong></a></li>
+            <li><a href="#etapa-loader" class="rail-step ongoing"><span>Em integração</span><strong>Mod Loader</strong></a></li>
+            <li><a href="#etapa-multi" class="rail-step ongoing"><span>Em desenvolvimento</span><strong>mult-nanVi</strong></a></li>
+            <li><a href="#etapa-pcs" class="rail-step next"><span>Próxima etapa</span><strong>Dois PCs</strong></a></li>
+            <li><a href="#etapa-windows" class="rail-step next"><span>Em breve</span><strong>Windows</strong></a></li>
+          </ol>
+          <div class="stage-list">
+            <details id="etapa-base" name="etapas">
+              <summary><span class="stage-label"><span class="stage-dot done" aria-hidden="true"></span><span>Sessões e simulação</span></span><span class="stage-state done-text">Validação interna</span></summary>
+              <div class="stage-detail"><p>Dois clientes de teste entram na mesma sala, trocam mensagens e reconectam. A simulação também verifica assentos e troca de motorista com atraso e perda de mensagens.</p><p><strong>Evidência</strong> Sala 2/2 e veículos simulados passaram com o jogo fechado.</p></div>
+            </details>
+            <details id="etapa-loader" name="etapas">
+              <summary><span class="stage-label"><span class="stage-dot living" aria-hidden="true"></span><span>NanVI Mod Loader</span></span><span class="stage-state living-text">Em integração</span></summary>
+              <div class="stage-detail"><p>Estamos integrando o carregador próprio de módulos. Ele prepara os componentes de cada sessão e cuida de iniciar, acompanhar e encerrar a conexão com o jogo.</p><p><strong>Próxima prova</strong> Confirmar o ciclo completo do módulo em um ambiente de teste.</p></div>
+            </details>
+            <details id="etapa-multi" name="etapas" open>
+              <summary><span class="stage-label"><span class="stage-dot living" aria-hidden="true"></span><span>mult-nanVi</span></span><span class="stage-state living-text">Em desenvolvimento</span></summary>
+              <div class="stage-detail"><p>É o multiplayer próprio do NanVI. A primeira entrega precisa fazer os jogadores se enxergarem, andarem juntos, entrarem no mesmo carro e voltarem à sessão após uma queda.</p><p><strong>Próxima prova</strong> Aplicar dentro do jogo o estado que já conseguimos sincronizar no simulador.</p></div>
+            </details>
+            <details id="etapa-pcs" name="etapas">
+              <summary><span class="stage-label"><span class="stage-dot waiting" aria-hidden="true"></span><span>Validação em dois PCs</span></span><span class="stage-state next-text">Próxima etapa</span></summary>
+              <div class="stage-detail"><p>A equipe repete primeiro os testes com o jogo fechado. Com a integração aprovada, anfitrião e convidado verificam presença, movimento e veículos dentro do jogo e depois invertem os papéis.</p></div>
+            </details>
+            <details id="etapa-windows" name="etapas">
+              <summary><span class="stage-label"><span class="stage-dot waiting" aria-hidden="true"></span><span>Liberação para Windows</span></span><span class="stage-state next-text">Em breve</span></summary>
+              <div class="stage-detail"><p>A versão pública vem após os testes da integração e da primeira sessão entre dois computadores. O resultado dessas rodadas orienta a liberação.</p><p><a href="#lancamento">Ver o status da versão Windows</a></p></div>
+            </details>
+          </div>
         </div>
       </div>
-      <div class="shell hero-note"><span>Launcher disponível</span><span>Multiplayer em validação</span></div>
     </section>
 
     <section class="shell section project" id="projeto" aria-labelledby="project-title">
-      <div class="project-copy">
+      <div class="section-heading">
         <p class="eyebrow">O projeto</p>
-        <h2 id="project-title">Do convite<br>à sessão.</h2>
-        <p>O NanVI reúne catálogo de cidades, preparação do jogo, salas, convites e diagnóstico da conexão numa interface em português.</p>
-        <ul class="feature-list">
-          <li><span class="feature-icon" aria-hidden="true">◈</span><div><strong>Launcher</strong><p>Busca de cidades, favoritos, histórico e atualizações pelo app.</p></div></li>
-          <li><span class="feature-icon" aria-hidden="true">◎</span><div><strong>Servidor de sessões</strong><p>Entrada por convite, chat e reconexão na mesma vaga.</p></div></li>
-          <li><span class="feature-icon" aria-hidden="true">∿</span><div><strong>Integração com o jogo</strong><p>LARP para jogar solo, Blacksi Port no piloto via Radmin e mult-nanVi em desenvolvimento.</p></div></li>
-        </ul>
+        <h2 id="project-title">Como as peças se conectam.</h2>
+        <p>O launcher organiza a sessão. O Mod Loader prepara a integração. O mult-nanVi mantém jogadores e veículos sincronizados.</p>
       </div>
-      <div class="session-preview" aria-label="Exemplo ilustrativo de uma sala de simulação">
-        <div class="session-head">
-          <span>Online <span aria-hidden="true">/</span> <strong>Sessão</strong></span>
-          <span class="session-mode"><span class="status-dot"></span> Simulação</span>
-        </div>
-        <div class="session-picture">
-          <img src="./assets/orla.webp" width="1536" height="1024" alt="" loading="lazy">
-          <div class="session-name"><span>Sala privada</span><strong>Orla NanVI</strong></div>
-        </div>
-        <div class="session-people">
-          <div><span class="session-avatar host" aria-hidden="true">A</span><span><strong>Anfitrião</strong><small>Na sessão</small></span></div>
-          <div><span class="session-avatar guest" aria-hidden="true">C</span><span><strong>Convidado</strong><small>Na sessão</small></span></div>
-          <strong class="session-slot">2/2</strong>
-        </div>
-        <p class="session-caption">Exemplo de sala com avatares simulados</p>
+      <div class="project-grid">
+        <article class="component">
+          <span class="component-icon launcher-icon" aria-hidden="true"></span>
+          <h3>Launcher</h3>
+          <p>Ponto de entrada para criar salas, enviar convites e acompanhar a conexão dos participantes.</p>
+        </article>
+        <article class="component">
+          <span class="component-icon loader-icon" aria-hidden="true"></span>
+          <h3>NanVI Mod Loader</h3>
+          <p>Carrega os módulos da sessão e prepara a comunicação entre o launcher e o jogo.</p>
+        </article>
+        <article class="component">
+          <span class="component-icon online-icon" aria-hidden="true"></span>
+          <h3>mult-nanVi</h3>
+          <p>Controla presença, movimento, veículos e reconexão no multiplayer próprio.</p>
+        </article>
       </div>
     </section>
 
@@ -78,73 +118,52 @@
         <div class="section-heading">
           <p class="eyebrow">Agentes guias</p>
           <h2 id="guide-title">Pergunte sobre o NanVI.</h2>
-          <p>Escolha uma pergunta ou escreva a sua. As respostas são guiadas pela documentação do projeto.</p>
+          <p>Escolha uma pergunta ou escreva a sua. Os guias respondem com base no roteiro do projeto.</p>
         </div>
         <div class="guide" data-guide>
           <div class="guide-list" aria-label="Escolher agente">
-            <button type="button" data-agent="launcher" aria-pressed="true">
-              <span class="agent-mark launcher-mark" aria-hidden="true">L</span>
-              <span><strong>Agente Launcher</strong><small>Instalação e preparação</small></span>
+            <button type="button" data-agent="online" aria-pressed="true">
+              <span class="agent-mark online-mark" aria-hidden="true">M</span>
+              <span><strong>Multiplayer</strong><small>O que é o mult-nanVi</small></span>
             </button>
-            <button type="button" data-agent="online" aria-pressed="false">
-              <span class="agent-mark online-mark" aria-hidden="true">O</span>
-              <span><strong>Agente Online</strong><small>Salas e multiplayer</small></span>
+            <button type="button" data-agent="loader" aria-pressed="false">
+              <span class="agent-mark loader-mark" aria-hidden="true">L</span>
+              <span><strong>Mod Loader</strong><small>Integração com o jogo</small></span>
             </button>
-            <button type="button" data-agent="dev" aria-pressed="false">
-              <span class="agent-mark dev-mark" aria-hidden="true">D</span>
-              <span><strong>Agente Desenvolvimento</strong><small>mult-nanVi e próximos testes</small></span>
+            <button type="button" data-agent="release" aria-pressed="false">
+              <span class="agent-mark release-mark" aria-hidden="true">W</span>
+              <span><strong>Lançamento</strong><small>Testes e versão Windows</small></span>
             </button>
           </div>
           <div class="guide-conversation">
             <div class="guide-answer" aria-live="polite" aria-atomic="true">
-              <span class="answer-speaker" id="guide-speaker">Agente Launcher</span>
-              <h3 id="guide-topic">O que é o NanVI?</h3>
-              <p id="guide-response">O NanVI é um launcher Windows para organizar cidades, sessões e convites. Ele também centraliza a preparação do jogo e as atualizações do próprio launcher.</p>
-              <a id="guide-link" href="#projeto">Ver o projeto</a>
+              <span class="answer-speaker" id="guide-speaker">Agente Multiplayer</span>
+              <h3 id="guide-topic">O que é o mult-nanVi?</h3>
+              <p id="guide-response">É o multiplayer próprio do NanVI em desenvolvimento. A primeira meta é uma sessão em que dois jogadores se vejam, andem juntos e possam compartilhar um veículo.</p>
+              <a id="guide-link" href="#etapa-multi">Ver o marco do multiplayer</a>
             </div>
             <div class="guide-suggestions" id="guide-suggestions" aria-label="Perguntas sugeridas"></div>
             <form class="guide-form" id="guide-form" hidden>
               <label class="sr-only" for="guide-input">Sua pergunta sobre o NanVI</label>
-              <input id="guide-input" type="text" maxlength="200" placeholder="Ex.: posso testar com um amigo?" required>
+              <input id="guide-input" type="text" maxlength="200" placeholder="Ex.: como funciona o Mod Loader?" required>
               <button class="button button-primary" type="submit">Perguntar</button>
             </form>
-            <noscript><p>Ative o JavaScript para conversar com os agentes. As etapas do projeto estão logo abaixo.</p></noscript>
+            <noscript><p>Ative o JavaScript para perguntar aos agentes. O roteiro está disponível na seção Etapas.</p></noscript>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="shell section roadmap" id="desenvolvimento" aria-labelledby="roadmap-title">
-      <div class="section-heading">
-        <p class="eyebrow">Desenvolvimento</p>
-        <h2 id="roadmap-title">Onde estamos.</h2>
-        <p>O progresso acompanha o que foi observado no launcher, na rede e dentro do jogo.</p>
-      </div>
-      <ol class="roadmap-list">
-        <li><span class="roadmap-dot ready" aria-hidden="true"></span><div><h3>Launcher e salas NanVI</h3><p>Instalador Windows, atualização pelo app e entrada em sala 2/2 com chat e reconexão testados.</p></div><span class="state state-ready">Disponível</span></li>
-        <li><span class="roadmap-dot testing" aria-hidden="true"></span><div><h3>Piloto Blacksi Port</h3><p>UDP confirmado em teste local. A presença visual e o movimento nos dois lados ainda aguardam confirmação em dois PCs.</p></div><span class="state state-testing">Em validação</span></li>
-        <li><span class="roadmap-dot building" aria-hidden="true"></span><div><h3>mult-nanVi</h3><p>Veículos, assentos e troca de motorista testados em simulação. A próxima entrega é ligar esses estados ao jogo pelo adaptador do LARP.</p></div><span class="state state-building">Em desenvolvimento</span></li>
-        <li><span class="roadmap-dot future" aria-hidden="true"></span><div><h3>Roleplay de cidades</h3><p>Personagens e economia persistentes fazem parte do roteiro, após a validação do multiplayer básico.</p></div><span class="state state-future">Planejado</span></li>
-      </ol>
-    </section>
-
-    <section class="shell section download-section" id="downloads" aria-labelledby="download-title">
-      <div class="download-panel">
+    <section class="shell section release-section" id="lancamento" aria-labelledby="release-title">
+      <div class="release-panel">
         <div>
-          <p class="eyebrow">Download público</p>
-          <h2 id="download-title">Instale o NanVI.</h2>
-          <p>Instalador para Windows x64. Use a aba <strong>Downloads</strong> do launcher para receber as próximas versões.</p>
-          <a class="button button-primary" id="download-button" href="https://github.com/L3Nan/NanVI-Downloads/releases/latest">Ver instalador</a>
-          <p class="download-version" id="download-version"></p>
+          <p class="eyebrow">Versão Windows</p>
+          <h2 id="release-title">Em breve liberaremos para vocês.</h2>
+          <p>O NanVI está em desenvolvimento. Vamos liberar a versão pública para Windows após validar a integração e o multiplayer em dois PCs.</p>
         </div>
-        <div class="download-details">
-          <h3>Primeiros passos</h3>
-          <ol>
-            <li>Instale o launcher e abra o NanVI.</li>
-            <li>Para o modo solo, escolha a variante do LARP para sua GPU.</li>
-            <li>Para participar do piloto, configure sua instalação do jogo e siga o painel Online.</li>
-          </ol>
-          <a href="https://github.com/L3Nan/NanVI-Downloads/releases/latest">Versões e notas no GitHub</a>
+        <div class="release-action">
+          <button class="button button-unavailable" type="button" disabled aria-describedby="release-state">Baixar para Windows</button>
+          <p id="release-state"><span class="indicator" aria-hidden="true"></span> Em desenvolvimento</p>
         </div>
       </div>
     </section>
@@ -153,7 +172,7 @@
   <footer class="shell site-footer">
     <a class="brand" href="#topo" aria-label="Voltar ao início do NanVI"><img src="./assets/nanvi.webp" width="185" height="82" alt="NanVI"></a>
     <p>Projeto independente da comunidade NanVI.</p>
-    <a href="https://github.com/L3Nan/NanVI-Downloads">Downloads no GitHub</a>
+    <a href="#desenvolvimento">Acompanhar as etapas</a>
   </footer>
 </body>
 </html>
