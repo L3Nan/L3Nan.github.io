@@ -722,3 +722,8 @@ h1 em { filter: drop-shadow(0 0 18px #ff2bd666) drop-shadow(0 0 4px #ff6a3d88); 
 /* pontos e brilho dos cartões de progresso em laranja neon */
 .progress-track, .progress-track + .progress-track, .progress-track:nth-child(3) { --track-color: #ff6a3d; }
 .progress-track-head h3::before { background: #ff6a3d; box-shadow: 0 0 8px #ff6a3d, 0 0 18px #ff6a3d; }
+
+/* lista de etapas: destaques em laranja neon no lugar do rosa */
+.stage-detail strong, .stage-detail a { color: #ff6a3d; text-shadow: 0 0 10px #ff6a3d88; }
+.stage-detail a { text-decoration-color: #ff6a3d; }
+.progress-roadmap-link { color: #ff6a3d; text-shadow: 0 0 10px #ff6a3d66; }

@@ -14,9 +14,9 @@
   <link rel="icon" href="./assets/icone-nanvi.ico" sizes="16x16 32x32 48x48 64x64" type="image/x-icon">
   <link rel="preload" as="font" type="font/ttf" href="./assets/fonts/BarlowCondensed-Bold.ttf" crossorigin>
   <link rel="preload" as="image" href="./assets/nanvi-opening.png" media="(prefers-reduced-motion: no-preference)">
-  <link rel="stylesheet" href="./site.css?v=13">
+  <link rel="stylesheet" href="./site.css?v=14">
   <link rel="stylesheet" href="./opening.css?v=2">
-  <script src="./site.js?v=10" defer></script>
+  <script src="./site.js?v=11" defer></script>
 </head>
 <body id="topo">
   <div id="startup" hidden role="dialog" aria-modal="true" aria-label="Abertura do NanVI">
@@ -213,11 +213,11 @@
         <div class="roadmap">
           <ol class="stage-rail" aria-label="Ir para uma etapa">
             <li><a href="#etapa-base" class="rail-step validated"><span>Validação interna</span><strong>Salas</strong></a></li>
-            <li><a href="#etapa-loader" class="rail-step validated"><span>Funcionando</span><strong>Mod Loader</strong></a></li>
+            <li><a href="#etapa-loader" class="rail-step ongoing"><span>Em desenvolvimento</span><strong>Mod Loader</strong></a></li>
             <li><a href="#etapa-multi" class="rail-step validated"><span>Funcionando</span><strong>mult-nanVi</strong></a></li>
-            <li><a href="#etapa-servidor" class="rail-step validated"><span>Funcionando</span><strong>Servidor central</strong></a></li>
+            <li><a href="#etapa-servidor" class="rail-step ongoing"><span>Em desenvolvimento</span><strong>Servidor central</strong></a></li>
             <li><a href="#etapa-pcs" class="rail-step validated"><span>Concluída</span><strong>Três PCs</strong></a></li>
-            <li><a href="#etapa-windows" class="rail-step ongoing"><span>Próxima etapa</span><strong>Windows</strong></a></li>
+            <li><a href="#etapa-windows" class="rail-step next"><span>Quando estiver estável</span><strong>Windows</strong></a></li>
             <li><a href="#etapa-escala" class="rail-step next"><span>Futuro</span><strong>500+ jogadores</strong></a></li>
           </ol>
           <div class="stage-list">
@@ -226,24 +226,24 @@
               <div class="stage-detail"><p>Dois clientes de teste entram na mesma sala, trocam mensagens e reconectam. A simulação também verifica assentos e troca de motorista com atraso e perda de mensagens.</p><p><strong>Evidência</strong> 115 testes automáticos com o jogo fechado, incluindo três jogadores pela rede com perda de pacotes.</p></div>
             </details>
             <details id="etapa-loader" name="etapas">
-              <summary><span class="stage-label"><span class="stage-dot done" aria-hidden="true"></span><span>NanVI Mod Loader</span></span><span class="stage-state done-text">Funcionando</span></summary>
-              <div class="stage-detail"><p>O launcher prepara e limpa os arquivos dos módulos ao entrar e sair da sala e confere a assinatura dos mods antes de abrir o jogo. No LARP 1.2.4, o módulo do online roda com a partida.</p><p><strong>Evidência</strong> Funcionou nos testes em três PCs.</p></div>
+              <summary><span class="stage-label"><span class="stage-dot living" aria-hidden="true"></span><span>NanVI Mod Loader</span></span><span class="stage-state living-text">Em desenvolvimento</span></summary>
+              <div class="stage-detail"><p>O launcher prepara e limpa os arquivos dos módulos ao entrar e sair da sala e confere a assinatura dos mods antes de abrir o jogo. No LARP 1.2.4, o módulo do online roda com a partida. Seguimos desenvolvendo para melhorar a conexão e a sincronia.</p><p><strong>Evidência</strong> Funcionou nos testes em três PCs.</p></div>
             </details>
             <details id="etapa-multi" name="etapas" open>
               <summary><span class="stage-label"><span class="stage-dot done" aria-hidden="true"></span><span>mult-nanVi</span></span><span class="stage-state done-text">Funcionando</span></summary>
               <div class="stage-detail"><p>É o multiplayer próprio do NanVI. A primeira entrega precisa fazer os jogadores se enxergarem, andarem juntos, entrarem no mesmo carro e voltarem à sessão após uma queda. </p><p><strong>Evidência</strong> Em três PCs, os jogadores se viram com o personagem personalizado e dividiram carros sincronizados.</p></div>
             </details>
             <details id="etapa-servidor" name="etapas">
-              <summary><span class="stage-label"><span class="stage-dot done" aria-hidden="true"></span><span>Servidor central</span></span><span class="stage-state done-text">Funcionando</span></summary>
-              <div class="stage-detail"><p>Com o nanvi-server, ninguém precisa hospedar: todos entram pelo servidor, que mantém o relógio do mundo, os nomes e o save com os carros e o lugar de cada jogador.</p><p><strong>Evidência</strong> Reuniu os três PCs do teste.</p></div>
+              <summary><span class="stage-label"><span class="stage-dot living" aria-hidden="true"></span><span>Servidor central</span></span><span class="stage-state living-text">Em desenvolvimento</span></summary>
+              <div class="stage-detail"><p>Com o nanvi-server, ninguém precisa hospedar: todos entram pelo servidor, que mantém o relógio do mundo, os nomes e o save com os carros e o lugar de cada jogador. Seguimos desenvolvendo para melhorar a conexão e a sincronia.</p><p><strong>Evidência</strong> Reuniu os três PCs do teste.</p></div>
             </details>
             <details id="etapa-pcs" name="etapas">
               <summary><span class="stage-label"><span class="stage-dot done" aria-hidden="true"></span><span>Validação em três PCs</span></span><span class="stage-state done-text">Concluída</span></summary>
               <div class="stage-detail"><p>Três jogadores entraram pelo servidor central e verificaram dentro do jogo a presença, o movimento, a personalização do personagem e os carros compartilhados.</p></div>
             </details>
             <details id="etapa-windows" name="etapas">
-              <summary><span class="stage-label"><span class="stage-dot living" aria-hidden="true"></span><span>Liberação para Windows</span></span><span class="stage-state living-text">Próxima etapa</span></summary>
-              <div class="stage-detail"><p>Com o teste em três PCs aprovado, a próxima etapa é preparar a versão pública para Windows.</p><p><a href="#lancamento">Ver o status da versão Windows</a></p></div>
+              <summary><span class="stage-label"><span class="stage-dot waiting" aria-hidden="true"></span><span>Liberação para Windows</span></span><span class="stage-state next-text">Quando estiver estável</span></summary>
+              <div class="stage-detail"><p>A versão pública só será liberada quando o online estiver estável e completo para entrar e explorar a City NanVI.</p><p><a href="#lancamento">Ver o status da versão Windows</a></p></div>
             </details>
             <details id="etapa-escala" name="etapas">
               <summary><span class="stage-label"><span class="stage-dot waiting" aria-hidden="true"></span><span>Mais de 500 jogadores</span></span><span class="stage-state next-text">Futuro</span></summary>
@@ -330,7 +330,7 @@
         <div>
           <p class="eyebrow"><b>05</b> Versão Windows</p>
           <h2 id="release-title">NanVI para Windows</h2>
-          <p>Em desenvolvimento. O online já foi testado em três PCs, com personagem personalizado, jogadores, carros e tiros sincronizados e servidor central. A física dos objetos segue em desenvolvimento. No futuro, a meta é passar de 500 jogadores na mesma sessão. A próxima etapa é preparar a versão pública para vocês.</p>
+          <p>Em desenvolvimento. O online já foi testado em três PCs, com personagem personalizado, jogadores, carros e tiros sincronizados e servidor central. A física dos objetos segue em desenvolvimento. A versão pública só será liberada quando o online estiver estável e completo para vocês entrarem e explorarem a City NanVI. No futuro, a meta é passar de 500 jogadores na mesma sessão.</p>
         </div>
         <div class="release-action">
           <button class="button button-unavailable" type="button" disabled aria-describedby="release-state">Baixar para Windows</button>
