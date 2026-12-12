@@ -7,20 +7,20 @@ const agents = {
       {
         label: 'O que é o mult-nanVi?',
         terms: ['mult nanvi', 'multnanvi', 'multiplayer', 'online proprio', 'projeto'],
-        answer: 'É o multiplayer próprio do NanVI em desenvolvimento. A primeira meta é uma sessão em que dois jogadores se vejam, andem juntos e possam compartilhar um veículo.',
+        answer: 'É o multiplayer próprio do NanVI. Já foi testado em três PCs: os jogadores se veem com o personagem personalizado, andam juntos e dividem carros, tudo pelo servidor central.',
         link: ['Ver o marco do multiplayer', '#etapa-multi'],
       },
       {
         label: 'O que já passou em simulação?',
         terms: ['sala', 'salas', 'convite', 'chat', 'simulacao', 'reconectar', 'reconexao', 'sessao', 'sessoes'],
-        answer: 'Com o jogo fechado, 115 testes automáticos passaram: três jogadores na mesma sala com perda de pacotes, reconexão, assentos e troca de motorista. No primeiro teste dentro do jogo, a sala e o tráfego UDP funcionaram e a cópia do outro jogador apareceu.',
+        answer: 'Com o jogo fechado, 115 testes automáticos passaram: três jogadores na mesma sala com perda de pacotes, reconexão, assentos e troca de motorista. Dentro do jogo, o teste em três PCs confirmou jogadores e carros sincronizados.',
         link: ['Ver a validação interna', '#etapa-base'],
       },
       {
         label: 'Já dá para dividir um carro?',
         terms: ['carro', 'carros', 'veiculo', 'veiculos', 'motorista', 'passageiro', 'assento', 'assentos'],
-        answer: 'No simulador, motorista e passageiro já dividem o carro e trocam a direção. No jogo, a cópia entra no carro compartilhado, mas ainda aparece no banco com cerca de 4 segundos de atraso. A correção vem no próximo teste.',
-        link: ['Ver o plano para dois PCs', '#etapa-pcs'],
+        answer: 'Sim. No teste em três PCs, os jogadores dividiram o mesmo carro como motorista e passageiro, e o carro apareceu em movimento para todos.',
+        link: ['Ver o teste em três PCs', '#etapa-pcs'],
       },
     ],
   },
@@ -30,7 +30,7 @@ const agents = {
       {
         label: 'Como funciona o Mod Loader?',
         terms: ['mod loader', 'modloader', 'loader', 'carregador', 'modulo', 'modulos', 'dll'],
-        answer: 'O NanVI Mod Loader prepara e limpa os arquivos da sessão e confere a assinatura dos mods da sala antes de abrir o jogo. No LARP 1.2.4, o módulo do online já carrega com a partida.',
+        answer: 'O NanVI Mod Loader prepara e limpa os arquivos da sessão e confere a assinatura dos mods da sala antes de abrir o jogo. No LARP 1.2.4, o módulo do online roda com a partida.',
         link: ['Ver a etapa do Mod Loader', '#etapa-loader'],
       },
       {
@@ -42,7 +42,7 @@ const agents = {
       {
         label: 'O que ainda falta integrar?',
         terms: ['ciclo', 'ciclo de vida', 'iniciar', 'encerrar', 'carregamento', 'perfil', 'perfis'],
-        answer: 'O módulo já inicia com a partida. Falta confirmar que ele recebe as atualizações e encerra a sessão com limpeza durante uma partida entre dois PCs.',
+        answer: 'O módulo já roda com a partida e funcionou nos testes em três PCs. Agora o foco é preparar a versão pública.',
         link: ['Ver as próximas provas', '#etapa-loader'],
       },
     ],
@@ -53,14 +53,20 @@ const agents = {
       {
         label: 'Quando posso baixar para Windows?',
         terms: ['windows', 'baixar', 'baixo', 'download', 'downloads', 'instalar', 'instalador', 'versao', 'quando chega', 'lancamento', 'liberar', 'prazo'],
-        answer: 'A versão pública para Windows está em desenvolvimento. Os testes dentro do jogo já começaram, e a liberação vem após a primeira partida entre dois computadores.',
+        answer: 'A versão pública para Windows está em desenvolvimento. O online já foi testado em três PCs, e a próxima etapa é preparar a liberação.',
         link: ['Ver a versão Windows', '#lancamento'],
       },
       {
         label: 'Como a equipe testa?',
         terms: ['teste', 'testes', 'validacao', 'dois pcs', 'dois computadores', 'amigo', 'amigos', 'jogar online'],
-        answer: 'Primeiro rodam os testes automáticos com o jogo fechado. Depois vem o jogo em um PC com um convidado simulado, que já começou. Por fim, em dois PCs, cada pessoa precisa ver o outro jogador, compartilhar um veículo e reconectar, registrando separadamente a entrada na sala, o tráfego UDP e a presença no jogo.',
-        link: ['Ver o plano de validação', '#etapa-pcs'],
+        answer: 'Primeiro rodam os testes automáticos com o jogo fechado. Depois vem o jogo em um PC com um convidado simulado. Por fim, vários PCs entram pelo servidor central e cada pessoa confere os outros jogadores, a personalização e os carros. Essa rodada já foi feita com três PCs.',
+        link: ['Ver o teste em três PCs', '#etapa-pcs'],
+      },
+      {
+        label: 'Quantos jogadores cabem?',
+        terms: ['quantos', 'jogadores', 'players', '500', 'limite', 'capacidade', 'escala'],
+        answer: 'Hoje aparecem até seis jogadores perto de você ao mesmo tempo. A meta futura é integrar o servidor central para sessões com mais de 500 jogadores, mostrando a cada um apenas quem está por perto.',
+        link: ['Ver a meta de 500 jogadores', '#etapa-escala'],
       },
       {
         label: 'Onde acompanho as próximas etapas?',

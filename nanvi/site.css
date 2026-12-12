@@ -585,3 +585,6 @@ h2 { font-size: clamp(1.9rem, 3.4vw, 2.7rem); line-height: 1.1; }
   .project-grid { grid-template-columns: 1fr; }
 }
 .art-credit { top: 1rem; bottom: auto; color: #ffffffb0; font-size: .66rem; }
+.progress-track:nth-child(3) { --track-color: var(--peach); }
+.progress-section [data-state="pending"] > summary > span { border-style: dashed; }
+.progress-grid { grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); }
