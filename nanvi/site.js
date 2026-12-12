@@ -305,3 +305,21 @@ if (!motion.matches && 'IntersectionObserver' in window) {
   document.querySelectorAll('.section-heading,.progress-track,.component,.release-panel')
     .forEach((element) => observer.observe(element));
 }
+
+// Data e hora da última publicação, lidas do último commit do site (horário de Brasília).
+const updated = document.querySelector('[data-updated]');
+if (updated) {
+  fetch('https://api.github.com/repos/L3Nan/L3Nan.github.io/commits?path=nanvi&per_page=1')
+    .then((response) => (response.ok ? response.json() : null))
+    .then((commits) => {
+      const iso = commits && commits[0] && commits[0].commit.committer.date;
+      if (!iso) return;
+      const when = new Date(iso);
+      const zone = { timeZone: 'America/Sao_Paulo' };
+      const day = when.toLocaleDateString('pt-BR', { ...zone, day: 'numeric', month: 'long', year: 'numeric' });
+      const time = when.toLocaleTimeString('pt-BR', { ...zone, hour: '2-digit', minute: '2-digit' });
+      updated.textContent = `${day} às ${time}`;
+      updated.title = 'Horário de Brasília';
+    })
+    .catch(() => {});
+}
