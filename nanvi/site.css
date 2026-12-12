@@ -588,3 +588,13 @@ h2 { font-size: clamp(1.9rem, 3.4vw, 2.7rem); line-height: 1.1; }
 .progress-track:nth-child(3) { --track-color: var(--peach); }
 .progress-section [data-state="pending"] > summary > span { border-style: dashed; }
 .progress-grid { grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); }
+
+/* passagem suave da capa para o progresso */
+.cover::after { mask-image: linear-gradient(0deg, transparent 0, #000 28%, transparent 92%); -webkit-mask-image: linear-gradient(0deg, transparent 0, #000 28%, transparent 92%); }
+.cover-shade { background:
+  linear-gradient(90deg, #0e0720 4%, #0e0720ee 24%, #1a0b35b0 46%, #2a0e4a40 70%, transparent),
+  linear-gradient(0deg, #0e0720 0%, #0e0720 6%, #0e0720c0 20%, transparent 50%),
+  radial-gradient(ellipse at 72% 38%, #ff3cac2e, transparent 55%); }
+.progress-section { background: radial-gradient(ellipse 70% 55% at 15% 32%, #2a0e4ab3, transparent 72%); }
+.progress-section .section { padding-top: clamp(40px, 5vw, 70px); }
+.progress-section [data-state="pending"] { --status-color: #c9b8ea; }
