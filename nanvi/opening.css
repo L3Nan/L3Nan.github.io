@@ -85,7 +85,7 @@
 
 .boot-signature {
   position: absolute;
-  top: calc(50% + min(19vw, 21vh, 108px));
+  top: calc(50% + min(24vw, 28vh, 146px) + 18px);
   display: grid;
   justify-items: center;
   gap: 13px;
