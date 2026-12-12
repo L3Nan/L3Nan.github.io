@@ -669,3 +669,9 @@ body { background:
 /* barras só com azul e o rosa do NanVI no final (sem laranja) */
 .progress-section [data-state="ongoing"] { --status-color: var(--nv-pink); }
 .progress-totals [data-state="ongoing"] strong { color: var(--nv-pink); }
+/* rosa = em andamento; o marcador do próximo passo no fim do azul é o coral (laranja) do logo */
+.progress-segments span[data-state="next"] { background: var(--nv-coral); box-shadow: 0 0 10px var(--nv-coral); }
+@media (prefers-reduced-motion: no-preference) {
+  .progress-segments span[data-state="next"] { animation-name: nv-pulse-coral; }
+  @keyframes nv-pulse-coral { 50% { box-shadow: 0 0 18px var(--nv-coral), 0 0 4px #fff; filter: brightness(1.2); } }
+}
