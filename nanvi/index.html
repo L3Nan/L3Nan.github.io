@@ -16,7 +16,7 @@
   <link rel="preload" as="image" href="./assets/nanvi-opening.png" media="(prefers-reduced-motion: no-preference)">
   <link rel="stylesheet" href="./site.css?v=14">
   <link rel="stylesheet" href="./opening.css?v=2">
-  <script src="./site.js?v=11" defer></script>
+  <script src="./site.js?v=12" defer></script>
 </head>
 <body id="topo">
   <div id="startup" hidden role="dialog" aria-modal="true" aria-label="Abertura do NanVI">
@@ -73,7 +73,7 @@
         <div class="progress-toolbar" role="group" aria-label="Filtrar etapas por status" hidden>
           <button type="button" data-filter="all" aria-pressed="true">Todas</button>
           <button type="button" data-filter="done" aria-pressed="false">Concluídas</button>
-          <button type="button" data-filter="ongoing" aria-pressed="false">Em andamento</button>
+          <button type="button" data-filter="ongoing" aria-pressed="false">Em desenvolvimento</button>
           <button type="button" data-filter="pending" aria-pressed="false">Pendentes</button>
           <p class="sr-only" role="status" data-filter-result></p>
         </div>
@@ -104,17 +104,17 @@
                 <summary><strong>Bateria automática</strong><span>Concluída</span></summary>
                 <p><strong>115 testes Rust aprovados com o jogo fechado.</strong> A bateria cobre rede, cópias dos jogadores, carro, relógio do mundo, servidor central, nomes e save. Falta repetir a bateria em outra máquina com a mesma versão.</p>
               </details>
-              <details data-state="done">
-                <summary><strong>Servidor central</strong><span>Concluída</span></summary>
-                <p><strong>Funcionou com jogadores reais.</strong> O nanvi-server reuniu os três PCs sem ninguém hospedar e manteve o relógio do mundo em comum. Antes disso, passou no simulador com 30 % de perda de pacotes.</p>
+              <details data-state="ongoing">
+                <summary><strong>Servidor central</strong><span>Em desenvolvimento</span></summary>
+                <p><strong>Funcional, em desenvolvimento para melhorias.</strong> Funcionou com jogadores reais. O nanvi-server reuniu os três PCs sem ninguém hospedar e manteve o relógio do mundo em comum. Seguimos melhorando a conexão e a sincronia.</p>
               </details>
-              <details data-state="done" open>
-                <summary><strong>Sincronia dos jogadores</strong><span>Concluída</span></summary>
-                <p><strong>Funcionou em três PCs.</strong> Cada jogador vê os outros dentro do jogo, andando e correndo, com a roupa e o ponto no mapa. O primeiro teste, em 10 de dezembro, foi com um PC e um convidado simulado.</p>
+              <details data-state="ongoing" open>
+                <summary><strong>Sincronia dos jogadores</strong><span>Em desenvolvimento</span></summary>
+                <p><strong>Funcional, em desenvolvimento para melhorias.</strong> Funcionou em três PCs. Cada jogador vê os outros dentro do jogo, andando e correndo, com a roupa e o ponto no mapa. O primeiro teste, em 10 de dezembro, foi com um PC e um convidado simulado.</p>
               </details>
-              <details data-state="done">
-                <summary><strong>Sincronia dos carros</strong><span>Concluída</span></summary>
-                <p><strong>Funcionou em três PCs.</strong> Os jogadores dividem o mesmo carro dentro do jogo, como motorista e passageiro, e o carro aparece em movimento para todos.</p>
+              <details data-state="ongoing">
+                <summary><strong>Sincronia dos carros</strong><span>Em desenvolvimento</span></summary>
+                <p><strong>Funcional, em desenvolvimento para melhorias.</strong> Funcionou em três PCs. Os jogadores dividem o mesmo carro dentro do jogo, como motorista e passageiro, e o carro aparece em movimento para todos.</p>
               </details>
               <details data-state="done">
                 <summary><strong>Personalização do personagem</strong><span>Concluída</span></summary>
@@ -156,9 +156,9 @@
                 <summary><strong>Mods da sala assinados</strong><span>Concluída</span></summary>
                 <p><strong>Passou em teste local.</strong> O servidor entrega os mods da sala e o launcher confere a assinatura e a integridade de cada arquivo antes de abrir o jogo.</p>
               </details>
-              <details data-state="done">
-                <summary><strong>Execução no motor</strong><span>Concluída</span></summary>
-                <p><strong>O módulo do online roda no jogo.</strong> No LARP 1.2.4, o módulo iniciou com a partida e manteve a sessão nos testes em três PCs.</p>
+              <details data-state="ongoing">
+                <summary><strong>Execução no motor</strong><span>Em desenvolvimento</span></summary>
+                <p><strong>Funcional, em desenvolvimento para melhorias.</strong> No LARP 1.2.4, o módulo do online iniciou com a partida e manteve a sessão nos testes em três PCs. Seguimos melhorando a conexão e a sincronia.</p>
               </details>
             </div>
           </article>
@@ -181,7 +181,7 @@
                 <p><strong>Em desenvolvimento.</strong> Vida, morte e dano entre jogadores estão sendo desenvolvidos e ainda não foram conferidos numa partida entre jogadores.</p>
               </details>
               <details data-state="ongoing">
-                <summary><strong>Física dos objetos</strong><span>Em andamento</span></summary>
+                <summary><strong>Física dos objetos</strong><span>Em desenvolvimento</span></summary>
                 <p><strong>Em desenvolvimento.</strong> Alguns objetos do mundo vão se mover igual para todos os jogadores, cada um no seu PC: o que um derruba ou empurra, os outros veem do mesmo jeito.</p>
               </details>
               <details data-state="done">
