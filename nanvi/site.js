@@ -42,7 +42,7 @@ const agents = {
       {
         label: 'O que ainda falta integrar?',
         terms: ['ciclo', 'ciclo de vida', 'iniciar', 'encerrar', 'carregamento', 'perfil', 'perfis'],
-        answer: 'O módulo já roda com a partida e funcionou nos testes em três PCs. Agora o foco é preparar a versão pública.',
+        answer: 'O módulo já roda com a partida e funcionou nos testes em três PCs. Seguimos desenvolvendo para melhorar a conexão e a sincronia.',
         link: ['Ver as próximas provas', '#etapa-loader'],
       },
     ],
@@ -53,7 +53,7 @@ const agents = {
       {
         label: 'Quando posso baixar para Windows?',
         terms: ['windows', 'baixar', 'baixo', 'download', 'downloads', 'instalar', 'instalador', 'versao', 'quando chega', 'lancamento', 'liberar', 'prazo'],
-        answer: 'A versão pública para Windows está em desenvolvimento. O online já foi testado em três PCs, e a próxima etapa é preparar a liberação.',
+        answer: 'A versão pública para Windows está em desenvolvimento. O online já foi testado em três PCs, mas só será liberado quando estiver estável e completo para entrar e explorar a City NanVI.',
         link: ['Ver a versão Windows', '#lancamento'],
       },
       {
