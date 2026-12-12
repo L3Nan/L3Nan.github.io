@@ -1,0 +1,67 @@
+/* Destaque do NanVI no portfólio, nas cores neon do site do projeto */
+.nanvi-promo {
+    position: fixed;
+    z-index: 1100;
+    right: 20px;
+    bottom: 20px;
+    display: flex;
+    align-items: center;
+    max-width: min(460px, calc(100vw - 40px));
+    border: 1px solid #3b2463;
+    border-radius: 18px;
+    background:
+        radial-gradient(ellipse at 0 0, #ff2bd633, transparent 60%),
+        radial-gradient(ellipse at 100% 100%, #ff6a3d26, transparent 60%),
+        #170c2ef2;
+    box-shadow: 0 0 0 1px #ff2bd622, 0 14px 40px -12px #ff2bd6aa, 0 0 26px -10px #ff6a3d;
+    font-family: "Segoe UI Variable", "Segoe UI", system-ui, sans-serif;
+    animation: nanvi-promo-in .5s ease-out .6s both;
+}
+.nanvi-promo[hidden] { display: none; }
+.nanvi-promo-link {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 12px 8px 12px 14px;
+    color: #f8f3ff;
+    text-decoration: none;
+}
+.nanvi-promo-link img { width: 82px; height: auto; flex: none; filter: drop-shadow(0 0 8px #ff2bd677); }
+.nanvi-promo-text { display: grid; gap: 2px; line-height: 1.25; }
+.nanvi-promo-text strong { font-size: .95rem; font-weight: 800; }
+.nanvi-promo-text small { color: #b8a9d4; font-size: .76rem; }
+.nanvi-promo-cta {
+    flex: none;
+    padding: 8px 12px;
+    border-radius: 11px;
+    background: linear-gradient(100deg, #ff2bd6, #ff6a3d);
+    color: #fff;
+    font-size: .82rem;
+    font-weight: 700;
+    white-space: nowrap;
+    box-shadow: 0 0 16px -4px #ff2bd6;
+}
+.nanvi-promo-link:hover .nanvi-promo-cta { box-shadow: 0 0 24px -2px #ff2bd6, 0 0 30px -10px #ff6a3d; }
+.nanvi-promo-link:focus-visible { outline: 2px solid #ff2bd6; outline-offset: -4px; border-radius: 16px; }
+.nanvi-promo-close {
+    align-self: flex-start;
+    margin: 6px 8px 0 0;
+    width: 26px;
+    height: 26px;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+    color: #b8a9d4;
+    font-size: 1.1rem;
+    line-height: 1;
+    cursor: pointer;
+}
+.nanvi-promo-close:hover { background: #2a1849; color: #fff; }
+@keyframes nanvi-promo-in { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@media (max-width: 560px) {
+    .nanvi-promo { left: 12px; right: 12px; bottom: 12px; max-width: none; }
+    .nanvi-promo-link { gap: 10px; padding: 10px 4px 10px 10px; flex: 1; }
+    .nanvi-promo-link img { width: 62px; }
+    .nanvi-promo-text small { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .nanvi-promo { animation: none; } }
