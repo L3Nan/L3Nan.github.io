@@ -240,6 +240,9 @@ const replay = document.querySelector('#replay');
 const pageContent = document.querySelector('#page');
 const skipOpening = document.querySelector('#skip-opening');
 const motion = matchMedia('(prefers-reduced-motion: reduce)');
+// Celular e telas de toque: vinheta mais curta e sem o traçado em máscara, que pesa no aparelho.
+const light = matchMedia('(max-width: 760px), (pointer: coarse)').matches;
+if (light) document.documentElement.classList.add('light-motion');
 const coverArt = document.querySelector('.cover-art');
 const openingSprite = new Image();
 openingSprite.src = './assets/nanvi-opening.png';
@@ -275,7 +278,7 @@ function playOpening(manual) {
     clearTimeout(fallbackTimer);
     opening.classList.toggle('fallback', fallback);
     opening.classList.add('playing');
-    finishTimer = setTimeout(finish, 1900);
+    finishTimer = setTimeout(finish, light ? 1300 : 1900);
   }
   skipOpening.addEventListener('click', finish, options);
   window.addEventListener('keydown', (event) => {
@@ -292,7 +295,14 @@ function playOpening(manual) {
 
 replay.hidden = false;
 replay.addEventListener('click', () => playOpening(true));
-if (!location.hash) playOpening(false);
+// A vinheta automática aparece só na primeira visita deste navegador; depois, só pelo botão "Rever vinheta".
+const seenKey = 'nanvi-vinheta-vista';
+let seen = false;
+try { seen = localStorage.getItem(seenKey) === '1'; } catch (error) { seen = false; }
+if (!location.hash && !seen) {
+  playOpening(false);
+  try { localStorage.setItem(seenKey, '1'); } catch (error) { /* navegação privada: segue sem lembrar */ }
+}
 
 if (!motion.matches && 'IntersectionObserver' in window) {
   const observer = new IntersectionObserver((entries) => {

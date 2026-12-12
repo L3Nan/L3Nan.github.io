@@ -102,3 +102,8 @@
   0%, 40% { opacity: 0; transform: translateY(5px); }
   65%, 100% { opacity: 1; transform: none; }
 }
+
+/* celular: vinheta mais curta e sem a máscara cônica animada */
+.light-motion #startup { --duration: 1.1s; background: #07040d; }
+.light-motion .playing .boot-frame { animation: light-frame 380ms ease-out both; }
+@keyframes light-frame { from { opacity: .2; transform: scale(.97); } to { opacity: 1; transform: none; } }
