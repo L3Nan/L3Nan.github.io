@@ -6,6 +6,7 @@
     <title>lenan.dev - Portfólio</title>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/nanvi-promo.css">
 </head>
 <body class="font-['Fira_Code']">
     <!-- Header que fica fixo em cima -->
@@ -222,5 +223,28 @@
     </main>
 
     <script src="js/main.js"></script>
+
+    <!-- Destaque do NanVI: leva quem chega pela raiz ao site do projeto -->
+    <aside class="nanvi-promo" id="nanvi-promo" aria-label="Projeto NanVI">
+        <a class="nanvi-promo-link" href="./nanvi/">
+            <img src="./nanvi/assets/nanvi.webp" width="185" height="82" alt="NanVI">
+            <span class="nanvi-promo-text">
+                <strong>O online do NanVI no GTA VI</strong>
+                <small>Testado em 3 PCs · acompanhe o desenvolvimento</small>
+            </span>
+            <span class="nanvi-promo-cta">Ver o site <span aria-hidden="true">→</span></span>
+        </a>
+        <button class="nanvi-promo-close" type="button" aria-label="Fechar o destaque do NanVI">×</button>
+    </aside>
+    <script>
+        (function () {
+            var promo = document.getElementById('nanvi-promo');
+            try { if (sessionStorage.getItem('nanvi-promo-fechado') === '1') { promo.hidden = true; return; } } catch (e) {}
+            promo.querySelector('.nanvi-promo-close').addEventListener('click', function () {
+                promo.hidden = true;
+                try { sessionStorage.setItem('nanvi-promo-fechado', '1'); } catch (e) {}
+            });
+        })();
+    </script>
 </body>
 </html> 
