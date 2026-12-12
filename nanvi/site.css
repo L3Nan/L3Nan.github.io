@@ -675,3 +675,47 @@ body { background:
   .progress-segments span[data-state="next"] { animation-name: nv-pulse-coral; }
   @keyframes nv-pulse-coral { 50% { box-shadow: 0 0 18px var(--nv-coral), 0 0 4px #fff; filter: brightness(1.2); } }
 }
+
+/* ===== Neon mais forte: cores saturadas e com brilho ===== */
+:root {
+  --nv-pink: #ff2bd6;
+  --nv-coral: #ff6a3d;
+  --mint: #00f0ff;
+  --nv-grad: linear-gradient(180deg, #ff2bd6, #ff3f9a 50%, #ff6a3d);
+  --nv-grad-x: linear-gradient(100deg, #ff2bd6, #ff6a3d);
+  --pink: #ff2bd6;
+  --accent: #ff2bd6;
+  --peach: #ff6a3d;
+}
+.progress-segments { gap: 4px; }
+.progress-segments span { height: 9px; }
+.progress-segments span[data-state="done"] { background: #00f0ff; box-shadow: 0 0 6px #00f0ff, 0 0 14px #00f0ff99; }
+.progress-segments span[data-state="ongoing"] { background: #ff2bd6; box-shadow: 0 0 6px #ff2bd6, 0 0 16px #ff2bd6aa; }
+.progress-segments span[data-state="next"] { background: #ff6a3d; box-shadow: 0 0 8px #ff6a3d, 0 0 18px #ff6a3dbb; }
+.progress-segments span[data-state="pending"] { background: #3d2f5c; box-shadow: none; }
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes nv-pulse-coral { 50% { box-shadow: 0 0 12px #ff6a3d, 0 0 28px #ff6a3d, 0 0 3px #fff; filter: brightness(1.25); } }
+}
+.progress-milestones summary > span { text-shadow: 0 0 8px var(--status-color); box-shadow: 0 0 10px color-mix(in srgb, var(--status-color) 35%, transparent), inset 0 0 8px color-mix(in srgb, var(--status-color) 18%, transparent); border-color: color-mix(in srgb, var(--status-color) 60%, transparent); }
+.progress-section [data-state="pending"] > summary > span { text-shadow: none; box-shadow: none; }
+.progress-milestones details > p strong, .progress-totals strong { text-shadow: 0 0 10px var(--status-color); }
+.progress-track-head h3::before, .stage-dot.done, .stage-dot.living { box-shadow: 0 0 8px currentColor, 0 0 18px var(--track-color, currentColor); }
+.done-text, .living-text { text-shadow: 0 0 10px currentColor; }
+.stage-dot.done { color: #00f0ff; }
+.stage-dot.living { color: #ff6a3d; }
+.rail-step.validated { border-left-color: #00f0ff; box-shadow: -4px 0 12px -6px #00f0ff; }
+.rail-step.ongoing { border-left-color: #ff6a3d; box-shadow: -4px 0 12px -6px #ff6a3d; }
+h1 em { filter: drop-shadow(0 0 18px #ff2bd666) drop-shadow(0 0 4px #ff6a3d88); }
+.button-primary { box-shadow: 0 0 22px -4px #ff2bd6, 0 8px 30px -10px #ff6a3d; }
+.button-primary:hover { box-shadow: 0 0 32px -2px #ff2bd6, 0 10px 36px -8px #ff6a3d; }
+.section-heading h2::after { box-shadow: 0 0 12px #ff2bd6, 0 0 24px #ff6a3d88; }
+.cover .cover-inner::after { box-shadow: 0 0 20px #ff2bd6, 0 0 46px #ff6a3d; opacity: .95; }
+.results > div::before { box-shadow: 0 0 12px #ff2bd6; }
+.results dd.awaiting, .release-action p { text-shadow: 0 0 10px currentColor; }
+.cover-status { text-shadow: 0 0 10px #ff2bd6aa; }
+.platform-mark { filter: drop-shadow(0 0 4px #00f0ff); }
+/* em andamento também em laranja neon (sem rosa no progresso) */
+.progress-section [data-state="ongoing"] { --status-color: #ff6a3d; }
+.progress-totals [data-state="ongoing"] strong { color: #ff6a3d; }
+.progress-segments span[data-state="ongoing"] { background: #ff6a3d; box-shadow: 0 0 6px #ff6a3d, 0 0 16px #ff6a3daa; }
+.progress-track { --track-color: #ff2bd6; }
