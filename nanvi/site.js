@@ -13,13 +13,13 @@ const agents = {
       {
         label: 'O que já passou em simulação?',
         terms: ['sala', 'salas', 'convite', 'chat', 'simulacao', 'reconectar', 'reconexao', 'sessao', 'sessoes'],
-        answer: 'Em testes com o jogo fechado, dois clientes entraram na mesma sala, trocaram mensagens e reconectaram. Também verificamos assentos e troca de motorista com atraso e perda de mensagens.',
+        answer: 'Com o jogo fechado, 115 testes automáticos passaram: três jogadores na mesma sala com perda de pacotes, reconexão, assentos e troca de motorista. No primeiro teste dentro do jogo, a sala e o tráfego UDP funcionaram e a cópia do outro jogador apareceu.',
         link: ['Ver a validação interna', '#etapa-base'],
       },
       {
         label: 'Já dá para dividir um carro?',
         terms: ['carro', 'carros', 'veiculo', 'veiculos', 'motorista', 'passageiro', 'assento', 'assentos'],
-        answer: 'A simulação já verificou motorista e passageiro no mesmo carro, troca de motorista e retorno após uma queda. A confirmação dentro do jogo vem na rodada com dois PCs.',
+        answer: 'No simulador, motorista e passageiro já dividem o carro e trocam a direção. No jogo, a cópia entra no carro compartilhado, mas ainda aparece no banco com cerca de 4 segundos de atraso. A correção vem no próximo teste.',
         link: ['Ver o plano para dois PCs', '#etapa-pcs'],
       },
     ],
@@ -30,19 +30,19 @@ const agents = {
       {
         label: 'Como funciona o Mod Loader?',
         terms: ['mod loader', 'modloader', 'loader', 'carregador', 'modulo', 'modulos', 'dll'],
-        answer: 'O NanVI Mod Loader já prepara e limpa os arquivos da sessão em testes com o launcher e o jogo fechado. A execução dos módulos dentro do motor segue em validação.',
+        answer: 'O NanVI Mod Loader prepara e limpa os arquivos da sessão e confere a assinatura dos mods da sala antes de abrir o jogo. No LARP 1.2.4, o módulo do online já carrega com a partida.',
         link: ['Ver a etapa do Mod Loader', '#etapa-loader'],
       },
       {
         label: 'Como as peças se conectam?',
         terms: ['launcher', 'integracao', 'ponte', 'adaptador', 'como as pecas', 'servidor'],
-        answer: 'O launcher cria a sessão e organiza os convites. O Mod Loader prepara a ponte com o jogo. O mult-nanVi envia e recebe o estado dos jogadores e veículos.',
+        answer: 'O launcher cria a sessão e organiza os convites. O Mod Loader prepara a ponte com o jogo. O mult-nanVi envia e recebe o estado dos jogadores e veículos. O servidor central reúne todos sem ninguém hospedar.',
         link: ['Entender os componentes', '#projeto'],
       },
       {
         label: 'O que ainda falta integrar?',
         terms: ['ciclo', 'ciclo de vida', 'iniciar', 'encerrar', 'carregamento', 'perfil', 'perfis'],
-        answer: 'A equipe ainda precisa confirmar que o carregador inicia o módulo, recebe suas atualizações e encerra a sessão com limpeza dos componentes. Essa é uma das verificações antes de abrir o jogo em dois PCs.',
+        answer: 'O módulo já inicia com a partida. Falta confirmar que ele recebe as atualizações e encerra a sessão com limpeza durante uma partida entre dois PCs.',
         link: ['Ver as próximas provas', '#etapa-loader'],
       },
     ],
@@ -53,13 +53,13 @@ const agents = {
       {
         label: 'Quando posso baixar para Windows?',
         terms: ['windows', 'baixar', 'baixo', 'download', 'downloads', 'instalar', 'instalador', 'versao', 'quando chega', 'lancamento', 'liberar', 'prazo'],
-        answer: 'A versão pública para Windows está em desenvolvimento. A liberação vem após validar a integração e a primeira partida entre dois computadores.',
+        answer: 'A versão pública para Windows está em desenvolvimento. Os testes dentro do jogo já começaram, e a liberação vem após a primeira partida entre dois computadores.',
         link: ['Ver a versão Windows', '#lancamento'],
       },
       {
         label: 'Como a equipe testa?',
         terms: ['teste', 'testes', 'validacao', 'dois pcs', 'dois computadores', 'amigo', 'amigos', 'jogar online'],
-        answer: 'Primeiro a equipe compara os testes com o jogo fechado. Depois, em dois PCs, cada pessoa precisa ver o outro jogador, compartilhar um veículo e reconectar. Os papéis de anfitrião e convidado são invertidos na repetição.',
+        answer: 'Primeiro rodam os testes automáticos com o jogo fechado. Depois vem o jogo em um PC com um convidado simulado, que já começou. Por fim, em dois PCs, cada pessoa precisa ver o outro jogador, compartilhar um veículo e reconectar, registrando separadamente a entrada na sala, o tráfego UDP e a presença no jogo.',
         link: ['Ver o plano de validação', '#etapa-pcs'],
       },
       {
