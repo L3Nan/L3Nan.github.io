@@ -193,11 +193,22 @@ const milestones = [...document.querySelectorAll('.progress-milestones details')
 for (const track of document.querySelectorAll('.progress-track')) {
   const trackMilestones = [...track.querySelectorAll('details[data-state]')];
   const segments = track.querySelector('.progress-segments');
-  for (const milestone of trackMilestones) {
+  // Azul para o que terminou, depois o que está em andamento e o que falta; o rosa do NanVI fecha a barra
+  // marcando o próximo passo.
+  // O rosa vem logo depois do último azul; o cinza do que falta fica no fim.
+  const order = { done: 0, ongoing: 1, pending: 2 };
+  const sorted = [...trackMilestones].sort((a, b) => order[a.dataset.state] - order[b.dataset.state]);
+  const next = document.createElement('span');
+  next.dataset.state = 'next';
+  next.title = 'Próximo passo';
+  let placed = false;
+  for (const milestone of sorted) {
+    if (!placed && milestone.dataset.state === 'pending') { segments.append(next); placed = true; }
     const segment = document.createElement('span');
     segment.dataset.state = milestone.dataset.state;
     segments.append(segment);
   }
+  if (!placed) segments.append(next);
 
   const totals = track.querySelector('.progress-totals');
   const singularLabels = { done: 'concluída', ongoing: 'em andamento', pending: 'pendente' };
