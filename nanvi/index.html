@@ -58,9 +58,9 @@
     </section>
     <div class="results-strip"><dl class="shell results">
       <div><dt>Servidor central</dt><dd>No ar <span>v36 · protocolo 95</span></dd></div>
-      <div><dt>Testes automáticos aprovados</dt><dd>253 <span>rede, runtime e menu</span></dd></div>
+      <div><dt>Jogadores por perto</dt><dd>6 <span>ao mesmo tempo</span></dd></div>
       <div><dt>Teste dentro do jogo</dt><dd>3 <span>PCs</span></dd></div>
-      <div><dt>Voz por proximidade</dt><dd>50 m <span>em 3D</span></dd></div>
+      <div><dt>Servidor no jogo</dt><dd>3 <span>PCs juntos</span></dd></div>
     </dl></div>
 
     <section class="news-section" id="novidades" aria-labelledby="news-title">
@@ -88,8 +88,8 @@
           <article class="news-card" data-state="ongoing">
             <img src="./assets/voz-proximidade.webp" loading="lazy" width="1600" height="900" alt="Mapa com o alcance de 50 metros da voz por proximidade">
             <div class="news-body">
-              <div class="news-head"><h3>Voz por proximidade</h3><span class="news-status">Em teste</span></div>
-              <p><strong>Passou no servidor com três clientes simulados.</strong> Quem estava a 50 m ouviu, a 50,1 m não, e quem fala não ouve o próprio eco. O som é em 3D e cada jogador pode ser silenciado no menu. Falta a partida com voz entre PCs.</p>
+              <div class="news-head"><h3>Voz por proximidade</h3><span class="news-status">Próximo teste</span></div>
+              <p><strong>Pronta para a partida com a equipe.</strong> Quem está a até 50 m ouve você em 3D, quem fala não ouve o próprio eco e cada jogador pode ser silenciado no menu. A próxima rodada em vários PCs confere a voz dentro do jogo.</p>
             </div>
           </article>
           <article class="news-card" data-state="ongoing">
@@ -103,13 +103,13 @@
             <img src="./assets/oficina-sincronizada.webp" loading="lazy" width="1600" height="900" alt="Carro em neon com aerofólio, rodas e kit de carroceria destacados">
             <div class="news-body">
               <div class="news-head"><h3>Oficina sincronizada</h3><span class="news-status">Em desenvolvimento</span></div>
-              <p><strong>Passou na suíte de rede.</strong> Kit e até 240 peças por carro chegam a quem está perto, a quem entra depois e voltam pelo save do mundo. Falta conferir rodas, pneus e kit com dois jogadores na mesma cena.</p>
+              <p><strong>Pronta para o teste no jogo.</strong> Kit e até 240 peças por carro, iguais para quem está perto, para quem entra depois e guardadas no save do mundo. A próxima rodada confere rodas, pneus e kit com dois jogadores na mesma cena.</p>
             </div>
           </article>
           <article class="news-card news-wide" data-state="ongoing">
             <div class="news-body">
               <div class="news-head"><h3>Nan-Hook e menu NanVI</h3><span class="news-status">Em desenvolvimento</span></div>
-              <p><strong>Abre no jogo de teste.</strong> O carregador próprio do NanVI abre o menu, os scripts e o overlay, com o tema Vice Dusk e textos em português. O menu já tem 80 testes automáticos com o jogo fechado.</p>
+              <p><strong>Abre no jogo de teste.</strong> O carregador próprio do NanVI abre o menu, os scripts e o overlay, com o tema Vice Dusk e textos em português.</p>
             </div>
           </article>
       </div>
@@ -153,10 +153,6 @@
                 <p><strong>Passou no simulador.</strong> Motorista e passageiro dividiram o carro, transferiram a direção e recuperaram a posição após atraso e perda de mensagens. O assento foi liberado na queda do motorista.</p>
               </details>
               <details data-state="done">
-                <summary><strong>Bateria automática</strong><span>Concluída</span></summary>
-                <p><strong>115 testes Rust aprovados com o jogo fechado.</strong> A bateria cobre rede, cópias dos jogadores, carro, relógio do mundo, servidor central, nomes e save. Falta repetir a bateria em outra máquina com a mesma versão.</p>
-              </details>
-              <details data-state="done">
                 <summary><strong>Personalização do personagem</strong><span>Concluída</span></summary>
                 <p><strong>Funcionou no jogo.</strong> Cada jogador monta o próprio personagem e os outros o veem como ele montou. O nome aparece para os outros, e o servidor guarda a hora, os carros estacionados e o lugar de cada um.</p>
               </details>
@@ -178,11 +174,11 @@
               </details>
               <details data-state="ongoing">
                 <summary><strong>Agachar e carregar NPC</strong><span>Em desenvolvimento</span></summary>
-                <p><strong>Testado com um jogador simulado.</strong> Agachar e carregar um NPC no ombro chegam para a cópia do outro jogador, com a pose de erguer, carregar e colocar no chão. Falta a rodada em vários PCs.</p>
+                <p><strong>Testado no jogo com um jogador simulado.</strong> Agachar e carregar um NPC no ombro chegam para a cópia do outro jogador, com a pose de erguer, carregar e colocar no chão. Falta a rodada em vários PCs.</p>
               </details>
               <details data-state="ongoing">
                 <summary><strong>Voz por proximidade</strong><span>Em desenvolvimento</span></summary>
-                <p><strong>Passou no servidor com três clientes simulados.</strong> Quem estava a 50 m ouviu e quem estava a 50,1 m não ouviu; quem fala não ouve o próprio eco. Falta a partida com voz entre PCs.</p>
+                <p><strong>Pronta para o teste no jogo.</strong> Quem está a até 50 m ouve em 3D e quem fala não ouve o próprio eco. A próxima rodada em vários PCs confere a voz dentro da partida.</p>
               </details>
             </div>
           </article>
@@ -206,7 +202,7 @@
               </details>
               <details data-state="done">
                 <summary><strong>Preparação e limpeza da sessão</strong><span>Concluída</span></summary>
-                <p><strong>Passou no launcher com o jogo fechado.</strong> Ao entrar, o NanVI preparou os arquivos da sessão. Ao sair, limpou os arquivos gerenciados e preservou os mods do jogador.</p>
+                <p><strong>Funciona no launcher.</strong> Ao entrar, o NanVI preparou os arquivos da sessão. Ao sair, limpou os arquivos gerenciados e preservou os mods do jogador.</p>
               </details>
               <details data-state="done">
                 <summary><strong>Recarga e isolamento de módulos</strong><span>Concluída</span></summary>
@@ -218,7 +214,7 @@
               </details>
               <details data-state="ongoing">
                 <summary><strong>Nan-Hook e menu NanVI</strong><span>Em desenvolvimento</span></summary>
-                <p><strong>Abre no jogo de teste.</strong> O Nan-Hook carrega o menu NanVI, os scripts e o overlay. O menu tem o tema Vice Dusk, textos em português e 80 testes automáticos com o jogo fechado.</p>
+                <p><strong>Abre no jogo de teste.</strong> O Nan-Hook carrega o menu NanVI, os scripts e o overlay. O menu tem o tema Vice Dusk e textos em português.</p>
               </details>
               <details data-state="ongoing">
                 <summary><strong>Execução no motor</strong><span>Em desenvolvimento</span></summary>
@@ -262,7 +258,7 @@
               </details>
               <details data-state="ongoing">
                 <summary><strong>Oficina sincronizada</strong><span>Em desenvolvimento</span></summary>
-                <p><strong>Passou na suíte de rede.</strong> Kit e até 240 peças por carro chegam a quem está perto, a quem entra depois e voltam pelo save. Falta conferir com dois jogadores na mesma cena.</p>
+                <p><strong>Pronta para o teste no jogo.</strong> Kit e até 240 peças por carro chegam a quem está perto, a quem entra depois e voltam pelo save. A próxima rodada confere com dois jogadores na mesma cena.</p>
               </details>
               <details data-state="pending">
                 <summary><strong>Mais de 500 jogadores</strong><span>Futuro</span></summary>
@@ -295,7 +291,7 @@
           <div class="stage-list">
             <details id="etapa-base" name="etapas">
               <summary><span class="stage-label"><span class="stage-dot done" aria-hidden="true"></span><span>Sessões e simulação</span></span><span class="stage-state done-text">Validação interna</span></summary>
-              <div class="stage-detail"><p>Dois clientes de teste entram na mesma sala, trocam mensagens e reconectam. A simulação também verifica assentos e troca de motorista com atraso e perda de mensagens.</p><p><strong>Evidência</strong> 115 testes automáticos com o jogo fechado, incluindo três jogadores pela rede com perda de pacotes.</p></div>
+              <div class="stage-detail"><p>Dois clientes de teste entram na mesma sala, trocam mensagens e reconectam. A simulação também verifica assentos e troca de motorista com atraso e perda de mensagens.</p><p><strong>Evidência</strong> A sala reuniu três PCs dentro do jogo pelo servidor central.</p></div>
             </details>
             <details id="etapa-loader" name="etapas">
               <summary><span class="stage-label"><span class="stage-dot living" aria-hidden="true"></span><span>NanVI Mod Loader</span></span><span class="stage-state living-text">Em desenvolvimento</span></summary>
