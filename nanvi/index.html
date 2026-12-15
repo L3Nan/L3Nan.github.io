@@ -141,16 +141,16 @@
             </header>
             <div class="progress-milestones">
               <details data-state="done" open>
-                <summary><strong>Sala e reconexão</strong><span>Concluída</span></summary>
-                <p><strong>Passou em simulação.</strong> Dois clientes ocuparam a mesma sala (2/2), trocaram mensagens e reconectaram sem duplicar o jogador.</p>
+                <summary><strong>Entrada na sala</strong><span>Concluída</span></summary>
+                <p><strong>Funcionou em três PCs.</strong> Os jogadores entram pelo launcher, que confere os mods da sala, e caem juntos na mesma partida pelo servidor central, cada um com o nome visível para os outros.</p>
               </details>
               <details data-state="done">
-                <summary><strong>Transporte UDP local</strong><span>Concluída</span></summary>
-                <p><strong>Passou em loopback com três jogadores.</strong> A rede aguentou perda e reordenação de pacotes, reconexão e a recusa de versão ou código de sala errados. A conexão entre computadores continua na próxima rodada.</p>
+                <summary><strong>Conexão entre PCs</strong><span>Concluída</span></summary>
+                <p><strong>Funcionou em três PCs pela VPS.</strong> A conexão passa pelo servidor central na internet, sem abrir portas no PC de ninguém, e recusa quem chega com versão ou código de sala errados.</p>
               </details>
               <details data-state="done">
                 <summary><strong>Veículo compartilhado</strong><span>Concluída</span></summary>
-                <p><strong>Passou no simulador.</strong> Motorista e passageiro dividiram o carro, transferiram a direção e recuperaram a posição após atraso e perda de mensagens. O assento foi liberado na queda do motorista.</p>
+                <p><strong>Funcionou em três PCs.</strong> Motorista e passageiro dividem o mesmo carro dentro do jogo, e o carro aparece em movimento para todos.</p>
               </details>
               <details data-state="done">
                 <summary><strong>Personalização do personagem</strong><span>Concluída</span></summary>
@@ -162,7 +162,7 @@
               </details>
               <details data-state="ongoing">
                 <summary><strong>Servidor central</strong><span>Em desenvolvimento</span></summary>
-                <p><strong>Funcional, em desenvolvimento para melhorias.</strong> Funcionou com jogadores reais. O nanvi-server reuniu os três PCs sem ninguém hospedar e manteve o relógio do mundo em comum. Seguimos melhorando a conexão e a sincronia.</p>
+                <p><strong>No ar na VPS, v36.</strong> Funcionou com jogadores reais: o nanvi-server reuniu os três PCs sem ninguém hospedar, manteve o relógio do mundo em comum e agora entrega os mods da sala. Seguimos melhorando a conexão e a sincronia.</p>
               </details>
               <details data-state="ongoing" open>
                 <summary><strong>Sincronia dos jogadores</strong><span>Em desenvolvimento</span></summary>
@@ -193,20 +193,16 @@
             </header>
             <div class="progress-milestones">
               <details data-state="done" open>
-                <summary><strong>Ciclo de vida do núcleo</strong><span>Concluída</span></summary>
-                <p><strong>Passou em teste isolado.</strong> Um módulo de teste iniciou, recebeu atualizações e encerrou. O teste também verificou a ordem de inicialização e encerramento.</p>
+                <summary><strong>Módulos na partida</strong><span>Concluída</span></summary>
+                <p><strong>Funcionou em três PCs.</strong> O módulo do online inicia com a partida, roda enquanto os jogadores estão na sala e encerra ao sair, no LARP 1.2.4.</p>
               </details>
               <details data-state="done">
                 <summary><strong>Validação dos módulos</strong><span>Concluída</span></summary>
-                <p><strong>Passou em teste isolado.</strong> O núcleo recusou módulos com versão incompatível, arquivo alterado ou formato inválido.</p>
+                <p><strong>Funciona ao abrir o jogo.</strong> O launcher recusa módulo com versão incompatível, arquivo alterado ou formato inválido antes de o jogo abrir.</p>
               </details>
               <details data-state="done">
                 <summary><strong>Preparação e limpeza da sessão</strong><span>Concluída</span></summary>
                 <p><strong>Funciona no launcher.</strong> Ao entrar, o NanVI preparou os arquivos da sessão. Ao sair, limpou os arquivos gerenciados e preservou os mods do jogador.</p>
-              </details>
-              <details data-state="done">
-                <summary><strong>Recarga e isolamento de módulos</strong><span>Concluída</span></summary>
-                <p><strong>Passou em teste isolado.</strong> Um módulo travado foi isolado enquanto outro seguiu funcionando. A recarga também recusou um arquivo com verificação de integridade inválida.</p>
               </details>
               <details data-state="done">
                 <summary><strong>Mods da sala assinados</strong><span>Concluída</span></summary>
@@ -218,7 +214,7 @@
               </details>
               <details data-state="ongoing">
                 <summary><strong>Execução no motor</strong><span>Em desenvolvimento</span></summary>
-                <p><strong>Funcional, em desenvolvimento para melhorias.</strong> No LARP 1.2.4, o módulo do online iniciou com a partida e manteve a sessão nos testes em três PCs. Seguimos melhorando a conexão e a sincronia.</p>
+                <p><strong>Funcional, em desenvolvimento para melhorias.</strong> No LARP 1.2.4, o online roda dentro do motor do jogo nas partidas em três PCs. Seguimos melhorando a conexão e a sincronia.</p>
               </details>
             </div>
           </article>
@@ -280,7 +276,7 @@
         </div>
         <div class="roadmap">
           <ol class="stage-rail" aria-label="Ir para uma etapa">
-            <li><a href="#etapa-base" class="rail-step validated"><span>Validação interna</span><strong>Salas</strong></a></li>
+            <li><a href="#etapa-base" class="rail-step validated"><span>Concluída</span><strong>Salas</strong></a></li>
             <li><a href="#etapa-loader" class="rail-step ongoing"><span>Em desenvolvimento</span><strong>Mod Loader</strong></a></li>
             <li><a href="#etapa-multi" class="rail-step ongoing"><span>Em desenvolvimento</span><strong>mult-nanVi</strong></a></li>
             <li><a href="#etapa-servidor" class="rail-step ongoing"><span>Em desenvolvimento</span><strong>Servidor central</strong></a></li>
@@ -290,8 +286,8 @@
           </ol>
           <div class="stage-list">
             <details id="etapa-base" name="etapas">
-              <summary><span class="stage-label"><span class="stage-dot done" aria-hidden="true"></span><span>Sessões e simulação</span></span><span class="stage-state done-text">Validação interna</span></summary>
-              <div class="stage-detail"><p>Dois clientes de teste entram na mesma sala, trocam mensagens e reconectam. A simulação também verifica assentos e troca de motorista com atraso e perda de mensagens.</p><p><strong>Evidência</strong> A sala reuniu três PCs dentro do jogo pelo servidor central.</p></div>
+              <summary><span class="stage-label"><span class="stage-dot done" aria-hidden="true"></span><span>Salas e conexão</span></span><span class="stage-state done-text">Concluída</span></summary>
+              <div class="stage-detail"><p>Os jogadores entram pelo launcher e se encontram na mesma sala pelo servidor central, sem ninguém hospedar nem abrir portas.</p><p><strong>Evidência</strong> A sala reuniu três PCs dentro do jogo pelo servidor central.</p></div>
             </details>
             <details id="etapa-loader" name="etapas">
               <summary><span class="stage-label"><span class="stage-dot living" aria-hidden="true"></span><span>NanVI Mod Loader</span></span><span class="stage-state living-text">Em desenvolvimento</span></summary>
