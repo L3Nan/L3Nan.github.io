@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0e0b12">
-  <meta name="description" content="Acompanhe o desenvolvimento do mult-nanVi, do NanVI Mod Loader e do launcher para Windows.">
+  <meta name="description" content="Acompanhe o online do NanVI no GTA VI: servidor central, sincronia dos jogadores e carros, voz por proximidade, criador de personagem e oficina.">
   <meta property="og:title" content="NanVI · O online em desenvolvimento">
   <meta property="og:description" content="Os marcos de desenvolvimento do multiplayer próprio do NanVI.">
   <meta property="og:url" content="https://l3nan.github.io/nanvi/">
@@ -14,7 +14,7 @@
   <link rel="icon" href="./assets/icone-nanvi.ico" sizes="16x16 32x32 48x48 64x64" type="image/x-icon">
   <link rel="preload" as="font" type="font/ttf" href="./assets/fonts/BarlowCondensed-Bold.ttf" crossorigin>
   <link rel="preload" as="image" href="./assets/nanvi-opening.png" media="(prefers-reduced-motion: no-preference)">
-  <link rel="stylesheet" href="./site.css?v=16">
+  <link rel="stylesheet" href="./site.css?v=17">
   <link rel="stylesheet" href="./opening.css?v=3">
   <script src="./site.js?v=14" defer></script>
 </head>
@@ -30,14 +30,14 @@
   <div id="page">
   <a class="skip" href="#principal">Pular para o conteúdo</a>
   <div class="meta-bar"><div class="shell meta-row">
-    <p>Atualizado em <strong data-updated>11 de dezembro de 2026</strong></p>
-    <p>Base: <strong>LARP 1.2.4</strong> · Testado em <strong>3 PCs</strong></p>
+    <p>Atualizado em <strong data-updated>14 de dezembro de 2026</strong></p>
+    <p>Base: <strong>LARP 1.2.4</strong> · Testado em <strong>3 PCs</strong> · Servidor <strong>v36</strong></p>
   </div></div>
   <header class="site-header">
     <div class="shell header-row">
       <a class="brand" href="#topo" aria-label="NanVI, início"><img src="./assets/nanvi.webp" width="185" height="82" alt="NanVI"></a>
       <nav aria-label="Navegação principal">
-        <a href="#progresso">Progresso <small>o que passou</small></a><a href="#desenvolvimento">Etapas <small>até a partida</small></a><a href="#projeto">Tecnologia <small>como funciona</small></a><a href="#agentes">Agentes <small>tire dúvidas</small></a>
+        <a href="#novidades">Novidades <small>o que chegou</small></a><a href="#progresso">Progresso <small>o que passou</small></a><a href="#desenvolvimento">Etapas <small>até a partida</small></a><a href="#projeto">Tecnologia <small>como funciona</small></a><a href="#agentes">Agentes <small>tire dúvidas</small></a>
       </nav>
       <a class="header-release" href="#lancamento"><span class="platform-mark" aria-hidden="true"></span> Windows</a>
     </div>
@@ -57,16 +57,68 @@
       <span class="art-credit">Arte do launcher NanVI</span>
     </section>
     <div class="results-strip"><dl class="shell results">
-      <div><dt>Sala pelo servidor central</dt><dd>Funcionando</dd></div>
-      <div><dt>Testes automáticos aprovados</dt><dd>115 <span>Rust, jogo fechado</span></dd></div>
-      <div><dt>Teste dentro do jogo</dt><dd>3 <span>PCs</span></dd></div>
+      <div><dt>Servidor central</dt><dd>No ar <span>v36 · protocolo 95</span></dd></div>
       <div><dt>Jogadores por perto</dt><dd>6 <span>ao mesmo tempo</span></dd></div>
+      <div><dt>Teste dentro do jogo</dt><dd>3 <span>PCs</span></dd></div>
+      <div><dt>Servidor no jogo</dt><dd>3 <span>PCs juntos</span></dd></div>
     </dl></div>
+
+    <section class="news-section" id="novidades" aria-labelledby="news-title">
+      <div class="shell section">
+        <div class="section-heading">
+          <p class="eyebrow"><b>01</b> Novidades</p>
+          <h2 id="news-title">O que chegou desde o último teste</h2>
+          <p>Depois da partida em três PCs, a equipe colocou o servidor v36 no ar e avançou na sincronia, na voz, no criador de personagem e na oficina. Cada cartão mostra até onde o teste já foi.</p>
+        </div>
+        <div class="news-grid">
+          <article class="news-card news-lead" data-state="done">
+            <img src="./assets/sincronia-servidor.webp" loading="lazy" width="1600" height="900" alt="Diagrama do servidor central ligado a jogadores, carro e voz">
+            <div class="news-body">
+              <div class="news-head"><h3>Todos no mesmo mundo</h3><span class="news-status">No ar</span></div>
+              <p><strong>Servidor v36 no ar na VPS.</strong> O nanvi-server usa o protocolo 95 e entrega os mods da sala assinados; o launcher confere cada arquivo antes de abrir o jogo. A troca de versão leva cerca de 1 segundo e preserva o save, os nomes e os cargos.</p>
+              <ul class="news-list">
+                <li><b>Agachar e carregar NPC no ombro</b> chegam para a cópia do outro jogador.</li>
+                <li><b>Entrar e sair do carro com animação:</b> a cópia contorna o carro, abre a porta e senta no banco certo.</li>
+                <li><b>O passageiro fica no carro do motorista</b> e o carro estacionado não dá tranco ao ser retomado.</li>
+                <li><b>Escada e pulo</b> sem teleporte da cópia.</li>
+              </ul>
+              <p>A sincronia nova foi testada no jogo com um jogador simulado. A rodada com a equipe em vários PCs vem a seguir.</p>
+            </div>
+          </article>
+          <article class="news-card" data-state="ongoing">
+            <img src="./assets/voz-proximidade.webp" loading="lazy" width="1600" height="900" alt="Mapa com o alcance de 50 metros da voz por proximidade">
+            <div class="news-body">
+              <div class="news-head"><h3>Voz por proximidade</h3><span class="news-status">Próximo teste</span></div>
+              <p><strong>Pronta para a partida com a equipe.</strong> Quem está a até 50 m ouve você em 3D, quem fala não ouve o próprio eco e cada jogador pode ser silenciado no menu. A próxima rodada em vários PCs confere a voz dentro do jogo.</p>
+            </div>
+          </article>
+          <article class="news-card" data-state="ongoing">
+            <img src="./assets/criador-personagem.webp" loading="lazy" width="1600" height="900" alt="Menu do criador de personagem com carrossel de tons de pele e cores de cabelo">
+            <div class="news-body">
+              <div class="news-head"><h3>Criador de personagem</h3><span class="news-status">Em desenvolvimento</span></div>
+              <p><strong>Abre no jogo de teste pelo Nan-Hook.</strong> Roupas com prévia na hora, cabelo, 79 cores de cabelo e tons de pele em carrossel, além de altura, gordura, músculo e cada parte do corpo, no Jason e na Lucia. A conferência de cada troca está em andamento.</p>
+            </div>
+          </article>
+          <article class="news-card" data-state="ongoing">
+            <img src="./assets/oficina-sincronizada.webp" loading="lazy" width="1600" height="900" alt="Carro em neon com aerofólio, rodas e kit de carroceria destacados">
+            <div class="news-body">
+              <div class="news-head"><h3>Oficina sincronizada</h3><span class="news-status">Em desenvolvimento</span></div>
+              <p><strong>Pronta para o teste no jogo.</strong> Kit e até 240 peças por carro, iguais para quem está perto, para quem entra depois e guardadas no save do mundo. A próxima rodada confere rodas, pneus e kit com dois jogadores na mesma cena.</p>
+            </div>
+          </article>
+          <article class="news-card news-wide" data-state="ongoing">
+            <div class="news-body">
+              <div class="news-head"><h3>Nan-Hook e menu NanVI</h3><span class="news-status">Em desenvolvimento</span></div>
+              <p><strong>Abre no jogo de teste.</strong> O carregador próprio do NanVI abre o menu, os scripts e o overlay, com o tema Vice Dusk e textos em português.</p>
+            </div>
+          </article>
+      </div>
+    </section>
 
     <section class="progress-section" id="progresso" aria-labelledby="progress-title">
       <div class="shell section">
         <div class="section-heading">
-          <p class="eyebrow"><b>01</b> Diário de desenvolvimento</p>
+          <p class="eyebrow"><b>02</b> Diário de desenvolvimento</p>
           <h2 id="progress-title">Progresso dos testes</h2>
           <p>Acompanhe os marcos do multiplayer, do carregador próprio e do jogo compartilhado. Selecione um status e abra uma etapa para conferir o resultado.</p>
         </div>
@@ -89,20 +141,16 @@
             </header>
             <div class="progress-milestones">
               <details data-state="done" open>
-                <summary><strong>Sala e reconexão</strong><span>Concluída</span></summary>
-                <p><strong>Passou em simulação.</strong> Dois clientes ocuparam a mesma sala (2/2), trocaram mensagens e reconectaram sem duplicar o jogador.</p>
+                <summary><strong>Entrada na sala</strong><span>Concluída</span></summary>
+                <p><strong>Funcionou em três PCs.</strong> Os jogadores entram pelo launcher, que confere os mods da sala, e caem juntos na mesma partida pelo servidor central, cada um com o nome visível para os outros.</p>
               </details>
               <details data-state="done">
-                <summary><strong>Transporte UDP local</strong><span>Concluída</span></summary>
-                <p><strong>Passou em loopback com três jogadores.</strong> A rede aguentou perda e reordenação de pacotes, reconexão e a recusa de versão ou código de sala errados. A conexão entre computadores continua na próxima rodada.</p>
+                <summary><strong>Conexão entre PCs</strong><span>Concluída</span></summary>
+                <p><strong>Funcionou em três PCs pela VPS.</strong> A conexão passa pelo servidor central na internet, sem abrir portas no PC de ninguém, e recusa quem chega com versão ou código de sala errados.</p>
               </details>
               <details data-state="done">
                 <summary><strong>Veículo compartilhado</strong><span>Concluída</span></summary>
-                <p><strong>Passou no simulador.</strong> Motorista e passageiro dividiram o carro, transferiram a direção e recuperaram a posição após atraso e perda de mensagens. O assento foi liberado na queda do motorista.</p>
-              </details>
-              <details data-state="done">
-                <summary><strong>Bateria automática</strong><span>Concluída</span></summary>
-                <p><strong>115 testes Rust aprovados com o jogo fechado.</strong> A bateria cobre rede, cópias dos jogadores, carro, relógio do mundo, servidor central, nomes e save. Falta repetir a bateria em outra máquina com a mesma versão.</p>
+                <p><strong>Funcionou em três PCs.</strong> Motorista e passageiro dividem o mesmo carro dentro do jogo, e o carro aparece em movimento para todos.</p>
               </details>
               <details data-state="done">
                 <summary><strong>Personalização do personagem</strong><span>Concluída</span></summary>
@@ -114,7 +162,7 @@
               </details>
               <details data-state="ongoing">
                 <summary><strong>Servidor central</strong><span>Em desenvolvimento</span></summary>
-                <p><strong>Funcional, em desenvolvimento para melhorias.</strong> Funcionou com jogadores reais. O nanvi-server reuniu os três PCs sem ninguém hospedar e manteve o relógio do mundo em comum. Seguimos melhorando a conexão e a sincronia.</p>
+                <p><strong>No ar na VPS, v36.</strong> Funcionou com jogadores reais: o nanvi-server reuniu os três PCs sem ninguém hospedar, manteve o relógio do mundo em comum e agora entrega os mods da sala. Seguimos melhorando a conexão e a sincronia.</p>
               </details>
               <details data-state="ongoing" open>
                 <summary><strong>Sincronia dos jogadores</strong><span>Em desenvolvimento</span></summary>
@@ -122,7 +170,15 @@
               </details>
               <details data-state="ongoing">
                 <summary><strong>Sincronia dos carros</strong><span>Em desenvolvimento</span></summary>
-                <p><strong>Funcional, em desenvolvimento para melhorias.</strong> Funcionou em três PCs. Os jogadores dividem o mesmo carro dentro do jogo, como motorista e passageiro, e o carro aparece em movimento para todos.</p>
+                <p><strong>Funcional, em desenvolvimento para melhorias.</strong> Funcionou em três PCs. Os jogadores dividem o mesmo carro dentro do jogo, como motorista e passageiro, e o carro aparece em movimento para todos. Na v9.5, a cópia entra e sai do carro com animação pela porta certa e o passageiro não sai mais sozinho.</p>
+              </details>
+              <details data-state="ongoing">
+                <summary><strong>Agachar e carregar NPC</strong><span>Em desenvolvimento</span></summary>
+                <p><strong>Testado no jogo com um jogador simulado.</strong> Agachar e carregar um NPC no ombro chegam para a cópia do outro jogador, com a pose de erguer, carregar e colocar no chão. Falta a rodada em vários PCs.</p>
+              </details>
+              <details data-state="ongoing">
+                <summary><strong>Voz por proximidade</strong><span>Em desenvolvimento</span></summary>
+                <p><strong>Pronta para o teste no jogo.</strong> Quem está a até 50 m ouve em 3D e quem fala não ouve o próprio eco. A próxima rodada em vários PCs confere a voz dentro da partida.</p>
               </details>
             </div>
           </article>
@@ -137,28 +193,28 @@
             </header>
             <div class="progress-milestones">
               <details data-state="done" open>
-                <summary><strong>Ciclo de vida do núcleo</strong><span>Concluída</span></summary>
-                <p><strong>Passou em teste isolado.</strong> Um módulo de teste iniciou, recebeu atualizações e encerrou. O teste também verificou a ordem de inicialização e encerramento.</p>
+                <summary><strong>Módulos na partida</strong><span>Concluída</span></summary>
+                <p><strong>Funcionou em três PCs.</strong> O módulo do online inicia com a partida, roda enquanto os jogadores estão na sala e encerra ao sair, no LARP 1.2.4.</p>
               </details>
               <details data-state="done">
                 <summary><strong>Validação dos módulos</strong><span>Concluída</span></summary>
-                <p><strong>Passou em teste isolado.</strong> O núcleo recusou módulos com versão incompatível, arquivo alterado ou formato inválido.</p>
+                <p><strong>Funciona ao abrir o jogo.</strong> O launcher recusa módulo com versão incompatível, arquivo alterado ou formato inválido antes de o jogo abrir.</p>
               </details>
               <details data-state="done">
                 <summary><strong>Preparação e limpeza da sessão</strong><span>Concluída</span></summary>
-                <p><strong>Passou no launcher com o jogo fechado.</strong> Ao entrar, o NanVI preparou os arquivos da sessão. Ao sair, limpou os arquivos gerenciados e preservou os mods do jogador.</p>
-              </details>
-              <details data-state="done">
-                <summary><strong>Recarga e isolamento de módulos</strong><span>Concluída</span></summary>
-                <p><strong>Passou em teste isolado.</strong> Um módulo travado foi isolado enquanto outro seguiu funcionando. A recarga também recusou um arquivo com verificação de integridade inválida.</p>
+                <p><strong>Funciona no launcher.</strong> Ao entrar, o NanVI preparou os arquivos da sessão. Ao sair, limpou os arquivos gerenciados e preservou os mods do jogador.</p>
               </details>
               <details data-state="done">
                 <summary><strong>Mods da sala assinados</strong><span>Concluída</span></summary>
-                <p><strong>Passou em teste local.</strong> O servidor entrega os mods da sala e o launcher confere a assinatura e a integridade de cada arquivo antes de abrir o jogo.</p>
+                <p><strong>No ar na VPS.</strong> O servidor v36 entrega o manifesto assinado e os 12 arquivos dos mods da sala, e o launcher confere a assinatura e a integridade de cada arquivo antes de abrir o jogo.</p>
+              </details>
+              <details data-state="ongoing">
+                <summary><strong>Nan-Hook e menu NanVI</strong><span>Em desenvolvimento</span></summary>
+                <p><strong>Abre no jogo de teste.</strong> O Nan-Hook carrega o menu NanVI, os scripts e o overlay. O menu tem o tema Vice Dusk e textos em português.</p>
               </details>
               <details data-state="ongoing">
                 <summary><strong>Execução no motor</strong><span>Em desenvolvimento</span></summary>
-                <p><strong>Funcional, em desenvolvimento para melhorias.</strong> No LARP 1.2.4, o módulo do online iniciou com a partida e manteve a sessão nos testes em três PCs. Seguimos melhorando a conexão e a sincronia.</p>
+                <p><strong>Funcional, em desenvolvimento para melhorias.</strong> No LARP 1.2.4, o online roda dentro do motor do jogo nas partidas em três PCs. Seguimos melhorando a conexão e a sincronia.</p>
               </details>
             </div>
           </article>
@@ -192,6 +248,14 @@
                 <summary><strong>Física dos objetos</strong><span>Em desenvolvimento</span></summary>
                 <p><strong>Em desenvolvimento.</strong> Alguns objetos do mundo vão se mover igual para todos os jogadores, cada um no seu PC: o que um derruba ou empurra, os outros veem do mesmo jeito.</p>
               </details>
+              <details data-state="ongoing">
+                <summary><strong>Criador de personagem</strong><span>Em desenvolvimento</span></summary>
+                <p><strong>Abre no jogo de teste.</strong> Roupas com prévia na hora, cabelo, cores, tons de pele e o corpo (altura, gordura e músculo) no Jason e na Lucia. A conferência de cada troca está em andamento.</p>
+              </details>
+              <details data-state="ongoing">
+                <summary><strong>Oficina sincronizada</strong><span>Em desenvolvimento</span></summary>
+                <p><strong>Pronta para o teste no jogo.</strong> Kit e até 240 peças por carro chegam a quem está perto, a quem entra depois e voltam pelo save. A próxima rodada confere com dois jogadores na mesma cena.</p>
+              </details>
               <details data-state="pending">
                 <summary><strong>Mais de 500 jogadores</strong><span>Futuro</span></summary>
                 <p><strong>Integração planejada.</strong> O objetivo é levar o servidor central a sessões com mais de 500 jogadores, mostrando a cada um apenas quem está por perto.</p>
@@ -206,13 +270,13 @@
     <section class="roadmap-section" id="desenvolvimento" aria-labelledby="roadmap-title">
       <div class="shell section">
         <div class="section-heading">
-          <p class="eyebrow"><b>02</b> Desenvolvimento</p>
+          <p class="eyebrow"><b>03</b> Desenvolvimento</p>
           <h2 id="roadmap-title">O caminho até a partida</h2>
           <p>Veja o que já funciona no jogo e o que falta para a liberação.</p>
         </div>
         <div class="roadmap">
           <ol class="stage-rail" aria-label="Ir para uma etapa">
-            <li><a href="#etapa-base" class="rail-step validated"><span>Validação interna</span><strong>Salas</strong></a></li>
+            <li><a href="#etapa-base" class="rail-step validated"><span>Concluída</span><strong>Salas</strong></a></li>
             <li><a href="#etapa-loader" class="rail-step ongoing"><span>Em desenvolvimento</span><strong>Mod Loader</strong></a></li>
             <li><a href="#etapa-multi" class="rail-step ongoing"><span>Em desenvolvimento</span><strong>mult-nanVi</strong></a></li>
             <li><a href="#etapa-servidor" class="rail-step ongoing"><span>Em desenvolvimento</span><strong>Servidor central</strong></a></li>
@@ -222,8 +286,8 @@
           </ol>
           <div class="stage-list">
             <details id="etapa-base" name="etapas">
-              <summary><span class="stage-label"><span class="stage-dot done" aria-hidden="true"></span><span>Sessões e simulação</span></span><span class="stage-state done-text">Validação interna</span></summary>
-              <div class="stage-detail"><p>Dois clientes de teste entram na mesma sala, trocam mensagens e reconectam. A simulação também verifica assentos e troca de motorista com atraso e perda de mensagens.</p><p><strong>Evidência</strong> 115 testes automáticos com o jogo fechado, incluindo três jogadores pela rede com perda de pacotes.</p></div>
+              <summary><span class="stage-label"><span class="stage-dot done" aria-hidden="true"></span><span>Salas e conexão</span></span><span class="stage-state done-text">Concluída</span></summary>
+              <div class="stage-detail"><p>Os jogadores entram pelo launcher e se encontram na mesma sala pelo servidor central, sem ninguém hospedar nem abrir portas.</p><p><strong>Evidência</strong> A sala reuniu três PCs dentro do jogo pelo servidor central.</p></div>
             </details>
             <details id="etapa-loader" name="etapas">
               <summary><span class="stage-label"><span class="stage-dot living" aria-hidden="true"></span><span>NanVI Mod Loader</span></span><span class="stage-state living-text">Em desenvolvimento</span></summary>
@@ -235,7 +299,7 @@
             </details>
             <details id="etapa-servidor" name="etapas">
               <summary><span class="stage-label"><span class="stage-dot living" aria-hidden="true"></span><span>Servidor central</span></span><span class="stage-state living-text">Em desenvolvimento</span></summary>
-              <div class="stage-detail"><p>Com o nanvi-server, ninguém precisa hospedar: todos entram pelo servidor, que mantém o relógio do mundo, os nomes e o save com os carros e o lugar de cada jogador. Seguimos desenvolvendo para melhorar a conexão e a sincronia.</p><p><strong>Evidência</strong> Reuniu os três PCs do teste.</p></div>
+              <div class="stage-detail"><p>Com o nanvi-server, ninguém precisa hospedar: todos entram pelo servidor, que mantém o relógio do mundo, os nomes e o save com os carros e o lugar de cada jogador. Seguimos desenvolvendo para melhorar a conexão e a sincronia.</p><p><strong>Evidência</strong> Reuniu os três PCs do teste e está no ar na VPS com o protocolo 95, entregando os mods da sala assinados.</p></div>
             </details>
             <details id="etapa-pcs" name="etapas">
               <summary><span class="stage-label"><span class="stage-dot done" aria-hidden="true"></span><span>Validação em três PCs</span></span><span class="stage-state done-text">Concluída</span></summary>
@@ -256,7 +320,7 @@
 
     <section class="shell section project" id="projeto" aria-labelledby="project-title">
       <div class="section-heading">
-        <p class="eyebrow"><b>03</b> O projeto</p>
+        <p class="eyebrow"><b>04</b> O projeto</p>
         <h2 id="project-title">Por dentro do NanVI</h2>
         <p>O launcher organiza a sessão. O Mod Loader prepara a integração. O mult-nanVi mantém jogadores e veículos sincronizados, e o servidor central reúne todos sem ninguém precisar hospedar.</p>
       </div>
@@ -287,7 +351,7 @@
     <section class="guide-band" id="agentes" aria-labelledby="guide-title">
       <div class="shell section">
         <div class="section-heading">
-          <p class="eyebrow"><b>04</b> Agentes guias</p>
+          <p class="eyebrow"><b>05</b> Agentes guias</p>
           <h2 id="guide-title">Converse com os guias</h2>
           <p>Escolha uma pergunta ou escreva a sua. Os guias respondem com base no roteiro do projeto.</p>
         </div>
@@ -328,7 +392,7 @@
     <section class="shell section release-section" id="lancamento" aria-labelledby="release-title">
       <div class="release-panel">
         <div>
-          <p class="eyebrow"><b>05</b> Versão Windows</p>
+          <p class="eyebrow"><b>06</b> Versão Windows</p>
           <h2 id="release-title">NanVI para Windows</h2>
           <p>Em desenvolvimento. O online já foi testado em três PCs, com personagem personalizado, jogadores, carros e tiros sincronizados e servidor central. A física dos objetos segue em desenvolvimento. A versão pública só será liberada quando o online estiver estável e completo para vocês entrarem e explorarem a City NanVI. No futuro, a meta é passar de 500 jogadores na mesma sessão.</p>
         </div>
