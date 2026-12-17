@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0e0b12">
+  <meta name="description" content="Bastidores do NanVI: como a equipe está chegando a um rosto editável no GTA VI, dos ossos do rosto à pele própria de cada personagem.">
+  <meta property="og:title" content="NanVI · Bastidores do rosto">
+  <meta property="og:description" content="A pesquisa do rosto editável do NanVI, passo a passo, com o que já foi visto no jogo de teste.">
+  <meta property="og:url" content="https://l3nan.github.io/nanvi/bastidores.html">
+  <meta property="og:image" content="https://l3nan.github.io/nanvi/assets/evidencias/bastidores/mapa-regioes-jason-lucia.webp">
+  <title>NanVI · Bastidores do rosto</title>
+  <link rel="canonical" href="https://l3nan.github.io/nanvi/bastidores.html">
+  <link rel="icon" href="./assets/icone-nanvi.ico" sizes="16x16 32x32 48x48 64x64" type="image/x-icon">
+  <link rel="stylesheet" href="./site.css?v=20">
+</head>
+<body id="topo" class="backstage-page">
+  <div id="page">
+  <a class="skip" href="#principal">Pular para o conteúdo</a>
+  <div class="meta-bar"><div class="shell meta-row">
+    <p>Bastidores atualizados em <strong>17 de dezembro de 2026</strong></p>
+    <p>Jogo de teste: <strong>LARP 1.3.1</strong> · <strong>1 PC</strong> · fora do pacote da sala</p>
+  </div></div>
+  <header class="site-header">
+    <div class="shell header-row">
+      <a class="brand" href="./" aria-label="NanVI, página inicial"><img src="./assets/nanvi.webp" width="185" height="82" alt="NanVI"></a>
+      <nav aria-label="Navegação principal">
+        <a href="./#novidades">Novidades <small>o que chegou</small></a><a href="./#progresso">Progresso <small>o que passou</small></a><a href="./#desenvolvimento">Etapas <small>até a partida</small></a><a href="./bastidores.html" aria-current="page">Bastidores <small>como o rosto muda</small></a><a href="./#projeto">Tecnologia <small>como funciona</small></a><a href="./#agentes">Agentes <small>tire dúvidas</small></a>
+      </nav>
+    </div>
+  </header>
+  <main id="principal" tabindex="-1">
+    <section class="shell section backstage" aria-labelledby="backstage-title">
+      <div class="section-heading">
+        <p class="eyebrow"><b>07</b> Bastidores</p>
+        <h2 id="backstage-title">Como estamos chegando a um rosto editável</h2>
+        <p>O GTA VI não tem um criador de rosto aberto para mods. Para o NanVI ter rostos diferentes no Jason e na Lucia, a equipe estudou o jogo por dentro e testou cada passo num PC com o jogo de teste. Esta página conta o caminho até aqui, na ordem em que aconteceu, e diz em cada passo até onde o teste foi.</p>
+        <p class="backstage-legend"><span class="news-status" data-tone="game">No jogo de teste</span> visto no jogo, em um PC · <span class="news-status" data-tone="test">Em teste</span> funciona no jogo de teste, mas ainda não vai para os outros jogadores · <span class="news-status" data-tone="extra">Bastidores</span> feito sem abrir o jogo · <span class="news-status" data-tone="ongoing">Em andamento</span> sendo feito agora</p>
+      </div>
+
+      <ol class="timeline">
+        <li class="timeline-step" data-state="game">
+          <p class="timeline-when">16/12 · manhã e tarde</p>
+          <div class="timeline-card">
+            <div class="timeline-head"><h3>1. Os ossos do rosto <small>fases 1 a 3</small></h3><span class="news-status">No jogo de teste</span></div>
+            <p>O primeiro caminho foi mexer nos ossos da cabeça. No jogo de teste, o menu Rosto personalizado já muda a cabeça, a mandíbula, o queixo, as bochechas, os olhos, as orelhas, a boca, os lábios, a garganta e o pescoço. O rosto também aparece no gêmeo, a cópia de teste que faz o papel de outro jogador, sem mudar o protocolo da rede.</p>
+            <p>A mesma pesquisa mostrou o limite desse caminho. A pele da testa, das sobrancelhas, das pálpebras, das maçãs e do nariz não tem osso próprio: segue o osso da cabeça inteira. Das 6.829 funções que o jogo oferece aos scripts, nenhuma chega à malha do rosto. Com ossos, dá para ajustar o rosto, mas não trocar o nariz.</p>
+            <figure class="timeline-media">
+              <img src="./assets/evidencias/bastidores/controles-por-osso-lucia.webp" loading="lazy" width="1600" height="745" alt="Grade com 21 capturas da Lucia, cada uma com um controle do rosto no mínimo ou no máximo">
+              <figcaption>Os controles por osso da Lucia, cada um no mínimo (m100) ou no máximo (p100). Os exageros dos extremos, como os dentes à mostra, serviram para ajustar os limites do menu.</figcaption>
+            </figure>
+          </div>
+        </li>
+
+        <li class="timeline-step" data-state="test">
+          <p class="timeline-when">16/12 · noite</p>
+          <div class="timeline-card">
+            <div class="timeline-head"><h3>2. Uma pele do rosto para cada personagem <small>fase 4</small></h3><span class="news-status">Em teste</span></div>
+            <p>No jogo, todos os Jason usam a mesma malha da cabeça, e todas as Lucias também. A saída foi dar a cada personagem uma cópia própria do "rosto-base" que o jogo aplica sobre essa malha. A cópia é feita pela própria função do jogo e leva só as regiões mexidas. Com ela, o nariz do gêmeo de teste mudou 15 mm, e o personagem ao lado ficou igual.</p>
+            <ul class="timeline-facts">
+              <li><b>40 barras da pele</b> por região: testa, sobrancelhas, olhos, nariz, maçãs e bochechas, boca e lábios, queixo e mandíbula, pescoço.</li>
+              <li><b>Limites calibrados no jogo</b> na rodada 6. Com a boca no mínimo, os dentes não aparecem mais de frente.</li>
+              <li><b>Sessão longa:</b> 200 trocas seguidas e 1.220 cópias, sem falha e sem acumular memória.</li>
+              <li><b>Ainda não vai para os outros jogadores.</b> A parte da rede é só uma proposta, e o pacote da sala não leva as tabelas, então tudo fica desligado nele.</li>
+            </ul>
+            <div class="timeline-media timeline-videos">
+              <figure>
+                <video controls muted loop playsinline preload="none" width="960" height="516" poster="./assets/evidencias/pele-do-rosto/jogador-nariz-maximo-jason.webp" aria-label="Vídeo de 3 segundos: a câmera gira em volta do Jason do jogador, com o nariz no máximo">
+                  <source src="./assets/evidencias/pele-do-rosto/jogador-nariz-maximo-jason.mp4" type="video/mp4">
+                </video>
+                <figcaption>Jason do próprio jogador, com o nariz no máximo, e a câmera em volta. 3 segundos, sem som.</figcaption>
+              </figure>
+              <figure>
+                <video controls muted loop playsinline preload="none" width="960" height="516" poster="./assets/evidencias/pele-do-rosto/jogador-nariz-maximo-lucia.webp" aria-label="Vídeo de 3 segundos: a câmera gira em volta da Lucia da jogadora, com o nariz no máximo">
+                  <source src="./assets/evidencias/pele-do-rosto/jogador-nariz-maximo-lucia.mp4" type="video/mp4">
+                </video>
+                <figcaption>O mesmo na Lucia da jogadora. 3 segundos, sem som.</figcaption>
+              </figure>
+            </div>
+          </div>
+        </li>
+
+        <li class="timeline-step" data-state="test">
+          <p class="timeline-when">16/12 · 23h30</p>
+          <div class="timeline-card">
+            <div class="timeline-head"><h3>3. A luz acompanha a pele</h3><span class="news-status">Em teste</span></div>
+            <p>A dúvida era se a luz e a sombra do rosto acompanhariam a pele mexida, ou se o nariz novo ficaria com a sombra do antigo. A resposta estava no próprio jogo. A cada quadro, o programa que monta o rosto na placa de vídeo tem um passo, o sétimo, que refaz a direção da superfície a partir da pele já mexida, usando uma tabela de vizinhos.</p>
+            <p>Gravamos essa tabela no jogo de teste e conferimos ponto a ponto. Ela dá 4 vizinhos para cada ponto do rosto, e <b>100 % deles são vizinhos de verdade na malha</b>, nos dois níveis de detalhe de perto. De longe, a luz continua a original, mas a essa distância a diferença quase não aparece. Nas fotos, a testa e as maçãs mexidas ganharam sombras novas: a luz muda junto com a forma.</p>
+          </div>
+        </li>
+
+        <li class="timeline-step" data-state="extra">
+          <p class="timeline-when">17/12 · madrugada</p>
+          <div class="timeline-card">
+            <div class="timeline-head"><h3>4. Fotos sem o jogo que batem com o jogo</h3><span class="news-status">Bastidores</span></div>
+            <p>Abrir o jogo para cada ajuste é lento. Por isso a equipe fez um "render" próprio, que desenha a cabeça do Jason e da Lucia a partir dos arquivos do jogo, com a mesma câmera das fotos e a mesma tabela de vizinhos para a luz. O contorno do render passa pelas têmporas, pelas orelhas e pela mandíbula da cabeça real, na mesma escala (cerca de 1,6 pixel por milímetro), e mostra as mesmas bordas duras que o jogo mostrou nas maçãs.</p>
+            <p>Com isso, dá para testar as 40 barras sem abrir o jogo. Já apareceram dois achados: as sobrancelhas no mínimo dobram a pele, e os lábios nunca se abrem pela pele (a boca entreaberta das fotos vem da animação do personagem). O render não mostra a cor real da pele nem a textura, então a palavra final continua sendo do jogo.</p>
+            <figure class="timeline-media timeline-chart">
+              <img src="./assets/evidencias/bastidores/render-x-jogo-jason-luz.webp" loading="lazy" width="1600" height="1401" alt="Grade do Jason: fotos do jogo com o contorno do render em azul, ao lado do render sem o jogo, de frente, a 35 graus e de perto, com testa, maçãs e nariz muito mexidos">
+              <figcaption>Jason: o jogo (com o contorno do render em azul) ao lado do render, com a pele bem mexida de propósito (testa 20 mm, maçãs 15 mm, nariz 12 mm). As manchas nas maçãs aparecem nos dois.</figcaption>
+            </figure>
+            <figure class="timeline-media timeline-chart">
+              <img src="./assets/evidencias/bastidores/render-x-jogo-lucia-rodada6.webp" loading="lazy" width="1600" height="1401" alt="Grade da Lucia: testa, sobrancelhas, maçãs e boca no mínimo, no personagem e no máximo, no jogo e no render">
+              <figcaption>Lucia na rodada 6: testa, sobrancelhas, maçãs e boca no mínimo, como o personagem e no máximo, no jogo e no render. A dobra das sobrancelhas no mínimo aparece no render.</figcaption>
+            </figure>
+          </div>
+        </li>
+
+        <li class="timeline-step" data-state="ongoing">
+          <p class="timeline-when">Agora</p>
+          <div class="timeline-card">
+            <div class="timeline-head"><h3>5. Mudanças naturais, como rostos de verdade</h3><span class="news-status">Em andamento</span></div>
+            <p>Hoje cada região anda como um bloco e o peso cai de repente na borda. Por isso, mudanças grandes deixam marcas, como as manchas das maçãs. O foco agora é deixar a mudança natural:</p>
+            <ul class="timeline-facts">
+              <li><b>Pesos que seguem o osso:</b> espalhar a mudança pelos vizinhos da malha, do jeito que a pele real acompanha o osso por baixo, para a borda não aparecer.</li>
+              <li><b>Variação de rostos reais:</b> deixar as barras e o Aleatório natural dentro do que rostos humanos de verdade variam na testa, na mandíbula, no queixo e nas maçãs.</li>
+            </ul>
+            <p>Ainda não há resultado para mostrar. As comparações vão entrar logo abaixo quando estiverem prontas.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="shell section backstage-compare" id="antes-e-depois" aria-labelledby="compare-title">
+      <div class="section-heading">
+        <p class="eyebrow"><b>08</b> Antes e depois</p>
+        <h2 id="compare-title">Antes e depois: rosto natural</h2>
+        <p>Aqui vão ficar as comparações do passo 5: o rosto com as regiões de hoje e o rosto com os pesos novos, na mesma câmera. São quatro partes, escolhidas por serem as que mais marcam um rosto.</p>
+      </div>
+      <!-- Lugar reservado: cada .pending-shot vira uma <img> quando chegarem as comparações das frentes F01 e F13. Não usar imagens de outro teste aqui. -->
+      <div class="evidence-grid compare-grid">
+        <figure class="evidence-card compare-card" data-state="pending" data-regiao="testa">
+          <div class="evidence-pair">
+            <div class="evidence-shot pending-shot" role="img" aria-label="Imagem pendente: testa antes"><em>Imagem pendente</em><span>Antes</span></div>
+            <div class="evidence-shot pending-shot" role="img" aria-label="Imagem pendente: testa depois"><em>Imagem pendente</em><span>Natural</span></div>
+          </div>
+          <figcaption>
+            <span class="evidence-meta"><span class="evidence-topic">Testa</span><span class="news-status">Pendente</span></span>
+            <strong>Testa</strong>
+            <span>A testa mais à frente ou mais para trás, sem a faixa de sombra na borda.</span>
+          </figcaption>
+        </figure>
+        <figure class="evidence-card compare-card" data-state="pending" data-regiao="mandibula">
+          <div class="evidence-pair">
+            <div class="evidence-shot pending-shot" role="img" aria-label="Imagem pendente: mandíbula antes"><em>Imagem pendente</em><span>Antes</span></div>
+            <div class="evidence-shot pending-shot" role="img" aria-label="Imagem pendente: mandíbula depois"><em>Imagem pendente</em><span>Natural</span></div>
+          </div>
+          <figcaption>
+            <span class="evidence-meta"><span class="evidence-topic">Mandíbula</span><span class="news-status">Pendente</span></span>
+            <strong>Mandíbula</strong>
+            <span>A linha da mandíbula mais larga ou mais fina, seguindo o osso.</span>
+          </figcaption>
+        </figure>
+        <figure class="evidence-card compare-card" data-state="pending" data-regiao="queixo">
+          <div class="evidence-pair">
+            <div class="evidence-shot pending-shot" role="img" aria-label="Imagem pendente: queixo antes"><em>Imagem pendente</em><span>Antes</span></div>
+            <div class="evidence-shot pending-shot" role="img" aria-label="Imagem pendente: queixo depois"><em>Imagem pendente</em><span>Natural</span></div>
+          </div>
+          <figcaption>
+            <span class="evidence-meta"><span class="evidence-topic">Queixo</span><span class="news-status">Pendente</span></span>
+            <strong>Queixo</strong>
+            <span>O queixo mais à frente, mais largo ou mais alto, sem degrau no pescoço.</span>
+          </figcaption>
+        </figure>
+        <figure class="evidence-card compare-card" data-state="pending" data-regiao="macas">
+          <div class="evidence-pair">
+            <div class="evidence-shot pending-shot" role="img" aria-label="Imagem pendente: maçãs antes"><em>Imagem pendente</em><span>Antes</span></div>
+            <div class="evidence-shot pending-shot" role="img" aria-label="Imagem pendente: maçãs depois"><em>Imagem pendente</em><span>Natural</span></div>
+          </div>
+          <figcaption>
+            <span class="evidence-meta"><span class="evidence-topic">Maçãs do rosto</span><span class="news-status">Pendente</span></span>
+            <strong>Maçãs do rosto</strong>
+            <span>As maçãs mais altas ou mais cheias, sem as manchas que aparecem hoje com 15 mm.</span>
+          </figcaption>
+        </figure>
+      </div>
+      <p class="evidence-note"><strong>Ainda falta:</strong> levar a pele do rosto para os outros jogadores e conferir tudo numa partida em vários PCs. Nada desta página está no pacote da sala por enquanto. <a class="inline-link" href="./#mapeamento">Veja também o mapeamento dos personagens</a>.</p>
+    </section>
+  </main>
+
+  <footer class="shell site-footer">
+    <a class="brand" href="./" aria-label="Voltar à página inicial do NanVI"><img src="./assets/nanvi.webp" width="185" height="82" alt="NanVI"></a>
+    <p>Projeto independente da comunidade NanVI.</p>
+    <a href="./#evidencias">Ver as capturas do jogo de teste</a>
+  </footer>
+  </div>
+</body>
+</html>
