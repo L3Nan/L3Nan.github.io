@@ -806,3 +806,6 @@ h1 em { filter: drop-shadow(0 0 18px #ff2bd666) drop-shadow(0 0 4px #ff6a3d88); 
 .evidence-note { margin-top: 18px; max-width: 760px; color: var(--muted); }
 .evidence-note strong { color: var(--nv-coral, #ff6a3d); }
 @media (max-width: 760px) { .evidence-grid { grid-template-columns: 1fr; } }
+/* v19 (17/12): galeria do mapeamento dos personagens */
+.evidence-card.wide { grid-column: 1 / -1; }
+.evidence.mapping { margin-top: clamp(48px, 7vw, 80px); }
