@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0e0b12">
-  <meta name="description" content="Bastidores do NanVI: o rosto editável no GTA VI, a conferência das roupas no jogo e a voz por proximidade, passo a passo.">
+  <meta name="description" content="Bastidores do NanVI: o rosto editável no GTA VI, a conferência das roupas no jogo, a voz por proximidade e o banco no celular, passo a passo.">
   <meta property="og:title" content="NanVI · Bastidores">
-  <meta property="og:description" content="O rosto editável, as roupas e a voz do NanVI, passo a passo, com o que já foi visto no jogo de teste.">
+  <meta property="og:description" content="O rosto editável, as roupas, a voz e o banco do NanVI, passo a passo, com o que já foi visto no jogo de teste.">
   <meta property="og:url" content="https://l3nan.github.io/nanvi/bastidores.html">
   <meta property="og:image" content="https://l3nan.github.io/nanvi/assets/evidencias/bastidores/mapa-regioes-jason-lucia.webp">
   <title>NanVI · Bastidores</title>
@@ -25,7 +25,7 @@
     <div class="shell header-row">
       <a class="brand" href="./" aria-label="NanVI, página inicial"><img src="./assets/nanvi.webp" width="185" height="82" alt="NanVI"></a>
       <nav aria-label="Navegação principal">
-        <a href="./#novidades">Novidades <small>o que chegou</small></a><a href="./#progresso">Progresso <small>o que passou</small></a><a href="./#desenvolvimento">Etapas <small>até a partida</small></a><a href="./bastidores.html" aria-current="page">Bastidores <small>rosto, roupas e voz</small></a><a href="./#projeto">Tecnologia <small>como funciona</small></a><a href="./#agentes">Agentes <small>tire dúvidas</small></a>
+        <a href="./#novidades">Novidades <small>o que chegou</small></a><a href="./#progresso">Progresso <small>o que passou</small></a><a href="./#desenvolvimento">Etapas <small>até a partida</small></a><a href="./bastidores.html" aria-current="page">Bastidores <small>do rosto ao banco</small></a><a href="./#projeto">Tecnologia <small>como funciona</small></a><a href="./#agentes">Agentes <small>tire dúvidas</small></a>
       </nav>
     </div>
   </header>
@@ -261,6 +261,43 @@
               <li><b>O som do jogo pode baixar quando alguém fala.</b> A opção vem desligada e, se o jogo fechar com erro, o volume volta ao normal na próxima vez.</li>
             </ul>
             <p><strong>Ainda falta:</strong> a partida com a equipe em vários PCs, com várias pessoas falando ao mesmo tempo.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="shell section backstage" id="nanbank" aria-labelledby="bank-title">
+      <div class="section-heading">
+        <p class="eyebrow"><b>11</b> Bastidores do banco</p>
+        <h2 id="bank-title">O Nanbank no celular do jogo</h2>
+        <p>O Nanbank é o banco do NanVI. Ele fica no celular do próprio GTA VI, junto com os outros aplicativos, e mostra o saldo guardado no servidor. Esta é a primeira prova no jogo de teste, com uma conta de teste.</p>
+      </div>
+
+      <ol class="timeline">
+        <li class="timeline-step" data-state="game">
+          <p class="timeline-when">18/12 · madrugada</p>
+          <div class="timeline-card">
+            <div class="timeline-head"><h3>O saldo muda com o aplicativo aberto</h3><span class="news-status">No jogo de teste</span></div>
+            <p>O personagem pega o celular, abre o Nanbank e vê R$ 0,00. Depois, um crédito de teste é pedido pelo menu do NanVI. O saldo passa para R$ 20.000,00 na hora, sem fechar nem reabrir o aplicativo.</p>
+            <div class="timeline-media timeline-videos">
+              <figure>
+                <video controls muted playsinline preload="none" width="1280" height="704" poster="./assets/evidencias/nanbank/nanbank-no-celular.webp" aria-label="Vídeo de 42 segundos, sem som: o celular do jogo abre, o Nanbank mostra R$ 0,00, o saldo é ocultado e mostrado, e um crédito de teste leva o saldo a R$ 20.000,00">
+                  <source src="./assets/evidencias/nanbank/nanbank-no-celular.mp4" type="video/mp4">
+                </video>
+                <figcaption>Do celular aberto ao saldo novo, num trecho contínuo. 42 segundos, sem som.</figcaption>
+              </figure>
+              <figure>
+                <img src="./assets/evidencias/nanbank/nanbank-saldo-antes-e-depois.webp" loading="lazy" width="1288" height="880" alt="Duas capturas do Nanbank no celular do jogo: à esquerda, saldo em conta de R$ 0,00; à direita, de R$ 20.000,00">
+                <figcaption>O mesmo aplicativo antes e depois do crédito de teste.</figcaption>
+              </figure>
+            </div>
+            <ul class="timeline-facts">
+              <li><b>Ícone no celular:</b> o Nanbank aparece na lista de aplicativos do jogo.</li>
+              <li><b>Sua conta:</b> a tela cumprimenta pelo nome e mostra o passaporte e o saldo.</li>
+              <li><b>Saldo oculto:</b> um toque esconde o valor, outro mostra de novo.</li>
+              <li><b>Fechar e abrir:</b> o aplicativo fecha, volta para a tela do celular e abre de novo com o mesmo saldo.</li>
+            </ul>
+            <p><strong>Ainda falta:</strong> mostrar em vídeo o Transferir, o Extrato, o saque e o depósito, aplicar o visual prateado definitivo e testar com mais de um jogador. No vídeo, o aviso do kit ainda diz que falta o dinheiro depois que o saldo mudou; isso também precisa ser conferido. O Nanbank ainda não chegou à sala.</p>
           </div>
         </li>
       </ol>
