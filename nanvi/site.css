@@ -842,3 +842,25 @@ h1 em { filter: drop-shadow(0 0 18px #ff2bd666) drop-shadow(0 0 4px #ff6a3d88); 
 .pending-shot { display: grid; place-items: center; aspect-ratio: 577 / 517; background: repeating-linear-gradient(135deg, #160b2b, #160b2b 12px, #1d1036 12px, #1d1036 24px); }
 .pending-shot em { color: var(--soft); font: 600 .74rem/1.4 var(--mono); font-style: normal; text-transform: uppercase; letter-spacing: .1em; }
 @media (max-width: 760px) { .timeline-videos { grid-template-columns: 1fr; } .timeline-step { padding-left: 28px; } .timeline-card { padding: 16px; } }@media (max-width: 680px) { .site-header nav { flex-wrap: wrap; justify-content: center; row-gap: 2px; } }
+/* v21 (19/12): vídeos em pé do Nanbank e lista de entregas da equipe */
+.timeline-phones { grid-template-columns: repeat(auto-fit, minmax(220px, 300px)); gap: 18px; }
+.news-status[data-tone="done"] { --status-color: var(--mint); }
+.deliveries { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.delivery { display: grid; grid-template-columns: 92px minmax(0, 1fr) auto; gap: 6px 20px; align-items: start; padding: 16px 20px; border: 1px solid var(--line); border-radius: 14px; background: var(--panel); }
+.delivery-when { padding-top: 5px; color: var(--soft); font: 600 .74rem/1.4 var(--mono); letter-spacing: .06em; }
+.delivery h3 { color: #fff; font-family: var(--sans); font-weight: 800; letter-spacing: -.02em; font-size: 1.12rem; line-height: 1.25; }
+.delivery div p { margin-top: 5px; max-width: 760px; color: var(--ink-2, var(--muted)); }
+.delivery .news-status { margin-top: 3px; }
+@media (max-width: 760px) {
+  .timeline-phones { grid-template-columns: minmax(0, 300px); justify-content: center; }
+  .delivery { grid-template-columns: 1fr auto; padding: 14px 16px; }
+  .delivery > div { grid-column: 1 / -1; grid-row: 2; }
+}
+/* o menu com legendas não cabia ao lado do botão Windows entre 1100 e 1500 px */
+@media (max-width: 1500px) { .site-header nav a small { display: none; } }
+/* tablet: o menu desce para a segunda linha; celular de 320 px: a coluna de progresso encolhe */
+@media (max-width: 920px) {
+  .header-row { flex-wrap: wrap; min-height: 0; gap: 4px 12px; padding-block: 7px; }
+  .site-header nav { order: 3; width: 100%; justify-content: space-between; }
+}
+@media (max-width: 400px) { .progress-grid { grid-template-columns: minmax(0, 1fr); } .progress-track { min-width: 0; } }

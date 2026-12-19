@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0e0b12">
-  <meta name="description" content="Bastidores do NanVI: o rosto editável no GTA VI, a conferência das roupas no jogo, a voz por proximidade e o banco no celular, passo a passo.">
+  <meta name="description" content="Bastidores do NanVI: o rosto editável no GTA VI, a conferência das roupas no jogo, a voz por proximidade, o banco no celular e no caixa eletrônico e as entregas da equipe, passo a passo.">
   <meta property="og:title" content="NanVI · Bastidores">
   <meta property="og:description" content="O rosto editável, as roupas, a voz e o banco do NanVI, passo a passo, com o que já foi visto no jogo de teste.">
   <meta property="og:url" content="https://l3nan.github.io/nanvi/bastidores.html">
@@ -12,13 +12,13 @@
   <title>NanVI · Bastidores</title>
   <link rel="canonical" href="https://l3nan.github.io/nanvi/bastidores.html">
   <link rel="icon" href="./assets/icone-nanvi.ico" sizes="16x16 32x32 48x48 64x64" type="image/x-icon">
-  <link rel="stylesheet" href="./site.css?v=20">
+  <link rel="stylesheet" href="./site.css?v=21">
 </head>
 <body id="topo" class="backstage-page">
   <div id="page">
   <a class="skip" href="#principal">Pular para o conteúdo</a>
   <div class="meta-bar"><div class="shell meta-row">
-    <p>Bastidores atualizados em <strong>18 de dezembro de 2026</strong></p>
+    <p>Bastidores atualizados em <strong>19 de dezembro de 2026</strong></p>
     <p>Jogo de teste: <strong>LARP 1.3.1</strong> · <strong>1 PC</strong> · fora do pacote da sala</p>
   </div></div>
   <header class="site-header">
@@ -269,15 +269,15 @@
     <section class="shell section backstage" id="nanbank" aria-labelledby="bank-title">
       <div class="section-heading">
         <p class="eyebrow"><b>11</b> Bastidores do banco</p>
-        <h2 id="bank-title">O Nanbank no celular do jogo</h2>
-        <p>O Nanbank é o banco do NanVI. Ele fica no celular do próprio GTA VI, junto com os outros aplicativos, e mostra o saldo guardado no servidor. Esta é a primeira prova no jogo de teste, com uma conta de teste.</p>
+        <h2 id="bank-title">O Nanbank, do celular ao caixa eletrônico</h2>
+        <p>O Nanbank é o banco do NanVI. Ele fica no celular do próprio GTA VI, junto com os outros aplicativos, e nos caixas eletrônicos da cidade. O dinheiro fica guardado no servidor. Estas são as provas no jogo de teste, em um PC, com contas de teste e um jogador simulado. Nos vídeos do celular, a imagem foi cortada em volta do aparelho e clareada.</p>
       </div>
 
       <ol class="timeline">
         <li class="timeline-step" data-state="game">
           <p class="timeline-when">18/12 · madrugada</p>
           <div class="timeline-card">
-            <div class="timeline-head"><h3>O saldo muda com o aplicativo aberto</h3><span class="news-status">No jogo de teste</span></div>
+            <div class="timeline-head"><h3>1. O saldo muda com o aplicativo aberto</h3><span class="news-status">No jogo de teste</span></div>
             <p>O personagem pega o celular, abre o Nanbank e vê R$ 0,00. Depois, um crédito de teste é pedido pelo menu do NanVI. O saldo passa para R$ 20.000,00 na hora, sem fechar nem reabrir o aplicativo.</p>
             <div class="timeline-media timeline-videos">
               <figure>
@@ -297,10 +297,166 @@
               <li><b>Saldo oculto:</b> um toque esconde o valor, outro mostra de novo.</li>
               <li><b>Fechar e abrir:</b> o aplicativo fecha, volta para a tela do celular e abre de novo com o mesmo saldo.</li>
             </ul>
-            <p><strong>Ainda falta:</strong> mostrar em vídeo o Transferir, o Extrato, o saque e o depósito, aplicar o visual prateado definitivo e testar com mais de um jogador. No vídeo, o aviso do kit ainda diz que falta o dinheiro depois que o saldo mudou; isso também precisa ser conferido. O Nanbank ainda não chegou à sala.</p>
+            <p>Nessa primeira prova, o aviso do kit VIP continuava dizendo que faltava o dinheiro, mesmo com o saldo já na conta. Esse erro foi corrigido no mesmo dia: veja o passo 4.</p>
+          </div>
+        </li>
+
+        <li class="timeline-step" data-state="game">
+          <p class="timeline-when">18/12 · 20h50 a 21h</p>
+          <div class="timeline-card">
+            <div class="timeline-head"><h3>2. Transferir por passaporte</h3><span class="news-status">No jogo de teste</span></div>
+            <p>O jogador digita o passaporte e o valor, confere os dados e confirma. No teste, R$ 100,00 foram para o jogador simulado, e o saldo passou de R$ 105.900,00 para R$ 105.800,00. O registro do servidor mostrou a saída de uma conta e a entrada na outra no mesmo instante.</p>
+            <p>Quando o passaporte não existe, o aplicativo avisa e nada sai da conta.</p>
+            <div class="timeline-media timeline-videos timeline-phones">
+              <figure>
+                <video controls muted playsinline preload="none" width="440" height="800" poster="./assets/evidencias/nanbank/nanbank-transferir.webp" aria-label="Vídeo de 59 segundos, sem som: no celular do jogo, uma transferência de R$ 100,00 é digitada, conferida e concluída, e o saldo cai para R$ 105.800,00">
+                  <source src="./assets/evidencias/nanbank/nanbank-transferir.mp4" type="video/mp4">
+                </video>
+                <figcaption>Uma transferência inteira, do teclado ao comprovante. 59 segundos, sem som.</figcaption>
+              </figure>
+              <figure>
+                <video controls muted playsinline preload="none" width="440" height="800" poster="./assets/evidencias/nanbank/nanbank-recusa.webp" aria-label="Vídeo de 20 segundos, sem som: uma transferência para um passaporte que não existe termina no aviso Passaporte não encontrado">
+                  <source src="./assets/evidencias/nanbank/nanbank-recusa.mp4" type="video/mp4">
+                </video>
+                <figcaption>Passaporte que não existe: a transferência é recusada. 20 segundos, sem som.</figcaption>
+              </figure>
+            </div>
+          </div>
+        </li>
+
+        <li class="timeline-step" data-state="game">
+          <p class="timeline-when">18/12 · 20h50 a 21h</p>
+          <div class="timeline-card">
+            <div class="timeline-head"><h3>3. Extrato, notificações e o caixa mais próximo</h3><span class="news-status">No jogo de teste</span></div>
+            <p>O Extrato mostra cinco movimentações por página, separadas por dia. O olho esconde o saldo, e o sino abre as notificações. O botão "ATM mais próximo" procura um caixa eletrônico e marca o lugar no mapa.</p>
+            <div class="timeline-media timeline-videos timeline-phones">
+              <figure>
+                <video controls muted playsinline preload="none" width="440" height="800" poster="./assets/evidencias/nanbank/nanbank-extrato.webp" aria-label="Vídeo de 21 segundos, sem som: o Extrato do Nanbank passa de uma página para outra e volta ao Início">
+                  <source src="./assets/evidencias/nanbank/nanbank-extrato.mp4" type="video/mp4">
+                </video>
+                <figcaption>O Extrato, página por página. 21 segundos, sem som.</figcaption>
+              </figure>
+              <figure>
+                <video controls muted playsinline preload="none" width="440" height="800" poster="./assets/evidencias/nanbank/nanbank-saldo-oculto.webp" aria-label="Vídeo de 15 segundos, sem som: o saldo é escondido e mostrado de novo, e depois a tela de Notificações abre">
+                  <source src="./assets/evidencias/nanbank/nanbank-saldo-oculto.mp4" type="video/mp4">
+                </video>
+                <figcaption>Saldo escondido e mostrado, e as notificações. 15 segundos, sem som.</figcaption>
+              </figure>
+              <figure>
+                <video controls muted playsinline preload="none" width="440" height="800" poster="./assets/evidencias/nanbank/nanbank-atm-proximo.webp" aria-label="Vídeo de 8 segundos, sem som: o botão ATM mais próximo responde que o caixa foi marcado no mapa, a 9 metros">
+                  <source src="./assets/evidencias/nanbank/nanbank-atm-proximo.mp4" type="video/mp4">
+                </video>
+                <figcaption>O caixa mais próximo, marcado no mapa a 9 m. 8 segundos, sem som.</figcaption>
+              </figure>
+            </div>
+          </div>
+        </li>
+
+        <li class="timeline-step" data-state="game">
+          <p class="timeline-when">18/12 · 20h27</p>
+          <div class="timeline-card">
+            <div class="timeline-head"><h3>4. O kit VIP agora cai no Nanbank</h3><span class="news-status">No jogo de teste</span></div>
+            <p>O aviso "falta o dinheiro" aparecia porque o kit esperava o banco original do jogo, e não o Nanbank. Agora ele só conta como entregue quando o servidor confirma o crédito. No vídeo, o kit é resgatado, o saldo vai de R$ 10.000,00 para R$ 30.000,00 e o aviso final diz "Kit VIP BRONZE entregue".</p>
+            <figure class="timeline-media">
+              <video controls muted playsinline preload="none" width="1280" height="698" poster="./assets/evidencias/nanbank/nanbank-kit-vip.webp" aria-label="Vídeo de 28 segundos, sem som: o Nanbank abre com R$ 10.000,00, o kit VIP é resgatado no menu, o saldo sobe para R$ 30.000,00 e o aviso diz que o kit foi entregue">
+                <source src="./assets/evidencias/nanbank/nanbank-kit-vip.mp4" type="video/mp4">
+              </video>
+              <figcaption>O resgate do kit, do menu ao saldo novo. 28 segundos, sem som.</figcaption>
+            </figure>
+            <ul class="timeline-facts">
+              <li><b>Não paga duas vezes:</b> com o jogo fechado e aberto de novo, o kit aparece como já resgatado, e o servidor continua com um pagamento só.</li>
+              <li><b>Segundo kit:</b> um kit novo para o mesmo passaporte também foi pago uma única vez.</li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="timeline-step" data-state="game">
+          <p class="timeline-when">19/12 · madrugada</p>
+          <div class="timeline-card">
+            <div class="timeline-head"><h3>5. Saque e depósito no caixa eletrônico <small>V1</small></h3><span class="news-status">No jogo de teste</span></div>
+            <p>Os caixas eletrônicos do jogo ganharam a tela do Nanbank. O jogador escolhe um valor pronto, o mínimo, o máximo ou digita outro, confirma e recebe um comprovante com data e hora. No vídeo, um saque de R$ 100,00 leva a conta de R$ 7.000,00 para R$ 6.900,00, e os R$ 100,00 passam para o dinheiro em mãos.</p>
+            <div class="timeline-media timeline-videos timeline-phones">
+              <figure>
+                <video controls muted playsinline preload="none" width="564" height="696" poster="./assets/evidencias/nanbank/nanbank-caixa-saque.webp" aria-label="Vídeo de 25 segundos, sem som, filmado da tela do computador: um saque de R$ 100,00 no caixa do Nanbank, o comprovante e o personagem em frente ao caixa eletrônico">
+                  <source src="./assets/evidencias/nanbank/nanbank-caixa-saque.mp4" type="video/mp4">
+                </video>
+                <figcaption>O saque no caixa, filmado da tela do computador. 25 segundos, sem som.</figcaption>
+              </figure>
+            </div>
+            <ul class="timeline-facts">
+              <li><b>Uma tecla, uma operação:</b> segurar o Enter no botão de confirmar não repete o saque.</li>
+              <li><b>As contas fecham:</b> depois de 12 saques e 9 depósitos seguidos, os saldos bateram com os registros do servidor, e o dinheiro do jogo ficou igual.</li>
+              <li><b>Saldo na tela do jogo:</b> o banco e a carteira aparecem em reais e mudam quando o servidor paga ou cobra.</li>
+            </ul>
+            <p><strong>Ainda falta:</strong> testar com duas pessoas em PCs diferentes, terminar a revisão da V1 e levar o banco para a sala. Com o celular aberto, o saldo aparece só dentro do aplicativo. No mapa, ele ainda pode aparecer duas vezes por alguns segundos.</p>
           </div>
         </li>
       </ol>
+    </section>
+    <section class="shell section backstage" id="entregas" aria-labelledby="deliveries-title">
+      <div class="section-heading">
+        <p class="eyebrow"><b>12</b> Entregas da equipe</p>
+        <h2 id="deliveries-title">O que a equipe entregou de 14 a 19 de dezembro</h2>
+        <p>As entregas desses seis dias, da mais nova para a mais antiga. "Entregue" já foi aceita no projeto. "Em revisão" está pronta para a equipe conferir e ainda pode mudar.</p>
+      </div>
+      <ol class="deliveries">
+        <li class="delivery">
+          <p class="delivery-when">19/12</p>
+          <div><h3>Nanbank V1</h3><p>O banco no celular e no caixa eletrônico, com o dinheiro guardado no servidor. Conferido no jogo em um PC, com um jogador simulado. <a class="inline-link" href="#nanbank">Ver os vídeos</a>.</p></div>
+          <span class="news-status" data-tone="ongoing">Em revisão</span>
+        </li>
+        <li class="delivery">
+          <p class="delivery-when">18/12</p>
+          <div><h3>Banco de dados do Nanbank</h3><p>As tabelas de contas e movimentações foram aprovadas, e os ajustes pedidos já foram feitos. O saldo não pode ficar negativo, e um pedido repetido não paga duas vezes.</p></div>
+          <span class="news-status" data-tone="ongoing">Em revisão</span>
+        </li>
+        <li class="delivery">
+          <p class="delivery-when">18/12</p>
+          <div><h3>Voz sem cortes</h3><p>A voz por proximidade não corta mais com o jogo lento. <a class="inline-link" href="#voz">Ouvir o antes e depois</a>.</p></div>
+          <span class="news-status" data-tone="game">No jogo de teste</span>
+        </li>
+        <li class="delivery">
+          <p class="delivery-when">17/12</p>
+          <div><h3>Pacote do servidor novo</h3><p>Junta o criador de personagem, o rosto natural e as roupas numa versão só, para o próximo servidor. Os testes automáticos passaram. Falta conferir tudo junto no jogo e em vários PCs.</p></div>
+          <span class="news-status" data-tone="ongoing">Em revisão</span>
+        </li>
+        <li class="delivery">
+          <p class="delivery-when">17/12</p>
+          <div><h3>Pesquisa de multiplayer</h3><p>Um estudo de como outros projetos resolvem scripts, sincronia e voz, feito com documentação pública. Serve de ideia: o código do NanVI é escrito do zero.</p></div>
+          <span class="news-status" data-tone="ongoing">Em revisão</span>
+        </li>
+        <li class="delivery">
+          <p class="delivery-when">17/12</p>
+          <div><h3>Nan-Hook 1.0.0 documentado</h3><p>O carregador próprio ganhou a documentação completa, para toda a equipe criar módulos sobre ele. O Nanbank é um deles.</p></div>
+          <span class="news-status" data-tone="ongoing">Em revisão</span>
+        </li>
+        <li class="delivery">
+          <p class="delivery-when">16/12</p>
+          <div><h3>Base dos scripts do servidor</h3><p>Scripts em Lua próprios do NanVI, com contas e registros num banco de dados. Passou nos testes sem o jogo.</p></div>
+          <span class="news-status" data-tone="ongoing">Em andamento</span>
+        </li>
+        <li class="delivery">
+          <p class="delivery-when">15 e 16/12</p>
+          <div><h3>Launcher 0.2.1 a 0.2.4</h3><p>Tema de Natal, ícone novo, atualização do launcher separada da atualização dos mods e um save próprio para o servidor. O save do jogador não é alterado.</p></div>
+          <span class="news-status" data-tone="done">Entregue</span>
+        </li>
+        <li class="delivery">
+          <p class="delivery-when">15/12</p>
+          <div><h3>Carros e assentos, v9.8</h3><p>Troca de banco com o carro andando, dano igual para todos e menos carros em dobro. Foram 11 rodadas no jogo em um PC. Falta a rodada com duas pessoas.</p></div>
+          <span class="news-status" data-tone="ongoing">Em revisão</span>
+        </li>
+        <li class="delivery">
+          <p class="delivery-when">14/12</p>
+          <div><h3>Cargos, VIP e passaportes</h3><p>Entraram no menu do NanVI. No <a class="inline-link" href="#nanbank">vídeo do kit VIP</a>, dá para ver a página funcionando no jogo de teste.</p></div>
+          <span class="news-status" data-tone="done">Entregue</span>
+        </li>
+        <li class="delivery">
+          <p class="delivery-when">14/12</p>
+          <div><h3>Memória do motor LARP 1.3.1</h3><p>Correções no uso da memória de vídeo e no preparo dos efeitos gráficos. Os 565 testes do motor passaram. Falta medir os quadros por segundo no jogo.</p></div>
+          <span class="news-status" data-tone="done">Entregue</span>
+        </li>
+      </ol>
+      <p class="evidence-note"><strong>O próximo passo é o mesmo para quase tudo:</strong> jogar com a equipe em vários PCs.</p>
     </section>
   </main>
 

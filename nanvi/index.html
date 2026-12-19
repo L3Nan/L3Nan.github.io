@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0e0b12">
-  <meta name="description" content="Acompanhe o online do NanVI no GTA VI: servidor central, sincronia dos jogadores e carros, voz por proximidade, criador de personagem e oficina.">
+  <meta name="description" content="Acompanhe o online do NanVI no GTA VI: servidor central, sincronia dos jogadores e carros, voz por proximidade, criador de personagem, banco no celular e oficina.">
   <meta property="og:title" content="NanVI · O online em desenvolvimento">
   <meta property="og:description" content="Os marcos de desenvolvimento do multiplayer próprio do NanVI.">
   <meta property="og:url" content="https://l3nan.github.io/nanvi/">
@@ -14,9 +14,9 @@
   <link rel="icon" href="./assets/icone-nanvi.ico" sizes="16x16 32x32 48x48 64x64" type="image/x-icon">
   <link rel="preload" as="font" type="font/ttf" href="./assets/fonts/BarlowCondensed-Bold.ttf" crossorigin>
   <link rel="preload" as="image" href="./assets/nanvi-opening.png" media="(prefers-reduced-motion: no-preference)">
-  <link rel="stylesheet" href="./site.css?v=20">
+  <link rel="stylesheet" href="./site.css?v=21">
   <link rel="stylesheet" href="./opening.css?v=3">
-  <script src="./site.js?v=14" defer></script>
+  <script src="./site.js?v=15" defer></script>
 </head>
 <body id="topo">
   <div id="startup" hidden role="dialog" aria-modal="true" aria-label="Abertura do NanVI">
@@ -30,8 +30,8 @@
   <div id="page">
   <a class="skip" href="#principal">Pular para o conteúdo</a>
   <div class="meta-bar"><div class="shell meta-row">
-    <p>Atualizado em <strong data-updated>18 de dezembro de 2026</strong></p>
-    <p>Base: <strong>LARP 1.2.4</strong> · Testado em <strong>3 PCs</strong> · Servidor <strong>v36</strong></p>
+    <p>Atualizado em <strong data-updated>19 de dezembro de 2026</strong></p>
+    <p>Base: <strong>LARP 1.2.4</strong> · Testado em <strong>3 PCs</strong> · Servidor <strong>protocolo 96</strong></p>
   </div></div>
   <header class="site-header">
     <div class="shell header-row">
@@ -57,7 +57,7 @@
       <span class="art-credit">Arte do launcher NanVI</span>
     </section>
     <div class="results-strip"><dl class="shell results">
-      <div><dt>Servidor central</dt><dd>No ar <span>v36 · protocolo 95</span></dd></div>
+      <div><dt>Servidor central</dt><dd>No ar <span>protocolo 96 · mods 44</span></dd></div>
       <div><dt>Jogadores por perto</dt><dd>6 <span>ao mesmo tempo</span></dd></div>
       <div><dt>Teste dentro do jogo</dt><dd>3 <span>PCs</span></dd></div>
       <div><dt>Servidor no jogo</dt><dd>3 <span>PCs juntos</span></dd></div>
@@ -68,14 +68,14 @@
         <div class="section-heading">
           <p class="eyebrow"><b>01</b> Novidades</p>
           <h2 id="news-title">O que chegou desde o último teste</h2>
-          <p>Depois da partida em três PCs, a equipe colocou o servidor v36 no ar e avançou na sincronia, na voz, no criador de personagem e na oficina. Cada cartão mostra até onde o teste já foi. Logo abaixo ficam as <a class="inline-link" href="#evidencias">capturas do jogo de teste</a>.</p>
+          <p>Depois da partida em três PCs, a equipe atualizou o servidor e avançou na sincronia, na voz, no criador de personagem, no banco e na oficina. Cada cartão mostra até onde o teste já foi. A lista completa está nas <a class="inline-link" href="./bastidores.html#entregas">entregas de 14 a 19 de dezembro</a>. Logo abaixo ficam as <a class="inline-link" href="#evidencias">capturas do jogo de teste</a>.</p>
         </div>
         <div class="news-grid">
           <article class="news-card news-lead" data-state="done">
             <img src="./assets/sincronia-servidor.webp" loading="lazy" width="1600" height="900" alt="Diagrama do servidor central ligado a jogadores, carro e voz">
             <div class="news-body">
               <div class="news-head"><h3>Todos no mesmo mundo</h3><span class="news-status">No ar</span></div>
-              <p><strong>Servidor v36 no ar na VPS.</strong> O nanvi-server usa o protocolo 95 e entrega os mods da sala assinados; o launcher confere cada arquivo antes de abrir o jogo. A troca de versão leva cerca de 1 segundo e preserva o save, os nomes e os cargos.</p>
+              <p><strong>Servidor no ar na VPS.</strong> O nanvi-server usa o protocolo 96, com os mods na versão 44, e entrega os mods da sala assinados; o launcher confere cada arquivo antes de abrir o jogo. A troca de versão leva cerca de 1 segundo e preserva o save, os nomes e os cargos.</p>
               <ul class="news-list">
                 <li><b>Agachar e carregar NPC no ombro</b> chegam para a cópia do outro jogador.</li>
                 <li><b>Entrar e sair do carro com animação:</b> a cópia contorna o carro, abre a porta e senta no banco certo.</li>
@@ -107,10 +107,22 @@
             </div>
           </article>
           <article class="news-card news-lead" data-state="ongoing">
-            <img src="./assets/evidencias/nanbank/nanbank-no-celular.webp" loading="lazy" width="1280" height="704" alt="Celular do jogo na mão do personagem com o Nanbank aberto e saldo de R$ 20.000,00">
+            <img src="./assets/evidencias/nanbank/nanbank-v1-telas.webp" loading="lazy" width="1600" height="900" alt="Três telas do Nanbank: o Extrato e a transferência concluída de R$ 100,00 no celular do jogo, e o saque de R$ 100,00 no caixa eletrônico">
             <div class="news-body">
-              <div class="news-head"><h3>Nanbank</h3><span class="news-status">No jogo de teste</span></div>
-              <p><strong>O banco do NanVI abriu no celular do jogo em 18/12.</strong> O ícone fica junto com os outros aplicativos, a tela mostra o saldo da conta de teste e um crédito entrou na hora, sem reabrir. <a class="inline-link" href="./bastidores.html#nanbank">Veja o vídeo</a>. Ainda faltam os vídeos do Transferir, do Extrato, do saque e do depósito.</p>
+              <div class="news-head"><h3>Nanbank V1</h3><span class="news-status">No jogo de teste</span></div>
+              <p><strong>A primeira versão fechada do banco do NanVI ficou pronta em 19/12.</strong> O dinheiro fica guardado no servidor, e o dinheiro do jogo não é usado.</p>
+              <ul class="news-list">
+                <li><b>No celular:</b> saldo, Extrato, notificações, transferência por passaporte e o caixa mais próximo marcado no mapa.</li>
+                <li><b>No caixa eletrônico:</b> saque e depósito, com comprovante.</li>
+                <li><b>Kit VIP:</b> os R$ 20.000 entram no Nanbank, e o aviso final já diz "entregue".</li>
+              </ul>
+              <p>Testado em um PC, com um jogador simulado. Ainda passa por revisão e não chegou à sala. <a class="inline-link" href="./bastidores.html#nanbank">Veja os vídeos</a>.</p>
+            </div>
+          </article>
+          <article class="news-card news-wide" data-state="ongoing">
+            <div class="news-body">
+              <div class="news-head"><h3>Carros e assentos, v9.8</h3><span class="news-status">No jogo de teste</span></div>
+              <p><strong>Em revisão, depois de 11 rodadas no jogo em um PC.</strong> Dá para trocar de banco com o carro andando: Ctrl+1 vai para o volante, Ctrl+2 para o carona, e Ctrl+3 e Ctrl+4 para os bancos de trás. As cópias mostram o dano certo na lataria e no motor, e carros com o motor morto não explodem mais sozinhos na tela dos outros. Ainda faltam a rodada com duas pessoas e alguns problemas conhecidos, como um carro estacionado que às vezes aparece em dobro.</p>
             </div>
           </article>
           <article class="news-card news-wide" data-state="ongoing">
@@ -366,7 +378,7 @@
               </details>
               <details data-state="ongoing">
                 <summary><strong>Servidor central</strong><span>Em desenvolvimento</span></summary>
-                <p><strong>No ar na VPS, v36.</strong> Funcionou com jogadores reais: o nanvi-server reuniu os três PCs sem ninguém hospedar, manteve o relógio do mundo em comum e agora entrega os mods da sala. Seguimos melhorando a conexão e a sincronia.</p>
+                <p><strong>No ar na VPS, com o protocolo 96.</strong> Funcionou com jogadores reais: o nanvi-server reuniu os três PCs sem ninguém hospedar, manteve o relógio do mundo em comum e agora entrega os mods da sala. Seguimos melhorando a conexão e a sincronia.</p>
               </details>
               <details data-state="ongoing" open>
                 <summary><strong>Sincronia dos jogadores</strong><span>Em desenvolvimento</span></summary>
@@ -374,7 +386,7 @@
               </details>
               <details data-state="ongoing">
                 <summary><strong>Sincronia dos carros</strong><span>Em desenvolvimento</span></summary>
-                <p><strong>Funcional, em desenvolvimento para melhorias.</strong> Funcionou em três PCs. Os jogadores dividem o mesmo carro dentro do jogo, como motorista e passageiro, e o carro aparece em movimento para todos. Na v9.5, a cópia entra e sai do carro com animação pela porta certa e o passageiro não sai mais sozinho.</p>
+                <p><strong>Funcional, em desenvolvimento para melhorias.</strong> Funcionou em três PCs. Os jogadores dividem o mesmo carro dentro do jogo, como motorista e passageiro, e o carro aparece em movimento para todos. Na v9.5, a cópia entra e sai do carro com animação pela porta certa e o passageiro não sai mais sozinho. A v9.8, em revisão, traz a troca de banco com o carro andando e o dano igual para todos.</p>
               </details>
               <details data-state="ongoing">
                 <summary><strong>Agachar e carregar NPC</strong><span>Em desenvolvimento</span></summary>
@@ -386,7 +398,11 @@
               </details>
               <details data-state="ongoing">
                 <summary><strong>Nanbank</strong><span>No jogo de teste</span></summary>
-                <p><strong>Primeira prova no jogo de teste, com uma conta de teste.</strong> O banco abre no celular do jogo, mostra o saldo e atualiza na hora quando entra um crédito. Falta mostrar o Transferir, o Extrato, o saque e o depósito e testar com mais de um jogador. <a class="inline-link" href="./bastidores.html#nanbank">Ver o vídeo</a></p>
+                <p><strong>A V1 foi conferida no jogo em 19/12, em um PC.</strong> Saldo, Extrato e transferência no celular, saque e depósito no caixa eletrônico. No teste final, os valores bateram com os registros do servidor. Falta a rodada com duas pessoas, a revisão e a entrada na sala. <a class="inline-link" href="./bastidores.html#nanbank">Ver os vídeos</a></p>
+              </details>
+              <details data-state="ongoing">
+                <summary><strong>Cargos, VIP e passaportes</strong><span>No jogo de teste</span></summary>
+                <p><strong>No menu do jogo de teste.</strong> Cada jogador tem um número de passaporte, e o menu mostra o cargo, o nível VIP e o kit. O salário e o dinheiro do kit já caem no Nanbank. Falta a rodada em vários PCs.</p>
               </details>
             </div>
           </article>
@@ -414,11 +430,15 @@
               </details>
               <details data-state="done">
                 <summary><strong>Mods da sala assinados</strong><span>Concluída</span></summary>
-                <p><strong>No ar na VPS.</strong> O servidor v36 entrega o manifesto assinado e os 12 arquivos dos mods da sala, e o launcher confere a assinatura e a integridade de cada arquivo antes de abrir o jogo.</p>
+                <p><strong>No ar na VPS.</strong> O servidor entrega o manifesto assinado e os arquivos dos mods da sala, e o launcher confere a assinatura e a integridade de cada arquivo antes de abrir o jogo.</p>
               </details>
               <details data-state="ongoing">
                 <summary><strong>Nan-Hook e menu NanVI</strong><span>Em desenvolvimento</span></summary>
                 <p><strong>Abre no jogo de teste.</strong> O Nan-Hook carrega o menu NanVI, os scripts e o overlay. O menu tem o tema Vice Dusk e textos em português.</p>
+              </details>
+              <details data-state="ongoing">
+                <summary><strong>Scripts do servidor</strong><span>Em desenvolvimento</span></summary>
+                <p><strong>A base passou nos testes sem o jogo.</strong> O servidor ganha scripts próprios do NanVI, em Lua, com contas e registros num banco de dados. É sobre ela que o Nanbank foi feito. Ainda não está na sala.</p>
               </details>
               <details data-state="ongoing">
                 <summary><strong>Execução no motor</strong><span>Em desenvolvimento</span></summary>
@@ -515,7 +535,7 @@
             </details>
             <details id="etapa-servidor" name="etapas">
               <summary><span class="stage-label"><span class="stage-dot living" aria-hidden="true"></span><span>Servidor central</span></span><span class="stage-state living-text">Em desenvolvimento</span></summary>
-              <div class="stage-detail"><p>Com o nanvi-server, ninguém precisa hospedar: todos entram pelo servidor, que mantém o relógio do mundo, os nomes e o save com os carros e o lugar de cada jogador. Seguimos desenvolvendo para melhorar a conexão e a sincronia.</p><p><strong>Evidência</strong> Reuniu os três PCs do teste e está no ar na VPS com o protocolo 95, entregando os mods da sala assinados.</p></div>
+              <div class="stage-detail"><p>Com o nanvi-server, ninguém precisa hospedar: todos entram pelo servidor, que mantém o relógio do mundo, os nomes e o save com os carros e o lugar de cada jogador. Seguimos desenvolvendo para melhorar a conexão e a sincronia.</p><p><strong>Evidência</strong> Reuniu os três PCs do teste e está no ar na VPS com o protocolo 96, entregando os mods da sala assinados.</p></div>
             </details>
             <details id="etapa-pcs" name="etapas">
               <summary><span class="stage-label"><span class="stage-dot done" aria-hidden="true"></span><span>Validação em três PCs</span></span><span class="stage-state done-text">Concluída</span></summary>
