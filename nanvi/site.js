@@ -22,6 +22,12 @@ const agents = {
         answer: 'Sim. No teste em três PCs, os jogadores dividiram o mesmo carro como motorista e passageiro, e o carro apareceu em movimento para todos.',
         link: ['Ver o teste em três PCs', '#etapa-pcs'],
       },
+      {
+        label: 'O que é o Nanbank?',
+        terms: ['nanbank', 'banco', 'dinheiro', 'saldo', 'transferir', 'transferencia', 'extrato', 'saque', 'sacar', 'deposito', 'depositar', 'caixa eletronico', 'vip'],
+        answer: 'É o banco do NanVI, com o dinheiro guardado no servidor. No celular do jogo, mostra o saldo e o Extrato e transfere por passaporte. No caixa eletrônico, faz saque e depósito. A V1 funcionou no jogo de teste em um PC e ainda não chegou à sala.',
+        link: ['Ver os vídeos do Nanbank', './bastidores.html#nanbank'],
+      },
     ],
   },
   loader: {
