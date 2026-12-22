@@ -864,3 +864,21 @@ h1 em { filter: drop-shadow(0 0 18px #ff2bd666) drop-shadow(0 0 4px #ff6a3d88); 
   .site-header nav { order: 3; width: 100%; justify-content: space-between; }
 }
 @media (max-width: 400px) { .progress-grid { grid-template-columns: minmax(0, 1fr); } .progress-track { min-width: 0; } }
+/* v24 (21/12): criação de personagem e o que só o NanVI junta */
+.evidence-zoom { display: block; cursor: zoom-in; }
+.evidence-zoom img { display: block; width: 100%; height: auto; background: #0b0519; }
+.evidence-zoom:focus-visible { outline: 2px solid var(--nv-coral, #ff6a3d); outline-offset: -2px; }
+.evidence-menu .evidence-shot img { aspect-ratio: 1240 / 994; }
+.evidence-menu .evidence-shot > span { left: auto; right: 10px; top: 10px; bottom: auto; pointer-events: none; }
+.evidence-sub { margin-top: clamp(36px, 5vw, 56px); }
+@media (max-width: 760px) { .evidence-menu { grid-template-columns: 1fr; } }
+.evidence-heading p strong { color: #fff; }
+.evidence-card[data-state="done"] { --status-color: #35e0b0; }
+.evidence-card[data-state="ongoing"] { --status-color: #ffc14d; }
+.only-nanvi { margin-top: 24px; padding: clamp(20px, 3vw, 34px); border: 1px solid var(--line); border-radius: 16px; background: var(--panel); color: var(--ink-2, var(--muted)); }
+.only-nanvi h4 { color: #fff; font-family: var(--sans); font-weight: 800; letter-spacing: -.03em; font-size: clamp(1.3rem, 2.2vw, 1.7rem); line-height: 1.15; }
+.only-nanvi > p { max-width: 860px; margin-top: 10px; }
+.only-nanvi ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 32px; margin: 20px 0 0; padding-left: 20px; }
+.only-nanvi li::marker { color: var(--nv-coral, #ff6a3d); }
+.only-nanvi b { color: #fff; }
+@media (max-width: 760px) { .only-nanvi ul { grid-template-columns: 1fr; } }
