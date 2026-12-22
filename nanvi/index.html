@@ -14,7 +14,7 @@
   <link rel="icon" href="./assets/icone-nanvi.ico" sizes="16x16 32x32 48x48 64x64" type="image/x-icon">
   <link rel="preload" as="font" type="font/ttf" href="./assets/fonts/BarlowCondensed-Bold.ttf" crossorigin>
   <link rel="preload" as="image" href="./assets/nanvi-opening.png" media="(prefers-reduced-motion: no-preference)">
-  <link rel="stylesheet" href="./site.css?v=21">
+  <link rel="stylesheet" href="./site.css?v=20261221">
   <link rel="stylesheet" href="./opening.css?v=3">
   <script src="./site.js?v=15" defer></script>
 </head>
@@ -30,7 +30,7 @@
   <div id="page">
   <a class="skip" href="#principal">Pular para o conteúdo</a>
   <div class="meta-bar"><div class="shell meta-row">
-    <p>Atualizado em <strong data-updated>19 de dezembro de 2026</strong></p>
+    <p>Atualizado em <strong data-updated>21 de dezembro de 2026</strong></p>
     <p>Base: <strong>LARP 1.2.4</strong> · Testado em <strong>3 PCs</strong> · Servidor <strong>protocolo 96</strong></p>
   </div></div>
   <header class="site-header">
@@ -57,7 +57,7 @@
       <span class="art-credit">Arte do launcher NanVI</span>
     </section>
     <div class="results-strip"><dl class="shell results">
-      <div><dt>Servidor central</dt><dd>No ar <span>protocolo 96 · mods 44</span></dd></div>
+      <div><dt>Servidor central</dt><dd>No ar <span>protocolo 96 · mods 82</span></dd></div>
       <div><dt>Jogadores por perto</dt><dd>6 <span>ao mesmo tempo</span></dd></div>
       <div><dt>Teste dentro do jogo</dt><dd>3 <span>PCs</span></dd></div>
       <div><dt>Servidor no jogo</dt><dd>3 <span>PCs juntos</span></dd></div>
@@ -68,7 +68,7 @@
         <div class="section-heading">
           <p class="eyebrow"><b>01</b> Novidades</p>
           <h2 id="news-title">O que chegou desde o último teste</h2>
-          <p>Depois da partida em três PCs, a equipe atualizou o servidor e avançou na sincronia, na voz, no criador de personagem, no banco e na oficina. Cada cartão mostra até onde o teste já foi. A lista completa está nas <a class="inline-link" href="./bastidores.html#entregas">entregas de 14 a 19 de dezembro</a>. Logo abaixo ficam as <a class="inline-link" href="#evidencias">capturas do jogo de teste</a>.</p>
+          <p>Depois da partida em três PCs, a equipe atualizou o servidor e avançou na sincronia, na voz, no criador de personagem, no banco e na oficina. Cada cartão mostra até onde o teste já foi. A lista completa está nas <a class="inline-link" href="./bastidores.html#entregas">entregas de 14 a 19 de dezembro</a>. Logo abaixo ficam a <a class="inline-link" href="#criacao">criação de personagem</a>, o <a class="inline-link" href="#launcher-atual">launcher atual</a> e as <a class="inline-link" href="#evidencias">capturas do jogo de teste</a>.</p>
         </div>
         <div class="news-grid">
           <article class="news-card news-lead" data-state="done">
@@ -96,7 +96,7 @@
             <img src="./assets/criador-personagem.webp" loading="lazy" width="1600" height="900" alt="Menu do criador de personagem com carrossel de tons de pele e cores de cabelo">
             <div class="news-body">
               <div class="news-head"><h3>Criador de personagem</h3><span class="news-status">Em desenvolvimento</span></div>
-              <p><strong>Abre no jogo de teste pelo Nan-Hook.</strong> Roupas com prévia na hora, cabelo, 79 cores de cabelo e tons de pele em carrossel, além de altura, gordura, músculo e cada parte do corpo, no Jason e na Lucia. Em 16/12 ganhou as abas Rosto personalizado e Corpo personalizado e a opção Sem barba, testadas no jogo de teste (<a class="inline-link" href="#evidencias">veja as capturas</a>). Em 17/12, o rosto ganhou barras tiradas dos rostos reais do jogo, que mudam a pele de um jeito mais natural, e uma varredura conferiu no jogo de teste as roupas e os acessórios da Lucia: passaram 524 de 527 acessórios e 1.434 de 1.743 roupas, e o personagem voltou igual no fim. As peças que estouraram o tempo já têm um conserto, que ainda vai ser conferido no jogo. <a class="inline-link" href="./bastidores.html#roupas">Veja os bastidores das roupas</a>.</p>
+              <p><strong>Tela nova, com 82 barras só para a cabeça.</strong> Dá para esculpir testa, sobrancelhas, olhos, nariz, maçãs, boca, queixo, orelhas e pescoço, e não só escolher um rosto pronto. <a class="inline-link" href="#criacao">Veja como está ficando</a>. Tem também roupas com prévia na hora, cabelo, 79 cores de cabelo e tons de pele em carrossel, além de altura, gordura, músculo e cada parte do corpo, no Jason e na Lucia. Em 16/12 ganhou as abas Rosto personalizado e Corpo personalizado e a opção Sem barba, testadas no jogo de teste (<a class="inline-link" href="#evidencias">veja as capturas</a>). Em 17/12, o rosto ganhou barras tiradas dos rostos reais do jogo, que mudam a pele de um jeito mais natural, e uma varredura conferiu no jogo de teste as roupas e os acessórios da Lucia: passaram 524 de 527 acessórios e 1.434 de 1.743 roupas, e o personagem voltou igual no fim. As peças que estouraram o tempo já têm um conserto, que ainda vai ser conferido no jogo. <a class="inline-link" href="./bastidores.html#roupas">Veja os bastidores das roupas</a>.</p>
             </div>
           </article>
           <article class="news-card" data-state="ongoing">
@@ -131,6 +131,154 @@
               <p><strong>Abre no jogo de teste.</strong> O carregador próprio do NanVI abre o menu, os scripts e o overlay, com o tema Vice Dusk e textos em português.</p>
             </div>
           </article>
+        </div>
+
+        <div class="evidence creation" id="criacao" aria-labelledby="creation-title">
+          <div class="evidence-heading">
+            <h3 id="creation-title">Criação de personagem: a cabeça é sua, parte por parte</h3>
+            <p><strong>Você não escolhe só um rosto pronto da cidade: você esculpe o seu.</strong> São 82 barras em 10 regiões da cabeça: formato da cabeça, testa, sobrancelhas, olhos, nariz, maçãs, boca, queixo, orelhas e pescoço. Valem para o Jason e para a Lucia, e o boneco muda na hora.</p>
+            <p>Capturas de 21 de dezembro, no jogo de teste em um PC. Em cada par, a Lucia é a mesma: só as barras daquela região mudaram. Ela se mexe sozinha, por isso a pose varia um pouco. Clique numa foto para ver grande.</p>
+          </div>
+          <div class="evidence-grid">
+            <figure class="evidence-card wide" data-state="game">
+              <a class="evidence-zoom" href="./assets/evidencias/criacao/esculpir.webp" target="_blank" rel="noopener" aria-label="Abrir a imagem grande: Tela Esculpir do NanVI com as 7 barras do nariz ao lado da Lucia"><img src="./assets/evidencias/criacao/esculpir.webp" loading="lazy" width="1818" height="994" alt="Tela Esculpir do NanVI com as 7 barras do nariz ao lado da Lucia"></a>
+              <figcaption>
+                <span class="evidence-meta"><span class="evidence-topic">Tela nova</span><span class="news-status">No jogo de teste</span></span>
+                <strong>Esculpir</strong>
+                <span>À esquerda, as barras de cada parte da cabeça. No meio, o personagem ao vivo. À direita, o resumo do que você já mudou. A roda do mouse aproxima, e o botão esquerdo gira o personagem. O aviso "só você" marca as barras que os outros jogadores ainda não veem.</span>
+              </figcaption>
+            </figure>
+            <figure class="evidence-card wide" data-state="game">
+              <div class="evidence-pair evidence-menu">
+                <div class="evidence-shot"><a class="evidence-zoom" href="./assets/evidencias/criacao/nariz-menos.webp" target="_blank" rel="noopener" aria-label="Abrir a imagem grande: Lucia com o nariz mudado: curto e fino"><img src="./assets/evidencias/criacao/nariz-menos.webp" loading="lazy" width="1240" height="994" alt="Lucia com o nariz mudado: curto e fino"></a><span>Curto e fino</span></div>
+                <div class="evidence-shot"><a class="evidence-zoom" href="./assets/evidencias/criacao/nariz-mais.webp" target="_blank" rel="noopener" aria-label="Abrir a imagem grande: Lucia com o nariz mudado: longo e largo"><img src="./assets/evidencias/criacao/nariz-mais.webp" loading="lazy" width="1240" height="994" alt="Lucia com o nariz mudado: longo e largo"></a><span>Longo e largo</span></div>
+              </div>
+              <figcaption>
+                <span class="evidence-meta"><span class="evidence-topic">Nariz · 7 barras</span><span class="news-status">No jogo de teste</span></span>
+                <strong>Nariz</strong>
+                <span>Tamanho, altura, ponte, calombo, largura das asas e a ponta, para a frente e para cima.</span>
+              </figcaption>
+            </figure>
+            <figure class="evidence-card wide" data-state="game">
+              <div class="evidence-pair evidence-menu">
+                <div class="evidence-shot"><a class="evidence-zoom" href="./assets/evidencias/criacao/queixo-menos.webp" target="_blank" rel="noopener" aria-label="Abrir a imagem grande: Lucia com o queixo e a mandíbula mudados: fino"><img src="./assets/evidencias/criacao/queixo-menos.webp" loading="lazy" width="1240" height="994" alt="Lucia com o queixo e a mandíbula mudados: fino"></a><span>Fino</span></div>
+                <div class="evidence-shot"><a class="evidence-zoom" href="./assets/evidencias/criacao/queixo-mais.webp" target="_blank" rel="noopener" aria-label="Abrir a imagem grande: Lucia com o queixo e a mandíbula mudados: largo"><img src="./assets/evidencias/criacao/queixo-mais.webp" loading="lazy" width="1240" height="994" alt="Lucia com o queixo e a mandíbula mudados: largo"></a><span>Largo</span></div>
+              </div>
+              <figcaption>
+                <span class="evidence-meta"><span class="evidence-topic">Queixo · 14 barras</span><span class="news-status">No jogo de teste</span></span>
+                <strong>Queixo e mandíbula</strong>
+                <span>Largura e canto da mandíbula, comprimento, largura, ponta e covinha do queixo.</span>
+              </figcaption>
+            </figure>
+            <figure class="evidence-card wide" data-state="game">
+              <div class="evidence-pair evidence-menu">
+                <div class="evidence-shot"><a class="evidence-zoom" href="./assets/evidencias/criacao/olhos-menos.webp" target="_blank" rel="noopener" aria-label="Abrir a imagem grande: Lucia com os olhos mudados: fechados"><img src="./assets/evidencias/criacao/olhos-menos.webp" loading="lazy" width="1240" height="994" alt="Lucia com os olhos mudados: fechados"></a><span>Fechados</span></div>
+                <div class="evidence-shot"><a class="evidence-zoom" href="./assets/evidencias/criacao/olhos-mais.webp" target="_blank" rel="noopener" aria-label="Abrir a imagem grande: Lucia com os olhos mudados: abertos"><img src="./assets/evidencias/criacao/olhos-mais.webp" loading="lazy" width="1240" height="994" alt="Lucia com os olhos mudados: abertos"></a><span>Abertos</span></div>
+              </div>
+              <figcaption>
+                <span class="evidence-meta"><span class="evidence-topic">Olhos · 11 barras</span><span class="news-status">No jogo de teste</span></span>
+                <strong>Olhos</strong>
+                <span>Tamanho, distância, altura, inclinação, pálpebras, bolsas, olheiras, íris e pupila.</span>
+              </figcaption>
+            </figure>
+            <figure class="evidence-card wide" data-state="game">
+              <div class="evidence-pair evidence-menu">
+                <div class="evidence-shot"><a class="evidence-zoom" href="./assets/evidencias/criacao/sobrancelhas-menos.webp" target="_blank" rel="noopener" aria-label="Abrir a imagem grande: Lucia com as sobrancelhas mudadas: baixas"><img src="./assets/evidencias/criacao/sobrancelhas-menos.webp" loading="lazy" width="1240" height="994" alt="Lucia com as sobrancelhas mudadas: baixas"></a><span>Baixas</span></div>
+                <div class="evidence-shot"><a class="evidence-zoom" href="./assets/evidencias/criacao/sobrancelhas-mais.webp" target="_blank" rel="noopener" aria-label="Abrir a imagem grande: Lucia com as sobrancelhas mudadas: altas"><img src="./assets/evidencias/criacao/sobrancelhas-mais.webp" loading="lazy" width="1240" height="994" alt="Lucia com as sobrancelhas mudadas: altas"></a><span>Altas</span></div>
+              </div>
+              <figcaption>
+                <span class="evidence-meta"><span class="evidence-topic">Sobrancelhas · 4 barras</span><span class="news-status">No jogo de teste</span></span>
+                <strong>Sobrancelhas</strong>
+                <span>Altura, início, fim e quanto o arco avança.</span>
+              </figcaption>
+            </figure>
+            <figure class="evidence-card wide" data-state="game">
+              <div class="evidence-pair evidence-menu">
+                <div class="evidence-shot"><a class="evidence-zoom" href="./assets/evidencias/criacao/macas-menos.webp" target="_blank" rel="noopener" aria-label="Abrir a imagem grande: Lucia com as maçãs do rosto mudadas: cavadas"><img src="./assets/evidencias/criacao/macas-menos.webp" loading="lazy" width="1240" height="994" alt="Lucia com as maçãs do rosto mudadas: cavadas"></a><span>Cavadas</span></div>
+                <div class="evidence-shot"><a class="evidence-zoom" href="./assets/evidencias/criacao/macas-mais.webp" target="_blank" rel="noopener" aria-label="Abrir a imagem grande: Lucia com as maçãs do rosto mudadas: cheias"><img src="./assets/evidencias/criacao/macas-mais.webp" loading="lazy" width="1240" height="994" alt="Lucia com as maçãs do rosto mudadas: cheias"></a><span>Cheias</span></div>
+              </div>
+              <figcaption>
+                <span class="evidence-meta"><span class="evidence-topic">Maçãs · 8 barras</span><span class="news-status">No jogo de teste</span></span>
+                <strong>Maçãs e bochechas</strong>
+                <span>Maçãs para fora, para a frente e para cima, bochecha cheia ou cavada.</span>
+              </figcaption>
+            </figure>
+            <figure class="evidence-card wide" data-state="game">
+              <div class="evidence-pair evidence-menu">
+                <div class="evidence-shot"><a class="evidence-zoom" href="./assets/evidencias/criacao/boca-menos.webp" target="_blank" rel="noopener" aria-label="Abrir a imagem grande: Lucia com a boca mudada: lábios finos"><img src="./assets/evidencias/criacao/boca-menos.webp" loading="lazy" width="1240" height="994" alt="Lucia com a boca mudada: lábios finos"></a><span>Lábios finos</span></div>
+                <div class="evidence-shot"><a class="evidence-zoom" href="./assets/evidencias/criacao/boca-mais.webp" target="_blank" rel="noopener" aria-label="Abrir a imagem grande: Lucia com a boca mudada: lábios cheios"><img src="./assets/evidencias/criacao/boca-mais.webp" loading="lazy" width="1240" height="994" alt="Lucia com a boca mudada: lábios cheios"></a><span>Lábios cheios</span></div>
+              </div>
+              <figcaption>
+                <span class="evidence-meta"><span class="evidence-topic">Boca · 16 barras</span><span class="news-status">No jogo de teste</span></span>
+                <strong>Boca e lábios</strong>
+                <span>Lábio de cima e de baixo, cada um com volume e altura, cantos, arco do cupido e o sulco acima do lábio. As barras mexidas nestas duas fotos ficam mais abaixo na lista.</span>
+              </figcaption>
+            </figure>
+            <figure class="evidence-card wide" data-state="game">
+              <div class="evidence-pair evidence-menu">
+                <div class="evidence-shot"><a class="evidence-zoom" href="./assets/evidencias/criacao/testa-menos.webp" target="_blank" rel="noopener" aria-label="Abrir a imagem grande: Lucia com a testa mudada: reta"><img src="./assets/evidencias/criacao/testa-menos.webp" loading="lazy" width="1240" height="994" alt="Lucia com a testa mudada: reta"></a><span>Reta</span></div>
+                <div class="evidence-shot"><a class="evidence-zoom" href="./assets/evidencias/criacao/testa-mais.webp" target="_blank" rel="noopener" aria-label="Abrir a imagem grande: Lucia com a testa mudada: saliente"><img src="./assets/evidencias/criacao/testa-mais.webp" loading="lazy" width="1240" height="994" alt="Lucia com a testa mudada: saliente"></a><span>Saliente</span></div>
+              </div>
+              <figcaption>
+                <span class="evidence-meta"><span class="evidence-topic">Testa · 3 barras</span><span class="news-status">No jogo de teste</span></span>
+                <strong>Testa</strong>
+                <span>Testa saliente ou reta, têmporas e o osso entre as sobrancelhas.</span>
+              </figcaption>
+            </figure>
+            <figure class="evidence-card wide" data-state="game">
+              <div class="evidence-pair evidence-menu">
+                <div class="evidence-shot"><a class="evidence-zoom" href="./assets/evidencias/criacao/orelhas-menos.webp" target="_blank" rel="noopener" aria-label="Abrir a imagem grande: Lucia com as orelhas mudadas: pequenas"><img src="./assets/evidencias/criacao/orelhas-menos.webp" loading="lazy" width="1240" height="994" alt="Lucia com as orelhas mudadas: pequenas"></a><span>Pequenas</span></div>
+                <div class="evidence-shot"><a class="evidence-zoom" href="./assets/evidencias/criacao/orelhas-mais.webp" target="_blank" rel="noopener" aria-label="Abrir a imagem grande: Lucia com as orelhas mudadas: grandes"><img src="./assets/evidencias/criacao/orelhas-mais.webp" loading="lazy" width="1240" height="994" alt="Lucia com as orelhas mudadas: grandes"></a><span>Grandes</span></div>
+              </div>
+              <figcaption>
+                <span class="evidence-meta"><span class="evidence-topic">Orelhas · 8 barras</span><span class="news-status">No jogo de teste</span></span>
+                <strong>Orelhas</strong>
+                <span>Tamanho, abertura, altura, lóbulo e a ponta de cima.</span>
+              </figcaption>
+            </figure>
+            <figure class="evidence-card wide" data-state="game">
+              <div class="evidence-pair evidence-menu">
+                <div class="evidence-shot"><a class="evidence-zoom" href="./assets/evidencias/criacao/rosto-a.webp" target="_blank" rel="noopener" aria-label="Abrir a imagem grande: A Lucia com um rosto mais largo"><img src="./assets/evidencias/criacao/rosto-a.webp" loading="lazy" width="1240" height="994" alt="A Lucia com um rosto mais largo"></a><span>Rosto A</span></div>
+                <div class="evidence-shot"><a class="evidence-zoom" href="./assets/evidencias/criacao/rosto-b.webp" target="_blank" rel="noopener" aria-label="Abrir a imagem grande: A Lucia com um rosto mais fino"><img src="./assets/evidencias/criacao/rosto-b.webp" loading="lazy" width="1240" height="994" alt="A Lucia com um rosto mais fino"></a><span>Rosto B</span></div>
+              </div>
+              <figcaption>
+                <span class="evidence-meta"><span class="evidence-topic">Tudo junto</span><span class="news-status">No jogo de teste</span></span>
+                <strong>Duas pessoas, a mesma cabeça de base</strong>
+                <span>Nenhum rosto pronto foi escolhido aqui. Os rostos A e B saíram só das barras, com o mesmo cabelo e a mesma pele.</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="only-nanvi" aria-labelledby="only-title">
+            <h4 id="only-title">O que não achamos em nenhum outro</h4>
+            <p>Em 21 de dezembro comparamos com os três criadores de personagem públicos que encontramos para o GTA VI. Dois só deixam escolher rosto e peças prontas. O terceiro tem barras de rosto, 33 no conjunto padrão, e é feito para o modo história. Em nenhum deles achamos este conjunto:</p>
+            <ul>
+              <li><b>82 barras só para a cabeça</b>, em 10 regiões, dentro de um criador feito para jogar online.</li>
+              <li><b>Limites medidos nos rostos do jogo.</b> A faixa das barras da pele saiu das próprias cabeças do jogo, para o rosto continuar com cara de gente.</li>
+              <li><b>Um lado de cada vez.</b> Com a Simetria desligada, as partes que vêm em par ganham uma barra para cada lado.</li>
+              <li><b>Cada personagem guarda o seu.</b> Trocar de personagem não mistura os rostos, e um personagem novo começa do zero.</li>
+              <li><b>Sortear e voltar.</b> O sorteio monta um rosto novo com as barras, e o Zero devolve exatamente o de antes.</li>
+              <li><b>Caiu no meio? Continua.</b> Se o jogo fechar durante a criação, o personagem pela metade reabre de onde parou.</li>
+            </ul>
+            <p class="evidence-note"><strong>Ainda falta:</strong> a tela nova não chegou à sala. E as barras da pele, como nariz e testa, por enquanto só aparecem para quem criou o personagem; levar para os outros jogadores é o próximo passo.</p>
+          </div>
+        </div>
+
+        <div class="evidence" id="launcher-atual" aria-labelledby="launcher-title">
+          <div class="evidence-heading">
+            <h3 id="launcher-title">O launcher hoje</h3>
+            <p>Versão 0.2.6, de 20 de dezembro, já com o tema de Natal. Print do próprio launcher aberto, em 21 de dezembro.</p>
+          </div>
+          <div class="evidence-grid">
+            <figure class="evidence-card wide" data-state="done">
+              <img src="./assets/evidencias/launcher-0-2-6.webp" loading="lazy" width="1280" height="794" alt="Tela inicial do launcher NanVI 0.2.6 com tema de Natal, servidor online, perfis de desempenho e estado do jogo">
+              <figcaption>
+                <span class="evidence-meta"><span class="evidence-topic">Launcher 0.2.6</span><span class="news-status">Entregue</span></span>
+                <strong>Tudo num lugar só</strong>
+                <span>Mostra se o servidor está no ar e quantos estão jogando, troca o perfil gráfico, mede o jogo aberto e confere os mods da sala antes de entrar. Ele se atualiza sozinho.</span>
+              </figcaption>
+            </figure>
+          </div>
         </div>
 
         <div class="evidence" id="evidencias" aria-labelledby="evidence-title">
