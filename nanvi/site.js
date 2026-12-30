@@ -25,8 +25,8 @@ const agents = {
       {
         label: 'O que é o Nanbank?',
         terms: ['nanbank', 'banco', 'dinheiro', 'saldo', 'transferir', 'transferencia', 'extrato', 'saque', 'sacar', 'deposito', 'depositar', 'caixa eletronico', 'vip'],
-        answer: 'É o banco do NanVI, com o dinheiro guardado no servidor. No celular do jogo, mostra o saldo e o Extrato e transfere por passaporte. No caixa eletrônico, faz saque e depósito. A V1 funcionou no jogo de teste em um PC e ainda não chegou à sala.',
-        link: ['Ver os vídeos do Nanbank', './bastidores.html#nanbank'],
+        answer: 'É o banco do NanVI, com o dinheiro guardado no servidor. No celular do jogo, mostra o saldo e o extrato e faz transferência. No caixa eletrônico, faz saque e depósito. Está no jogo de teste.',
+        link: ['Ver o Nanbank no giro', '#giro-nanbank'],
       },
     ],
   },
@@ -42,7 +42,7 @@ const agents = {
       {
         label: 'Como as peças se conectam?',
         terms: ['launcher', 'integracao', 'ponte', 'adaptador', 'como as pecas', 'servidor'],
-        answer: 'O launcher cria a sessão e organiza os convites. O Mod Loader prepara a ponte com o jogo. O mult-nanVi envia e recebe o estado dos jogadores e veículos. O servidor central reúne todos sem ninguém hospedar.',
+        answer: 'O launcher conecta você ao servidor e prepara os mods. O Mod Loader prepara a ponte com o jogo. O mult-nanVi envia e recebe o estado dos jogadores e veículos. O servidor central reúne todos sem ninguém hospedar.',
         link: ['Entender os componentes', '#projeto'],
       },
       {
@@ -57,9 +57,9 @@ const agents = {
     name: 'Agente Lançamento',
     topics: [
       {
-        label: 'Quando posso baixar para Windows?',
+        label: 'Quando sai a versão pública?',
         terms: ['windows', 'baixar', 'baixo', 'download', 'downloads', 'instalar', 'instalador', 'versao', 'quando chega', 'lancamento', 'liberar', 'prazo'],
-        answer: 'A versão pública para Windows está em desenvolvimento. O online já foi testado em três PCs, mas só será liberado quando estiver estável e completo para entrar e explorar a City NanVI.',
+        answer: 'A versão pública para Windows está em desenvolvimento. O online já foi testado em três PCs, mas a versão só sai quando estiver estável e completo para entrar e explorar a City NanVI.',
         link: ['Ver a versão Windows', '#lancamento'],
       },
       {
@@ -338,4 +338,87 @@ if (updated) {
       updated.title = 'Horário de Brasília';
     })
     .catch(() => {});
+}
+
+// Giro pela cidade: uma parada por vez. Quando o vídeo acaba, passa para a próxima; sem JavaScript, todas aparecem em lista.
+const tour = document.querySelector('.tour');
+if (tour) {
+  const links = [...tour.querySelectorAll('.tour-rail a')];
+  const stops = [...tour.querySelectorAll('.stop')];
+  const rail = tour.querySelector('.tour-rail');
+  const pause = tour.querySelector('.tour-pause');
+  let current = 0;
+  let visible = false;
+  let paused = motion.matches;
+  let timer;
+
+  function run() {
+    clearTimeout(timer);
+    stops.forEach((stop, index) => {
+      const video = stop.querySelector('video');
+      if (!video) return;
+      if (index === current && visible && !paused) video.play().catch(() => {});
+      else video.pause();
+    });
+    if (visible && !paused && !stops[current].querySelector('video')) timer = setTimeout(() => show(current + 1), 7000);
+    tour.classList.toggle('running', visible && !paused);
+  }
+  function show(index) {
+    current = (index + stops.length) % stops.length;
+    stops.forEach((stop, i) => { stop.hidden = i !== current; });
+    links.forEach((link, i) => {
+      if (i === current) link.setAttribute('aria-current', 'true');
+      else link.removeAttribute('aria-current');
+    });
+    const link = links[current];
+    rail.scrollTo({ left: link.offsetLeft - (rail.clientWidth - link.offsetWidth) / 2, behavior: motion.matches ? 'auto' : 'smooth' });
+    const video = stops[current].querySelector('video');
+    if (video) video.currentTime = 0;
+    run();
+  }
+  function label() {
+    pause.textContent = paused ? 'Continuar o giro' : 'Pausar o giro';
+    pause.setAttribute('aria-pressed', String(paused));
+  }
+  function indexOf(hash) { return stops.findIndex((stop) => '#' + stop.id === hash); }
+
+  tour.classList.add('ready');
+  for (const video of tour.querySelectorAll('video')) {
+    video.controls = false;
+    video.addEventListener('ended', () => show(current + 1));
+  }
+  pause.hidden = false;
+  pause.addEventListener('click', () => { paused = !paused; label(); run(); });
+  document.addEventListener('click', (event) => {
+    const link = event.target.closest?.('a[href^="#"]');
+    const index = link ? indexOf(link.hash) : -1;
+    if (index < 0) return;
+    event.preventDefault();
+    show(index);
+    if (!rail.contains(link)) document.querySelector('#giro').scrollIntoView();
+  });
+  addEventListener('hashchange', () => {
+    const index = indexOf(location.hash);
+    if (index < 0) return;
+    show(index);
+    document.querySelector('#giro').scrollIntoView();
+  });
+  new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; run(); }, { threshold: .35 })
+    .observe(tour.querySelector('.tour-stage'));
+  label();
+  show(Math.max(0, indexOf(location.hash)));
+  if (indexOf(location.hash) >= 0) document.querySelector('#giro').scrollIntoView();
+}
+
+// Depois que a página rola, o logo ganha fundo para não se misturar com o que passa embaixo.
+const markScroll = () => document.documentElement.classList.toggle('scrolled', scrollY > 24);
+addEventListener('scroll', markScroll, { passive: true });
+markScroll();
+
+// Vídeos de fundo: só tocam na tela e respeitam quem prefere menos movimento.
+for (const video of document.querySelectorAll('[data-ambient]')) {
+  new IntersectionObserver(([entry]) => {
+    if (entry.isIntersecting && !motion.matches) video.play().catch(() => {});
+    else video.pause();
+  }, { threshold: .2 }).observe(video);
 }
