@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0e0b12">
+  <meta name="theme-color" content="#f3f4f6">
   <meta name="description" content="Bastidores do NanVI: o rosto editável no GTA VI, a conferência das roupas no jogo, a voz por proximidade, o banco no celular e no caixa eletrônico e as entregas da equipe, passo a passo.">
   <meta property="og:title" content="NanVI · Bastidores">
   <meta property="og:description" content="O rosto editável, as roupas, a voz e o banco do NanVI, passo a passo, com o que já foi visto no jogo de teste.">
@@ -13,26 +13,117 @@
   <link rel="canonical" href="https://l3nan.github.io/nanvi/bastidores.html">
   <link rel="icon" href="./assets/icone-nanvi.ico" sizes="16x16 32x32 48x48 64x64" type="image/x-icon">
   <link rel="stylesheet" href="./site.css?v=21">
+  <link rel="stylesheet" href="./editorial.css">
+  <link rel="stylesheet" href="./tema-claro.css">
+  <link rel="stylesheet" href="./cidade.css">
 </head>
 <body id="topo" class="backstage-page">
   <div id="page">
   <a class="skip" href="#principal">Pular para o conteúdo</a>
-  <div class="meta-bar"><div class="shell meta-row">
-    <p>Bastidores atualizados em <strong>19 de dezembro de 2026</strong></p>
-    <p>Jogo de teste: <strong>LARP 1.3.1</strong> · <strong>1 PC</strong> · fora do pacote da sala</p>
-  </div></div>
   <header class="site-header">
     <div class="shell header-row">
       <a class="brand" href="./" aria-label="NanVI, página inicial"><img src="./assets/nanvi.webp" width="185" height="82" alt="NanVI"></a>
       <nav aria-label="Navegação principal">
-        <a href="./#novidades">Novidades <small>o que chegou</small></a><a href="./#progresso">Progresso <small>o que passou</small></a><a href="./#desenvolvimento">Etapas <small>até a partida</small></a><a href="./bastidores.html" aria-current="page">Bastidores <small>do rosto ao banco</small></a><a href="./#projeto">Tecnologia <small>como funciona</small></a><a href="./#agentes">Agentes <small>tire dúvidas</small></a>
+        <a href="./#giro">A cidade</a><a href="./#progresso">Progresso</a><a href="./#novidades">Novidades</a><a href="./#criacao">Personagem</a><a href="./bastidores.html" aria-current="page">Bastidores</a><a href="./#agentes">Dúvidas</a>
       </nav>
+      <a class="header-release" href="./#launcher-atual">Launcher</a>
     </div>
   </header>
   <main id="principal" tabindex="-1">
+    <section class="shell section" id="celular" aria-labelledby="celular-title">
+      <div class="section-heading"><h2 id="celular-title">Capturas mais recentes</h2>
+        <p>Vídeos curtos gravados no jogo de teste e a tela atual do launcher.</p>
+      </div>
+      <div class="new-proof">
+        <figure><a href="./assets/novas-evidencias/launcher.jpg"><img src="./assets/giro/launcher.webp" width="1600" height="1000" loading="lazy" alt="Aba Servidores do launcher do NanVI, com a sala NanVI Vice City em destaque"></a><figcaption><strong>Launcher</strong><span class="entry-date"><time datetime="2026-12-29">29 de dezembro</time></span></figcaption></figure>
+        <figure><video src="./assets/giro/regras.mp4" poster="./assets/giro/regras.webp" width="1280" height="720" muted controls playsinline preload="none" aria-label="Tela Regras da cidade, com quatro cartões e a caixa de concordância marcada. Vídeo sem som."></video><figcaption><strong>Regras</strong><span class="entry-date"><time datetime="2026-12-30">30 de dezembro</time></span></figcaption></figure>
+        <figure><video src="./assets/giro/personagem.mp4" poster="./assets/giro/personagem.webp" width="1280" height="720" muted controls playsinline preload="none" aria-label="Criador de personagem: barras do rosto, cabelo, barba e roupas do personagem Davi Rocha. Vídeo sem som."></video><figcaption><strong>Personagem</strong><span class="entry-date"><time datetime="2026-12-30">30 de dezembro</time></span></figcaption></figure>
+        <figure><video src="./assets/giro/menu.mp4" poster="./assets/giro/menu.webp" width="1280" height="720" muted controls playsinline preload="none" aria-label="Menu do NanVI aberto com o mouse passando por Personagem, Animações e Voz por proximidade. Vídeo sem som."></video><figcaption><strong>Menu</strong><span class="entry-date"><time datetime="2026-12-30">30 de dezembro</time></span></figcaption></figure>
+        <figure><video src="./assets/giro/concessionaria.mp4" poster="./assets/giro/concessionaria.webp" width="1280" height="720" muted controls playsinline preload="none" aria-label="Painel da concessionária de luxo com quinze carros e a compra de um Banshee. Vídeo sem som."></video><figcaption><strong>Concessionária</strong><span class="entry-date"><time datetime="2026-12-30">30 de dezembro</time></span></figcaption></figure>
+        <figure><video src="./assets/giro/rua.mp4" poster="./assets/giro/rua.webp" width="1280" height="720" muted controls playsinline preload="none" aria-label="Banshee vermelho saindo do estacionamento, com o velocímetro do NanVI no canto. Vídeo sem som."></video><figcaption><strong>Velocímetro</strong><span class="entry-date"><time datetime="2026-12-30">30 de dezembro</time></span></figcaption></figure>
+        <figure><video src="./assets/giro/nanbank.mp4" poster="./assets/giro/nanbank.webp" width="1280" height="720" muted controls playsinline preload="none" aria-label="Extrato do Nanbank aberto no celular dentro do jogo. Vídeo sem som."></video><figcaption><strong>Nanbank</strong><span class="entry-date"><time datetime="2026-12-30">30 de dezembro</time></span></figcaption></figure>
+        <figure><video src="./assets/giro/nanchat.mp4" poster="./assets/giro/nanchat.webp" width="1280" height="720" muted controls playsinline preload="none" aria-label="Ligação do NanChat sendo atendida no celular dentro do jogo. Vídeo sem som."></video><figcaption><strong>NanChat</strong><span class="entry-date"><time datetime="2026-12-30">30 de dezembro</time></span></figcaption></figure>
+        <figure><video src="./assets/giro/voz.mp4" poster="./assets/giro/voz.webp" width="1280" height="720" muted controls playsinline preload="none" aria-label="Dois personagens conversam no jardim, e um aviso mostra que Marina Costa está falando. Vídeo sem som."></video><figcaption><strong>Voz</strong><span class="entry-date"><time datetime="2026-12-30">30 de dezembro</time></span></figcaption></figure>
+        <figure><video src="./assets/giro/foto-perfil.mp4" poster="./assets/giro/foto-perfil.webp" width="1280" height="720" muted controls playsinline preload="none" aria-label="Tirando a foto de perfil do personagem para o NanChat. Vídeo sem som."></video><figcaption><strong>Foto de perfil</strong><span class="entry-date"><time datetime="2026-12-30">30 de dezembro</time></span></figcaption></figure>
+      </div>
+    </section>
+    <section class="shell section backstage" id="entregas" aria-labelledby="deliveries-title">
+      <div class="section-heading">
+        <h2 id="deliveries-title">Entregas e testes de dezembro</h2>
+        <p>Marcos registrados pela equipe, dos mais recentes aos mais antigos. As datas identificam quando cada teste, entrega ou proposta foi registrado.</p>
+      </div>
+      <ol class="deliveries">
+        <li class="delivery"><p class="delivery-when"><time datetime="2026-12-30">30/12</time></p><div><h3>Regras da cidade</h3><p>Quem entra lê, marca que concorda e só então desce para a rua.</p></div><span class="news-status" data-tone="game">No jogo de teste</span></li>
+        <li class="delivery"><p class="delivery-when"><time datetime="2026-12-30">30/12</time></p><div><h3>Rosto padrão do NanVI</h3><p>O personagem novo passa a começar com um rosto feito por nós, e não com o dos protagonistas do jogo.</p></div><span class="news-status" data-tone="ongoing">Em desenvolvimento</span></li>
+        <li class="delivery"><p class="delivery-when"><time datetime="2026-12-30">30/12</time></p><div><h3>Caixa eletrônico</h3><p>Ao terminar, ele se despede e fecha sozinho. O mouse também passa a clicar nos botões.</p></div><span class="news-status" data-tone="ongoing">Em desenvolvimento</span></li>
+        <li class="delivery"><p class="delivery-when"><time datetime="2026-12-29">29/12</time></p><div><h3>Launcher 0.3.0</h3><p>Visual novo, conexão mostrada passo a passo e o aviso de Conectado quando o jogo entra na sala.</p></div><span class="news-status" data-tone="done">Na versão atual</span></li>
+        <li class="delivery"><p class="delivery-when"><time datetime="2026-12-28">28/12</time></p><div><h3>Visual claro no jogo inteiro</h3><p>Menu, criador, avisos, velocímetro e tela de carregar agora falam a mesma língua.</p></div><span class="news-status" data-tone="game">No jogo de teste</span></li>
+        <li class="delivery"><p class="delivery-when"><time datetime="2026-12-28">28/12</time></p><div><h3>NanChat</h3><p>Mensagens, ligações e foto de perfil no celular do jogo.</p></div><span class="news-status" data-tone="game">No jogo de teste</span></li>
+        <li class="delivery"><p class="delivery-when"><time datetime="2026-12-28">28/12</time></p><div><h3>Morrer não custa dinheiro</h3><p>Quem morre ou é preso na sala não perde nada do Nanbank.</p></div><span class="news-status" data-tone="game">No jogo de teste</span></li>
+        <li class="delivery"><p class="delivery-when"><time datetime="2026-12-27">27/12</time></p><div><h3>Imóveis</h3><p>O plano da compra de casas foi aprovado: dono, decoração e moradores autorizados.</p></div><span class="news-status" data-tone="ongoing">Em desenvolvimento</span></li>
+        <li class="delivery"><p class="delivery-when"><time datetime="2026-12-26">26/12</time></p><div><h3>Itens no chão, semáforos e portas</h3><p>O que você joga fora cai no chão, e quem chegar perto pode pegar. Semáforos têm a mesma cor para todos, e a porta que um abre fica aberta para os outros.</p></div><span class="news-status" data-tone="done">Na sala</span></li>
+        <li class="delivery"><p class="delivery-when"><time datetime="2026-12-25">25/12</time></p><div><h3>Compra de carro pelo Nanbank</h3><p>Cobrança única, e o carro continua guardado depois de reiniciar o servidor de teste.</p></div><span class="news-status" data-tone="game">No jogo de teste</span></li>
+        <li class="delivery"><p class="delivery-when"><time datetime="2026-12-23">23/12</time></p><div><h3>Inventário com 32 itens</h3><p>Kit médico, comida, ferramentas, algema e celular com número próprio, à venda nas lojas de conveniência.</p></div><span class="news-status" data-tone="game">No jogo de teste</span></li>
+        <li class="delivery">
+          <p class="delivery-when">19/12</p>
+          <div><h3>Nanbank V1</h3><p>O banco no celular e no caixa eletrônico, com o dinheiro guardado no servidor. Conferido no jogo em um PC, com um jogador simulado. <a class="inline-link" href="#nanbank">Ver os vídeos</a>.</p></div>
+          <span class="news-status" data-tone="ongoing">Em revisão</span>
+        </li>
+        <li class="delivery">
+          <p class="delivery-when">18/12</p>
+          <div><h3>Banco de dados do Nanbank</h3><p>As tabelas de contas e movimentações foram aprovadas, e os ajustes pedidos já foram feitos. O saldo não pode ficar negativo, e um pedido repetido não paga duas vezes.</p></div>
+          <span class="news-status" data-tone="ongoing">Em revisão</span>
+        </li>
+        <li class="delivery">
+          <p class="delivery-when">18/12</p>
+          <div><h3>Voz sem cortes</h3><p>A voz por proximidade não corta mais com o jogo lento. <a class="inline-link" href="#voz">Ouvir o antes e depois</a>.</p></div>
+          <span class="news-status" data-tone="game">No jogo de teste</span>
+        </li>
+        <li class="delivery">
+          <p class="delivery-when">17/12</p>
+          <div><h3>Pacote do servidor novo</h3><p>Junta o criador de personagem, o rosto natural e as roupas numa versão só, para o próximo servidor. Os testes automáticos passaram. Falta conferir tudo junto no jogo e em vários PCs.</p></div>
+          <span class="news-status" data-tone="ongoing">Em revisão</span>
+        </li>
+        <li class="delivery">
+          <p class="delivery-when">17/12</p>
+          <div><h3>Pesquisa de multiplayer</h3><p>Um estudo de como outros projetos resolvem scripts, sincronia e voz, feito com documentação pública. Serve de ideia: o código do NanVI é escrito do zero.</p></div>
+          <span class="news-status" data-tone="ongoing">Em revisão</span>
+        </li>
+        <li class="delivery">
+          <p class="delivery-when">17/12</p>
+          <div><h3>Nan-Hook 1.0.0 documentado</h3><p>O carregador próprio ganhou a documentação completa, para toda a equipe criar módulos sobre ele. O Nanbank é um deles.</p></div>
+          <span class="news-status" data-tone="ongoing">Em revisão</span>
+        </li>
+        <li class="delivery">
+          <p class="delivery-when">16/12</p>
+          <div><h3>Base dos scripts do servidor</h3><p>Scripts em Lua próprios do NanVI, com contas e registros num banco de dados. Passou nos testes sem o jogo.</p></div>
+          <span class="news-status" data-tone="ongoing">Em andamento</span>
+        </li>
+        <li class="delivery">
+          <p class="delivery-when">15 e 16/12</p>
+          <div><h3>Launcher 0.2.1 a 0.2.4</h3><p>Tema de Natal, ícone novo, atualização do launcher separada da atualização dos mods e um save próprio para o servidor. O save do jogador não é alterado.</p></div>
+          <span class="news-status" data-tone="done">Entregue</span>
+        </li>
+        <li class="delivery">
+          <p class="delivery-when">15/12</p>
+          <div><h3>Carros e assentos, v9.8</h3><p>Troca de banco com o carro andando, dano igual para todos e menos carros em dobro. Foram 11 rodadas no jogo em um PC. Falta a rodada com duas pessoas.</p></div>
+          <span class="news-status" data-tone="ongoing">Em revisão</span>
+        </li>
+        <li class="delivery">
+          <p class="delivery-when">14/12</p>
+          <div><h3>Cargos, VIP e passaportes</h3><p>Entraram no menu do NanVI. No <a class="inline-link" href="#nanbank">vídeo do kit VIP</a>, dá para ver a página funcionando no jogo de teste.</p></div>
+          <span class="news-status" data-tone="done">Entregue</span>
+        </li>
+        <li class="delivery">
+          <p class="delivery-when">14/12</p>
+          <div><h3>Memória do motor LARP 1.3.1</h3><p>Correções no uso da memória de vídeo e no preparo dos efeitos gráficos. Os 565 testes do motor passaram. Falta medir os quadros por segundo no jogo.</p></div>
+          <span class="news-status" data-tone="done">Entregue</span>
+        </li>
+      </ol>
+      <p class="evidence-note"><strong>O próximo passo é o mesmo para quase tudo:</strong> jogar com a equipe em vários PCs.</p>
+    </section>
     <section class="shell section backstage" aria-labelledby="backstage-title">
       <div class="section-heading">
-        <p class="eyebrow"><b>07</b> Bastidores</p>
         <h2 id="backstage-title">Como estamos chegando a um rosto editável</h2>
         <p>O GTA VI não tem um criador de rosto aberto para mods. Para o NanVI ter rostos diferentes no Jason e na Lucia, a equipe estudou o jogo por dentro e testou cada passo num PC com o jogo de teste. Esta página conta o caminho até aqui, na ordem em que aconteceu, e diz em cada passo até onde o teste foi.</p>
         <p class="backstage-legend"><span class="news-status" data-tone="game">No jogo de teste</span> visto no jogo, em um PC · <span class="news-status" data-tone="test">Em teste</span> funciona no jogo de teste, mas ainda não vai para os outros jogadores · <span class="news-status" data-tone="extra">Bastidores</span> feito sem abrir o jogo · <span class="news-status" data-tone="ongoing">Em andamento</span> sendo feito agora</p>
@@ -115,7 +206,7 @@
               <li><b>Pesos que seguem o osso:</b> espalhar a mudança pelos vizinhos da malha, do jeito que a pele real acompanha o osso por baixo, para a borda não aparecer.</li>
               <li><b>Variação de rostos reais:</b> deixar as barras e o Aleatório natural dentro do que rostos humanos de verdade variam na testa, na mandíbula, no queixo e nas maçãs.</li>
             </ul>
-            <p><strong>Os primeiros resultados chegaram.</strong> Sem o jogo, as barras naturais não quebraram o rosto em nenhuma das 80 pontas de barra nem em 200 rostos aleatórios por personagem; as de antes quebravam 12 pontas e 10 rostos no Jason. Depois, dez frentes de ajuste (nariz, testa, orelhas, maçãs, mandíbula, olhos, boca, formatos, luz e a bateria de testes) viraram uma tabela só, que rodou no jogo de teste: 36 blocos, nenhum sem resposta, e o jogo devolveu todas as cópias de malha que fez. As comparações estão logo abaixo, e as fotos no jogo, nas <a class="inline-link" href="./#evidencias">capturas da página inicial</a>.</p>
+            <p><strong>Os primeiros resultados chegaram.</strong> Sem o jogo, as barras naturais não quebraram o rosto em nenhuma das 80 pontas de barra nem em 200 rostos aleatórios por personagem; as de antes quebravam 12 pontas e 10 rostos no Jason. Depois, dez frentes de ajuste (nariz, testa, orelhas, maçãs, mandíbula, olhos, boca, formatos, luz e a bateria de testes) viraram uma tabela só, que rodou no jogo de teste: 36 blocos, nenhum sem resposta, e o jogo devolveu todas as cópias de malha que fez. As comparações estão logo abaixo, e as fotos no jogo, nas <a class="inline-link" href="#evidencias">capturas da página inicial</a>.</p>
           </div>
         </li>
       </ol>
@@ -123,7 +214,6 @@
 
     <section class="shell section backstage-compare" id="antes-e-depois" aria-labelledby="compare-title">
       <div class="section-heading">
-        <p class="eyebrow"><b>08</b> Antes e depois</p>
         <h2 id="compare-title">Antes e depois: rosto natural</h2>
         <p>As comparações do passo 5, feitas sem o jogo e com a mesma câmera: o Jason com as regiões de antes e com os pesos novos, cada parte no máximo de hoje. São as quatro partes que mais marcam um rosto.</p>
       </div>
@@ -173,11 +263,10 @@
           </figcaption>
         </figure>
       </div>
-      <p class="evidence-note"><strong>Ainda falta:</strong> levar a pele do rosto para os outros jogadores e conferir tudo numa partida em vários PCs. Nada desta página chegou à sala por enquanto. <a class="inline-link" href="./#mapeamento">Veja também o mapeamento dos personagens</a>.</p>
+      <p class="evidence-note"><strong>Ainda falta:</strong> levar a pele do rosto para os outros jogadores e conferir tudo numa partida em vários PCs. Nada desta página chegou à sala por enquanto. <a class="inline-link" href="#mapeamento">Veja também o mapeamento dos personagens</a>.</p>
     </section>
     <section class="shell section backstage" id="roupas" aria-labelledby="clothes-title">
       <div class="section-heading">
-        <p class="eyebrow"><b>09</b> Bastidores das roupas</p>
         <h2 id="clothes-title">Cada peça conferida no jogo</h2>
         <p>O criador do NanVI lista as roupas, os acessórios e os cortes de cabelo que o próprio jogo tem. Uma lista tirada só dos nomes engana: há peças que não servem no corpo do outro personagem e peças que o jogo demora a montar. Por isso cada lista passa por uma varredura no jogo de teste, que veste peça por peça, fotografa e anota o resultado.</p>
       </div>
@@ -227,7 +316,6 @@
 
     <section class="shell section backstage" id="voz" aria-labelledby="voice-title">
       <div class="section-heading">
-        <p class="eyebrow"><b>10</b> Bastidores da voz</p>
         <h2 id="voice-title">A voz que cortava</h2>
         <p>A voz por proximidade foi testada no jogo de teste com um jogador simulado, um bot que fala sem parar ao lado do jogador, num lugar plano. Os vídeos têm som: use fones para ouvir de que lado vem a voz.</p>
       </div>
@@ -268,7 +356,6 @@
 
     <section class="shell section backstage" id="nanbank" aria-labelledby="bank-title">
       <div class="section-heading">
-        <p class="eyebrow"><b>11</b> Bastidores do banco</p>
         <h2 id="bank-title">O Nanbank, do celular ao caixa eletrônico</h2>
         <p>O Nanbank é o banco do NanVI. Ele fica no celular do próprio GTA VI, junto com os outros aplicativos, e nos caixas eletrônicos da cidade. O dinheiro fica guardado no servidor. Estas são as provas no jogo de teste, em um PC, com contas de teste e um jogador simulado. Nos vídeos do celular, a imagem foi cortada em volta do aparelho e clareada.</p>
       </div>
@@ -393,78 +480,415 @@
         </li>
       </ol>
     </section>
-    <section class="shell section backstage" id="entregas" aria-labelledby="deliveries-title">
-      <div class="section-heading">
-        <p class="eyebrow"><b>12</b> Entregas da equipe</p>
-        <h2 id="deliveries-title">O que a equipe entregou de 14 a 19 de dezembro</h2>
-        <p>As entregas desses seis dias, da mais nova para a mais antiga. "Entregue" já foi aceita no projeto. "Em revisão" está pronta para a equipe conferir e ainda pode mudar.</p>
+    <section class="shell section backstage" id="arquivo-criador" aria-labelledby="archive-title">
+      <div class="section-heading"><h2 id="archive-title">Arquivo do criador de personagem</h2>
+        <p>Capturas de 16 a 28 de dezembro, feitas com os modelos do próprio jogo enquanto o criador era construído. A versão atual está na <a class="inline-link" href="./index.html#criacao">página inicial</a>.</p>
       </div>
-      <ol class="deliveries">
-        <li class="delivery">
-          <p class="delivery-when">19/12</p>
-          <div><h3>Nanbank V1</h3><p>O banco no celular e no caixa eletrônico, com o dinheiro guardado no servidor. Conferido no jogo em um PC, com um jogador simulado. <a class="inline-link" href="#nanbank">Ver os vídeos</a>.</p></div>
-          <span class="news-status" data-tone="ongoing">Em revisão</span>
-        </li>
-        <li class="delivery">
-          <p class="delivery-when">18/12</p>
-          <div><h3>Banco de dados do Nanbank</h3><p>As tabelas de contas e movimentações foram aprovadas, e os ajustes pedidos já foram feitos. O saldo não pode ficar negativo, e um pedido repetido não paga duas vezes.</p></div>
-          <span class="news-status" data-tone="ongoing">Em revisão</span>
-        </li>
-        <li class="delivery">
-          <p class="delivery-when">18/12</p>
-          <div><h3>Voz sem cortes</h3><p>A voz por proximidade não corta mais com o jogo lento. <a class="inline-link" href="#voz">Ouvir o antes e depois</a>.</p></div>
-          <span class="news-status" data-tone="game">No jogo de teste</span>
-        </li>
-        <li class="delivery">
-          <p class="delivery-when">17/12</p>
-          <div><h3>Pacote do servidor novo</h3><p>Junta o criador de personagem, o rosto natural e as roupas numa versão só, para o próximo servidor. Os testes automáticos passaram. Falta conferir tudo junto no jogo e em vários PCs.</p></div>
-          <span class="news-status" data-tone="ongoing">Em revisão</span>
-        </li>
-        <li class="delivery">
-          <p class="delivery-when">17/12</p>
-          <div><h3>Pesquisa de multiplayer</h3><p>Um estudo de como outros projetos resolvem scripts, sincronia e voz, feito com documentação pública. Serve de ideia: o código do NanVI é escrito do zero.</p></div>
-          <span class="news-status" data-tone="ongoing">Em revisão</span>
-        </li>
-        <li class="delivery">
-          <p class="delivery-when">17/12</p>
-          <div><h3>Nan-Hook 1.0.0 documentado</h3><p>O carregador próprio ganhou a documentação completa, para toda a equipe criar módulos sobre ele. O Nanbank é um deles.</p></div>
-          <span class="news-status" data-tone="ongoing">Em revisão</span>
-        </li>
-        <li class="delivery">
-          <p class="delivery-when">16/12</p>
-          <div><h3>Base dos scripts do servidor</h3><p>Scripts em Lua próprios do NanVI, com contas e registros num banco de dados. Passou nos testes sem o jogo.</p></div>
-          <span class="news-status" data-tone="ongoing">Em andamento</span>
-        </li>
-        <li class="delivery">
-          <p class="delivery-when">15 e 16/12</p>
-          <div><h3>Launcher 0.2.1 a 0.2.4</h3><p>Tema de Natal, ícone novo, atualização do launcher separada da atualização dos mods e um save próprio para o servidor. O save do jogador não é alterado.</p></div>
-          <span class="news-status" data-tone="done">Entregue</span>
-        </li>
-        <li class="delivery">
-          <p class="delivery-when">15/12</p>
-          <div><h3>Carros e assentos, v9.8</h3><p>Troca de banco com o carro andando, dano igual para todos e menos carros em dobro. Foram 11 rodadas no jogo em um PC. Falta a rodada com duas pessoas.</p></div>
-          <span class="news-status" data-tone="ongoing">Em revisão</span>
-        </li>
-        <li class="delivery">
-          <p class="delivery-when">14/12</p>
-          <div><h3>Cargos, VIP e passaportes</h3><p>Entraram no menu do NanVI. No <a class="inline-link" href="#nanbank">vídeo do kit VIP</a>, dá para ver a página funcionando no jogo de teste.</p></div>
-          <span class="news-status" data-tone="done">Entregue</span>
-        </li>
-        <li class="delivery">
-          <p class="delivery-when">14/12</p>
-          <div><h3>Memória do motor LARP 1.3.1</h3><p>Correções no uso da memória de vídeo e no preparo dos efeitos gráficos. Os 565 testes do motor passaram. Falta medir os quadros por segundo no jogo.</p></div>
-          <span class="news-status" data-tone="done">Entregue</span>
-        </li>
-      </ol>
-      <p class="evidence-note"><strong>O próximo passo é o mesmo para quase tudo:</strong> jogar com a equipe em vários PCs.</p>
+      <details class="archive"><summary>Abrir o arquivo completo</summary>
+        <div class="evidence creation" id="criador-28-12" aria-labelledby="creation-old-title">
+          <div class="evidence-heading">
+            <h3 id="creation-old-title">Criação de personagem</h3>
+            <p class="entry-date"><time datetime="2026-12-28">28 de dezembro</time> <span>· Capturas no jogo de teste</span></p>
+            <p>A ficha e o criador ganharam painéis claros e translúcidos, cantos arredondados e destaques em rosa. No teste local, a equipe passou pela ficha, personalizou o personagem e entrou na cidade. Em outra rodada, o Jason manteve o moicano em cinco entradas, e a Lucia voltou com o penteado escolhido.</p>
+            <p class="evidence-note">Esses testes foram feitos na sala local. As barras de pele do rosto ainda precisam de validação visível para os outros jogadores.</p>
+          </div>
+          <div class="evidence-grid">
+            <figure class="evidence-card wide" data-state="game">
+              <a class="evidence-zoom" href="./assets/novas-evidencias/criador-esculpir.webp" target="_blank" rel="noopener"><img src="./assets/novas-evidencias/criador-esculpir.webp" loading="lazy" width="1920" height="1061" alt="Controles do nariz à esquerda e resumo da aparência à direita, no criador de visual claro"></a>
+              <figcaption><strong>Esculpir o rosto</strong><span>A personagem fica no centro, entre os controles por região e o resumo da aparência.</span></figcaption>
+            </figure>
+            <figure class="evidence-card" data-state="game">
+              <a class="evidence-zoom" href="./assets/novas-evidencias/criador-ficha.webp" target="_blank" rel="noopener"><img src="./assets/novas-evidencias/criador-ficha.webp" loading="lazy" width="1920" height="1061" alt="Ficha Novo personagem preenchida no jogo de teste"></a>
+              <figcaption><strong>Ficha do personagem</strong><span>Nome, data de nascimento e nacionalidade antes de personalizar a aparência.</span></figcaption>
+            </figure>
+            <figure class="evidence-card" data-state="game">
+              <a class="evidence-zoom" href="./assets/novas-evidencias/criador-roupas.webp" target="_blank" rel="noopener"><img src="./assets/novas-evidencias/criador-roupas.webp" loading="lazy" width="1920" height="1061" alt="Grade de miniaturas de roupas, paleta de cores e peça vestida na personagem"></a>
+              <figcaption><strong>Roupas e cores</strong><span>As peças aparecem em miniaturas, e dá para conferir a roupa e a cor no personagem.</span></figcaption>
+            </figure>
+          </div>
+          <div class="evidence-heading" id="criacao-historico">
+            <h4>Capturas da fase anterior</h4>
+            <p>Em <time datetime="2026-12-21">21 de dezembro</time>, a equipe registrou as 82 barras em 10 regiões da cabeça. Nos pares abaixo, a Lucia é a mesma, com as barras alteradas em uma região de cada vez.</p>
+          </div>
+          <div class="evidence-grid">
+            <figure class="evidence-card wide" data-state="game">
+              <a class="evidence-zoom" href="./assets/evidencias/criacao/esculpir.webp" target="_blank" rel="noopener" aria-label="Abrir a imagem grande: Tela Esculpir do NanVI com as 7 barras do nariz ao lado da Lucia"><img src="./assets/evidencias/criacao/esculpir.webp" loading="lazy" width="1818" height="994" alt="Tela Esculpir do NanVI com as 7 barras do nariz ao lado da Lucia"></a>
+              <figcaption>
+                <span class="evidence-meta"><span class="evidence-topic">Interface de 21/12</span><span class="news-status">No jogo de teste</span></span>
+                <strong>Esculpir</strong>
+                <span>À esquerda, as barras de cada parte da cabeça. No meio, o personagem ao vivo. À direita, o resumo do que você já mudou. A roda do mouse aproxima, e o botão esquerdo gira o personagem. O aviso "só você" marca as barras que os outros jogadores ainda não veem.</span>
+              </figcaption>
+            </figure>
+            <figure class="evidence-card wide" data-state="game">
+              <div class="evidence-pair evidence-menu">
+                <div class="evidence-shot"><a class="evidence-zoom" href="./assets/evidencias/criacao/nariz-menos.webp" target="_blank" rel="noopener" aria-label="Abrir a imagem grande: Lucia com o nariz mudado: curto e fino"><img src="./assets/evidencias/criacao/nariz-menos.webp" loading="lazy" width="1240" height="994" alt="Lucia com o nariz mudado: curto e fino"></a><span>Curto e fino</span></div>
+                <div class="evidence-shot"><a class="evidence-zoom" href="./assets/evidencias/criacao/nariz-mais.webp" target="_blank" rel="noopener" aria-label="Abrir a imagem grande: Lucia com o nariz mudado: longo e largo"><img src="./assets/evidencias/criacao/nariz-mais.webp" loading="lazy" width="1240" height="994" alt="Lucia com o nariz mudado: longo e largo"></a><span>Longo e largo</span></div>
+              </div>
+              <figcaption>
+                <span class="evidence-meta"><span class="evidence-topic">Nariz · 7 barras</span><span class="news-status">No jogo de teste</span></span>
+                <strong>Nariz</strong>
+                <span>Tamanho, altura, ponte, calombo, largura das asas e a ponta, para a frente e para cima.</span>
+              </figcaption>
+            </figure>
+            <figure class="evidence-card wide" data-state="game">
+              <div class="evidence-pair evidence-menu">
+                <div class="evidence-shot"><a class="evidence-zoom" href="./assets/evidencias/criacao/queixo-menos.webp" target="_blank" rel="noopener" aria-label="Abrir a imagem grande: Lucia com o queixo e a mandíbula mudados: fino"><img src="./assets/evidencias/criacao/queixo-menos.webp" loading="lazy" width="1240" height="994" alt="Lucia com o queixo e a mandíbula mudados: fino"></a><span>Fino</span></div>
+                <div class="evidence-shot"><a class="evidence-zoom" href="./assets/evidencias/criacao/queixo-mais.webp" target="_blank" rel="noopener" aria-label="Abrir a imagem grande: Lucia com o queixo e a mandíbula mudados: largo"><img src="./assets/evidencias/criacao/queixo-mais.webp" loading="lazy" width="1240" height="994" alt="Lucia com o queixo e a mandíbula mudados: largo"></a><span>Largo</span></div>
+              </div>
+              <figcaption>
+                <span class="evidence-meta"><span class="evidence-topic">Queixo · 14 barras</span><span class="news-status">No jogo de teste</span></span>
+                <strong>Queixo e mandíbula</strong>
+                <span>Largura e canto da mandíbula, comprimento, largura, ponta e covinha do queixo.</span>
+              </figcaption>
+            </figure>
+            <figure class="evidence-card wide" data-state="game">
+              <div class="evidence-pair evidence-menu">
+                <div class="evidence-shot"><a class="evidence-zoom" href="./assets/evidencias/criacao/olhos-menos.webp" target="_blank" rel="noopener" aria-label="Abrir a imagem grande: Lucia com os olhos mudados: fechados"><img src="./assets/evidencias/criacao/olhos-menos.webp" loading="lazy" width="1240" height="994" alt="Lucia com os olhos mudados: fechados"></a><span>Fechados</span></div>
+                <div class="evidence-shot"><a class="evidence-zoom" href="./assets/evidencias/criacao/olhos-mais.webp" target="_blank" rel="noopener" aria-label="Abrir a imagem grande: Lucia com os olhos mudados: abertos"><img src="./assets/evidencias/criacao/olhos-mais.webp" loading="lazy" width="1240" height="994" alt="Lucia com os olhos mudados: abertos"></a><span>Abertos</span></div>
+              </div>
+              <figcaption>
+                <span class="evidence-meta"><span class="evidence-topic">Olhos · 11 barras</span><span class="news-status">No jogo de teste</span></span>
+                <strong>Olhos</strong>
+                <span>Tamanho, distância, altura, inclinação, pálpebras, bolsas, olheiras, íris e pupila.</span>
+              </figcaption>
+            </figure>
+            <figure class="evidence-card wide" data-state="game">
+              <div class="evidence-pair evidence-menu">
+                <div class="evidence-shot"><a class="evidence-zoom" href="./assets/evidencias/criacao/sobrancelhas-menos.webp" target="_blank" rel="noopener" aria-label="Abrir a imagem grande: Lucia com as sobrancelhas mudadas: baixas"><img src="./assets/evidencias/criacao/sobrancelhas-menos.webp" loading="lazy" width="1240" height="994" alt="Lucia com as sobrancelhas mudadas: baixas"></a><span>Baixas</span></div>
+                <div class="evidence-shot"><a class="evidence-zoom" href="./assets/evidencias/criacao/sobrancelhas-mais.webp" target="_blank" rel="noopener" aria-label="Abrir a imagem grande: Lucia com as sobrancelhas mudadas: altas"><img src="./assets/evidencias/criacao/sobrancelhas-mais.webp" loading="lazy" width="1240" height="994" alt="Lucia com as sobrancelhas mudadas: altas"></a><span>Altas</span></div>
+              </div>
+              <figcaption>
+                <span class="evidence-meta"><span class="evidence-topic">Sobrancelhas · 4 barras</span><span class="news-status">No jogo de teste</span></span>
+                <strong>Sobrancelhas</strong>
+                <span>Altura, início, fim e quanto o arco avança.</span>
+              </figcaption>
+            </figure>
+            <figure class="evidence-card wide" data-state="game">
+              <div class="evidence-pair evidence-menu">
+                <div class="evidence-shot"><a class="evidence-zoom" href="./assets/evidencias/criacao/macas-menos.webp" target="_blank" rel="noopener" aria-label="Abrir a imagem grande: Lucia com as maçãs do rosto mudadas: cavadas"><img src="./assets/evidencias/criacao/macas-menos.webp" loading="lazy" width="1240" height="994" alt="Lucia com as maçãs do rosto mudadas: cavadas"></a><span>Cavadas</span></div>
+                <div class="evidence-shot"><a class="evidence-zoom" href="./assets/evidencias/criacao/macas-mais.webp" target="_blank" rel="noopener" aria-label="Abrir a imagem grande: Lucia com as maçãs do rosto mudadas: cheias"><img src="./assets/evidencias/criacao/macas-mais.webp" loading="lazy" width="1240" height="994" alt="Lucia com as maçãs do rosto mudadas: cheias"></a><span>Cheias</span></div>
+              </div>
+              <figcaption>
+                <span class="evidence-meta"><span class="evidence-topic">Maçãs · 8 barras</span><span class="news-status">No jogo de teste</span></span>
+                <strong>Maçãs e bochechas</strong>
+                <span>Maçãs para fora, para a frente e para cima, bochecha cheia ou cavada.</span>
+              </figcaption>
+            </figure>
+            <figure class="evidence-card wide" data-state="game">
+              <div class="evidence-pair evidence-menu">
+                <div class="evidence-shot"><a class="evidence-zoom" href="./assets/evidencias/criacao/boca-menos.webp" target="_blank" rel="noopener" aria-label="Abrir a imagem grande: Lucia com a boca mudada: lábios finos"><img src="./assets/evidencias/criacao/boca-menos.webp" loading="lazy" width="1240" height="994" alt="Lucia com a boca mudada: lábios finos"></a><span>Lábios finos</span></div>
+                <div class="evidence-shot"><a class="evidence-zoom" href="./assets/evidencias/criacao/boca-mais.webp" target="_blank" rel="noopener" aria-label="Abrir a imagem grande: Lucia com a boca mudada: lábios cheios"><img src="./assets/evidencias/criacao/boca-mais.webp" loading="lazy" width="1240" height="994" alt="Lucia com a boca mudada: lábios cheios"></a><span>Lábios cheios</span></div>
+              </div>
+              <figcaption>
+                <span class="evidence-meta"><span class="evidence-topic">Boca · 16 barras</span><span class="news-status">No jogo de teste</span></span>
+                <strong>Boca e lábios</strong>
+                <span>Largura da boca, lábio de cima e de baixo, cada um com volume e altura, cantos, arco do cupido e o sulco acima do lábio.</span>
+              </figcaption>
+            </figure>
+            <figure class="evidence-card wide" data-state="game">
+              <div class="evidence-pair evidence-menu">
+                <div class="evidence-shot"><a class="evidence-zoom" href="./assets/evidencias/criacao/testa-menos.webp" target="_blank" rel="noopener" aria-label="Abrir a imagem grande: Lucia com a testa mudada: reta"><img src="./assets/evidencias/criacao/testa-menos.webp" loading="lazy" width="1240" height="994" alt="Lucia com a testa mudada: reta"></a><span>Reta</span></div>
+                <div class="evidence-shot"><a class="evidence-zoom" href="./assets/evidencias/criacao/testa-mais.webp" target="_blank" rel="noopener" aria-label="Abrir a imagem grande: Lucia com a testa mudada: saliente"><img src="./assets/evidencias/criacao/testa-mais.webp" loading="lazy" width="1240" height="994" alt="Lucia com a testa mudada: saliente"></a><span>Saliente</span></div>
+              </div>
+              <figcaption>
+                <span class="evidence-meta"><span class="evidence-topic">Testa · 3 barras</span><span class="news-status">No jogo de teste</span></span>
+                <strong>Testa</strong>
+                <span>Testa saliente ou reta, têmporas e o osso entre as sobrancelhas.</span>
+              </figcaption>
+            </figure>
+            <figure class="evidence-card wide" data-state="game">
+              <div class="evidence-pair evidence-menu">
+                <div class="evidence-shot"><a class="evidence-zoom" href="./assets/evidencias/criacao/orelhas-menos.webp" target="_blank" rel="noopener" aria-label="Abrir a imagem grande: Lucia com as orelhas mudadas: pequenas"><img src="./assets/evidencias/criacao/orelhas-menos.webp" loading="lazy" width="1240" height="994" alt="Lucia com as orelhas mudadas: pequenas"></a><span>Pequenas</span></div>
+                <div class="evidence-shot"><a class="evidence-zoom" href="./assets/evidencias/criacao/orelhas-mais.webp" target="_blank" rel="noopener" aria-label="Abrir a imagem grande: Lucia com as orelhas mudadas: grandes"><img src="./assets/evidencias/criacao/orelhas-mais.webp" loading="lazy" width="1240" height="994" alt="Lucia com as orelhas mudadas: grandes"></a><span>Grandes</span></div>
+              </div>
+              <figcaption>
+                <span class="evidence-meta"><span class="evidence-topic">Orelhas · 8 barras</span><span class="news-status">No jogo de teste</span></span>
+                <strong>Orelhas</strong>
+                <span>Tamanho, abertura, altura, lóbulo e a ponta de cima.</span>
+              </figcaption>
+            </figure>
+            <figure class="evidence-card wide" data-state="game">
+              <div class="evidence-pair evidence-menu">
+                <div class="evidence-shot"><a class="evidence-zoom" href="./assets/evidencias/criacao/rosto-a.webp" target="_blank" rel="noopener" aria-label="Abrir a imagem grande: A Lucia com um rosto mais largo"><img src="./assets/evidencias/criacao/rosto-a.webp" loading="lazy" width="1240" height="994" alt="A Lucia com um rosto mais largo"></a><span>Rosto A</span></div>
+                <div class="evidence-shot"><a class="evidence-zoom" href="./assets/evidencias/criacao/rosto-b.webp" target="_blank" rel="noopener" aria-label="Abrir a imagem grande: A Lucia com um rosto mais fino"><img src="./assets/evidencias/criacao/rosto-b.webp" loading="lazy" width="1240" height="994" alt="A Lucia com um rosto mais fino"></a><span>Rosto B</span></div>
+              </div>
+              <figcaption>
+                <span class="evidence-meta"><span class="evidence-topic">Tudo junto</span><span class="news-status">No jogo de teste</span></span>
+                <strong>Duas pessoas, a mesma cabeça de base</strong>
+                <span>Nenhum rosto pronto foi escolhido aqui. Os rostos A e B saíram só das barras, com o mesmo cabelo e a mesma pele.</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="evidence-heading evidence-sub" id="fotos-das-pecas">
+            <h3>Cada peça com foto, antes de clicar</h3>
+            <p>As fotos da grade são tiradas por nós, dentro do próprio jogo, com a peça vestida. Elas ainda estão sendo feitas: aqui estão só telas em que já aparecem, e a peça sem foto mostra um ícone no lugar.</p>
+          </div>
+          <div class="evidence-grid">
+            <figure class="evidence-card wide" data-state="ongoing">
+              <a class="evidence-zoom" href="./assets/evidencias/criacao/grade-m-cabelo.webp" target="_blank" rel="noopener" aria-label="Abrir a imagem grande: Grade de cabelos do Jason no menu do NanVI, com a foto de uma trança ampliada ao lado"><img src="./assets/evidencias/criacao/grade-m-cabelo.webp" loading="lazy" width="1818" height="994" alt="Grade de cabelos do Jason no menu do NanVI, com a foto de uma trança ampliada ao lado"></a>
+              <figcaption>
+                <span class="evidence-meta"><span class="evidence-topic">Jason · 278 cabelos</span><span class="news-status">Em desenvolvimento</span></span>
+                <strong>Passe o mouse e veja a peça de perto</strong>
+                <span>A foto cresce ao lado do personagem antes de você escolher. Embaixo ficam as cores.</span>
+              </figcaption>
+            </figure>
+            <figure class="evidence-card" data-state="ongoing">
+              <a class="evidence-zoom" href="./assets/evidencias/criacao/grade-f-cabelo.webp" target="_blank" rel="noopener" aria-label="Abrir a imagem grande: Grade de cabelos da Lucia no menu do NanVI, com tranças e lenço vestidos"><img src="./assets/evidencias/criacao/grade-f-cabelo.webp" loading="lazy" width="2056" height="994" alt="Grade de cabelos da Lucia no menu do NanVI, com tranças e lenço vestidos"></a>
+              <figcaption>
+                <span class="evidence-meta"><span class="evidence-topic">Lucia · 289 cabelos</span><span class="news-status">Em desenvolvimento</span></span>
+                <strong>Cabelo</strong>
+                <span>O cabelo escolhido já aparece na Lucia, e a peça que muda de cor mostra as opções dela.</span>
+              </figcaption>
+            </figure>
+            <figure class="evidence-card" data-state="ongoing">
+              <a class="evidence-zoom" href="./assets/evidencias/criacao/grade-f-maquiagem.webp" target="_blank" rel="noopener" aria-label="Abrir a imagem grande: Grade de maquiagens da Lucia no menu do NanVI"><img src="./assets/evidencias/criacao/grade-f-maquiagem.webp" loading="lazy" width="2056" height="994" alt="Grade de maquiagens da Lucia no menu do NanVI"></a>
+              <figcaption>
+                <span class="evidence-meta"><span class="evidence-topic">Lucia · 69 maquiagens</span><span class="news-status">Em desenvolvimento</span></span>
+                <strong>Maquiagem</strong>
+                <span>Cada foto mostra a maquiagem no rosto. Batom, cílios, delineador, sombra e blush ficam separados.</span>
+              </figcaption>
+            </figure>
+            <figure class="evidence-card" data-state="ongoing">
+              <a class="evidence-zoom" href="./assets/evidencias/criacao/grade-f-brincos.webp" target="_blank" rel="noopener" aria-label="Abrir a imagem grande: Grade de brincos da Lucia no menu do NanVI"><img src="./assets/evidencias/criacao/grade-f-brincos.webp" loading="lazy" width="2056" height="994" alt="Grade de brincos da Lucia no menu do NanVI"></a>
+              <figcaption>
+                <span class="evidence-meta"><span class="evidence-topic">Lucia · 34 brincos</span><span class="news-status">Em desenvolvimento</span></span>
+                <strong>Brincos e acessórios</strong>
+                <span>Brincos, colares, óculos, chapéus e o resto dos acessórios, cada um na sua aba.</span>
+              </figcaption>
+            </figure>
+            <figure class="evidence-card" data-state="ongoing">
+              <a class="evidence-zoom" href="./assets/evidencias/criacao/grade-m-barba.webp" target="_blank" rel="noopener" aria-label="Abrir a imagem grande: Grade de barbas do Jason no menu do NanVI"><img src="./assets/evidencias/criacao/grade-m-barba.webp" loading="lazy" width="1818" height="994" alt="Grade de barbas do Jason no menu do NanVI"></a>
+              <figcaption>
+                <span class="evidence-meta"><span class="evidence-topic">Jason · 126 barbas</span><span class="news-status">Em desenvolvimento</span></span>
+                <strong>Barba</strong>
+                <span>A barba tem aba própria no Jason, com a cor separada da do cabelo.</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="only-nanvi" aria-labelledby="only-title">
+            <h4 id="only-title">O que a equipe documentou em 21/12</h4>
+            <ul>
+              <li><b>82 barras só para a cabeça</b>, em 10 regiões, dentro de um criador feito para jogar online.</li>
+              <li><b>Limites medidos nos rostos do jogo.</b> A faixa das barras da pele saiu das próprias cabeças do jogo, para o rosto continuar com cara de gente.</li>
+              <li><b>Um lado de cada vez.</b> Com a Simetria desligada, as partes que vêm em par ganham uma barra para cada lado.</li>
+              <li><b>Cada personagem guarda o seu.</b> Trocar de personagem não mistura os rostos, e um personagem novo começa do zero.</li>
+              <li><b>Sortear e voltar.</b> O sorteio monta um rosto novo com as barras, e o Zero devolve exatamente o de antes.</li>
+              <li><b>Caiu no meio? Continua.</b> Se o jogo fechar durante a criação, o personagem pela metade reabre de onde parou.</li>
+            </ul>
+            <p class="evidence-note"><strong>Ainda falta:</strong> as barras da pele, como nariz e testa, por enquanto só aparecem para quem criou o personagem. A sincronização dessas alterações ainda precisa ser validada.</p>
+          </div>
+        </div>
+
+
+        <div class="evidence" id="evidencias" aria-labelledby="evidence-title">
+          <div class="evidence-heading">
+            <h3 id="evidence-title">Visto no jogo de teste</h3>
+            <p>Capturas de 16 e 17 de dezembro, no jogo de teste em um PC (LARP 1.3.1), com o menu NanVI aberto. Cada legenda diz o que a imagem mostra e até onde o teste foi. Estas novidades ainda não chegaram à sala.</p>
+          </div>
+          <div class="evidence-grid">
+            <figure class="evidence-card" data-state="game">
+              <img src="./assets/evidencias/rosto/rosto-personalizado-menu.webp" loading="lazy" width="919" height="517" alt="Criador do NanVI no jogo, aba Rosto personalizado, com a barra Largura da mandíbula em +100% no Jason">
+              <figcaption>
+                <span class="evidence-meta"><span class="evidence-topic">Rosto</span><span class="news-status">No jogo de teste</span></span>
+                <strong>Aba Rosto personalizado</strong>
+                <span>Barras por região (cabeça, olhos, orelhas, bochechas, mandíbula, queixo, boca e pescoço) no Jason e na Lucia. Na foto, a largura da mandíbula está em +100%. Uma cópia do personagem, montada pelo mesmo caminho das cópias dos outros jogadores, também recebeu o rosto.</span>
+              </figcaption>
+            </figure>
+            <figure class="evidence-card" data-state="game">
+              <div class="evidence-pair">
+                <div class="evidence-shot"><img src="./assets/evidencias/rosto/sem-barba-antes.webp" loading="lazy" width="577" height="517" alt="Jason no criador com a barba do personagem"><span>Com barba</span></div>
+                <div class="evidence-shot"><img src="./assets/evidencias/rosto/sem-barba-depois.webp" loading="lazy" width="577" height="517" alt="O mesmo Jason com a opção Sem barba ligada"><span>Sem barba</span></div>
+              </div>
+              <figcaption>
+                <span class="evidence-meta"><span class="evidence-topic">Rosto</span><span class="news-status">No jogo de teste</span></span>
+                <strong>Sem barba</strong>
+                <span>Opção nova do Jason: tira a barba, o bigode e a barba por fazer do personagem. A troca leva alguns segundos para aparecer.</span>
+              </figcaption>
+            </figure>
+            <figure class="evidence-card" data-state="game">
+              <div class="evidence-pair">
+                <div class="evidence-shot"><img src="./assets/evidencias/corpo/corpo-jason-personagem.webp" loading="lazy" width="540" height="517" alt="Jason com o corpo original do personagem"><span>Personagem</span></div>
+                <div class="evidence-shot"><img src="./assets/evidencias/corpo/corpo-jason-maximo.webp" loading="lazy" width="540" height="517" alt="Jason com todas as barras do corpo no máximo"><span>Tudo no máximo</span></div>
+              </div>
+              <figcaption>
+                <span class="evidence-meta"><span class="evidence-topic">Corpo</span><span class="news-status">No jogo de teste</span></span>
+                <strong>Aba Corpo personalizado</strong>
+                <span>Altura, gordura, músculo e cada parte do corpo. Os máximos e os mínimos foram calibrados no jogo para o corpo continuar o de uma pessoa e não atravessar a roupa. Conferido no Jason e na Lucia.</span>
+              </figcaption>
+            </figure>
+            <figure class="evidence-card" data-state="test">
+              <div class="evidence-pair">
+                <div class="evidence-shot"><img src="./assets/evidencias/pele-do-rosto/nariz-jason-antes.webp" loading="lazy" width="577" height="517" alt="Gêmeo do Jason de perfil, com o nariz original"><span>Antes</span></div>
+                <div class="evidence-shot"><img src="./assets/evidencias/pele-do-rosto/nariz-jason-depois.webp" loading="lazy" width="577" height="517" alt="O mesmo gêmeo do Jason de perfil, com o nariz 15 mm mais à frente"><span>Nariz +15 mm</span></div>
+              </div>
+              <figcaption>
+                <span class="evidence-meta"><span class="evidence-topic">Pele do rosto</span><span class="news-status">Em teste</span></span>
+                <strong>A pele do rosto de cada personagem</strong>
+                <span>Uma cópia própria da pele do rosto levou o nariz de um gêmeo do Jason 15 mm à frente. O personagem ao lado não muda. É o caminho para nariz, testa e boca, que os ossos não alcançam.</span>
+              </figcaption>
+            </figure>
+            <figure class="evidence-card" data-state="test">
+              <div class="evidence-pair">
+                <div class="evidence-shot"><img src="./assets/evidencias/pele-do-rosto/nariz-lucia-antes.webp" loading="lazy" width="577" height="517" alt="Gêmea da Lucia de perfil, com o nariz original"><span>Antes</span></div>
+                <div class="evidence-shot"><img src="./assets/evidencias/pele-do-rosto/nariz-lucia-depois.webp" loading="lazy" width="577" height="517" alt="A mesma gêmea da Lucia de perfil, com o nariz 15 mm mais à frente"><span>Nariz +15 mm</span></div>
+              </div>
+              <figcaption>
+                <span class="evidence-meta"><span class="evidence-topic">Pele do rosto</span><span class="news-status">Em teste</span></span>
+                <strong>O mesmo na Lucia</strong>
+                <span>A mudança aparece de frente, de lado e de longe. Numa sessão de 200 trocas seguidas, o jogo não falhou nem acumulou memória. Ainda não vai para os outros jogadores.</span>
+              </figcaption>
+            </figure>
+            <figure class="evidence-card" data-state="test">
+              <video controls muted loop playsinline preload="none" width="960" height="516" poster="./assets/evidencias/pele-do-rosto/liga-desliga-jason.webp" aria-label="Vídeo de 12 segundos: a cópia da pele do rosto ligada e desligada no gêmeo do Jason">
+                <source src="./assets/evidencias/pele-do-rosto/liga-desliga-jason.mp4" type="video/mp4">
+              </video>
+              <figcaption>
+                <span class="evidence-meta"><span class="evidence-topic">Pele do rosto · vídeo</span><span class="news-status">Em teste</span></span>
+                <strong>Liga e desliga, Jason</strong>
+                <span>A cópia da pele ligada e desligada no mesmo gêmeo, com a mesma câmera: o nariz muda e volta. 12 segundos, sem som.</span>
+              </figcaption>
+            </figure>
+            <figure class="evidence-card" data-state="test">
+              <video controls muted loop playsinline preload="none" width="960" height="516" poster="./assets/evidencias/pele-do-rosto/liga-desliga-lucia.webp" aria-label="Vídeo de 8 segundos: a cópia da pele do rosto ligada e desligada na gêmea da Lucia">
+                <source src="./assets/evidencias/pele-do-rosto/liga-desliga-lucia.mp4" type="video/mp4">
+              </video>
+              <figcaption>
+                <span class="evidence-meta"><span class="evidence-topic">Pele do rosto · vídeo</span><span class="news-status">Em teste</span></span>
+                <strong>Liga e desliga, Lucia</strong>
+                <span>Com a câmera presa ao rosto da gêmea, o nariz muda com clareza. A Lucia de trás é a própria jogadora e não muda. 8 segundos, sem som.</span>
+              </figcaption>
+            </figure>
+            <figure class="evidence-card" data-state="test">
+              <div class="evidence-pair">
+                <div class="evidence-shot"><img src="./assets/evidencias/rosto-natural/nariz-jason-antes.webp" loading="lazy" width="577" height="517" alt="Jason de perfil no jogo de teste, com o nariz do personagem"><span>Antes</span></div>
+                <div class="evidence-shot"><img src="./assets/evidencias/rosto-natural/nariz-jason-depois.webp" loading="lazy" width="577" height="517" alt="O mesmo Jason de perfil, com o nariz mais curto e a ponta para cima pelo rosto natural"><span>Rosto natural</span></div>
+              </div>
+              <figcaption>
+                <span class="evidence-meta"><span class="evidence-topic">Rosto natural</span><span class="news-status">Em teste</span></span>
+                <strong>Nariz pelo rosto natural, Jason</strong>
+                <span>Em 17/12, as dez frentes de ajuste do rosto feitas sem o jogo viraram uma tabela só, conferida no jogo de teste. Aqui o nariz vai para trás e a ponta sobe, no fim da faixa nova, no próprio jogador. O ponto escuro junto ao lábio é a dobradiça da porta ao fundo.</span>
+              </figcaption>
+            </figure>
+            <figure class="evidence-card" data-state="test">
+              <div class="evidence-pair">
+                <div class="evidence-shot"><img src="./assets/evidencias/rosto-natural/nariz-lucia-antes.webp" loading="lazy" width="577" height="517" alt="Lucia de perfil no jogo de teste, com o nariz da personagem"><span>Antes</span></div>
+                <div class="evidence-shot"><img src="./assets/evidencias/rosto-natural/nariz-lucia-depois.webp" loading="lazy" width="577" height="517" alt="A mesma Lucia de perfil, com o nariz mudado pelo rosto natural"><span>Rosto natural</span></div>
+              </div>
+              <figcaption>
+                <span class="evidence-meta"><span class="evidence-topic">Rosto natural</span><span class="news-status">Em teste</span></span>
+                <strong>O mesmo na Lucia</strong>
+                <span>Na rodada, 36 blocos de teste rodaram sem nenhum ficar sem resposta, e o jogo devolveu todas as 772 cópias de malha que fez. A pele do rosto ainda muda só para quem está jogando; para os outros jogadores, fica desligada.</span>
+              </figcaption>
+            </figure>
+            <figure class="evidence-card" data-state="test">
+              <div class="evidence-pair">
+                <div class="evidence-shot"><img src="./assets/evidencias/rosto-natural/formatos-jason-antes.webp" loading="lazy" width="577" height="517" alt="Jason de frente no jogo de teste, com o rosto do personagem"><span>Antes</span></div>
+                <div class="evidence-shot"><img src="./assets/evidencias/rosto-natural/formatos-jason-depois.webp" loading="lazy" width="577" height="517" alt="O mesmo Jason de frente com um formato de rosto inteiro tirado dos rostos reais do jogo"><span>Outro formato</span></div>
+              </div>
+              <figcaption>
+                <span class="evidence-meta"><span class="evidence-topic">Rosto natural</span><span class="news-status">Só no laboratório</span></span>
+                <strong>Formatos de rosto inteiro</strong>
+                <span>Os 60 formatos tirados de 1.581 cabeças do jogo mudam o rosto todo de uma vez e já fazem outra pessoa. Em combinações aleatórias, ainda quebram nos lábios e nas pálpebras, então seguem só no laboratório até ganharem um conserto próprio.</span>
+              </figcaption>
+            </figure>
+            <figure class="evidence-card" data-state="extra">
+              <img class="evidence-chart" src="./assets/evidencias/bastidores/mapa-da-malha-jason.webp" loading="lazy" width="880" height="520" alt="Gráfico da malha da cabeça do Jason, de frente e de perfil, com cada região do rosto numa cor">
+              <figcaption>
+                <span class="evidence-meta"><span class="evidence-topic">Bastidores</span><span class="news-status">Bastidores</span></span>
+                <strong>O mapa do rosto</strong>
+                <span>As regiões da malha da cabeça do Jason (testa, sobrancelha, olho, nariz, boca, queixo, pescoço), lidas do próprio jogo. É a base das barras da pele do rosto. <a class="inline-link" href="#mapeamento">Veja o mapeamento completo</a>.</span>
+              </figcaption>
+            </figure>
+          </div>
+          <p class="evidence-note"><strong>Ainda falta:</strong> conferir o rosto e o corpo novos numa partida em vários PCs e levar a pele do rosto para os outros jogadores, que já existe, mas fica desligada até ser testada em vários PCs.</p>
+        </div>
+
+        <div class="evidence mapping" id="mapeamento" aria-labelledby="mapping-title">
+          <div class="evidence-heading">
+            <h3 id="mapping-title">Mapeamento dos personagens</h3>
+            <p>Antes de mexer no rosto, a gente leu a cabeça do Jason e da Lucia direto dos arquivos do jogo: cada ponto da malha, os ossos que seguram a pele e as bordas que não podem abrir. Os três gráficos saem dessa leitura; as fotos mostram o mapa e os ossos funcionando no jogo de teste. Em 17/12 entraram dois gráficos novos: onde cada barra desfigura a pele e a cópia de um rosto real. A história completa, passo a passo, está mais acima, nesta página.</p>
+          </div>
+          <div class="evidence-grid">
+            <figure class="evidence-card wide" data-state="extra">
+              <img class="evidence-chart" src="./assets/evidencias/bastidores/mapa-regioes-jason-lucia.webp" loading="lazy" width="1600" height="820" alt="Malha da cabeça do Jason e da Lucia, de frente e de perfil, com testa, sobrancelhas, olhos, maçãs, bochechas, nariz, boca, queixo, mandíbula, orelhas e pescoço em cores diferentes">
+              <figcaption>
+                <span class="evidence-meta"><span class="evidence-topic">Regiões da pele</span><span class="news-status">Bastidores</span></span>
+                <strong>Cada parte do rosto tem um nome</strong>
+                <span>Cerca de 6.600 pontos por cabeça, separados em 12 regiões e dezenas de áreas menores (ponta do nariz, asa, lábio de cima, pálpebra...). Em cinza fica o couro cabeludo e o que não entrou em nenhuma região. É com este mapa que cada barra da pele do rosto sabe o que puxar.</span>
+              </figcaption>
+            </figure>
+            <figure class="evidence-card wide" data-state="extra">
+              <img class="evidence-chart" src="./assets/evidencias/bastidores/mapa-ossos-jason-lucia.webp" loading="lazy" width="1600" height="820" alt="Malha da cabeça do Jason e da Lucia colorida pelo osso que mais segura cada ponto: orelhas, mandíbula, queixo, garganta, pescoço e nuca coloridos; o rosto quase todo em cinza">
+              <figcaption>
+                <span class="evidence-meta"><span class="evidence-topic">Ossos</span><span class="news-status">Bastidores</span></span>
+                <strong>Por que só os ossos não bastam</strong>
+                <span>O Jason tem 670 ossos e a Lucia 727, mas quase toda a pele do rosto (nariz, olhos, sobrancelhas, testa) segue um osso só: o da cabeça inteira. Os ossos próprios ficam nas orelhas, na mandíbula, no queixo, na boca e no pescoço. Por isso o menu mexe essas partes pelos ossos, e o nariz e a testa precisaram da cópia da pele.</span>
+              </figcaption>
+            </figure>
+            <figure class="evidence-card wide" data-state="extra">
+              <img class="evidence-chart" src="./assets/evidencias/bastidores/mapa-costuras-jason-lucia.webp" loading="lazy" width="1600" height="820" alt="Malha da cabeça do Jason e da Lucia com as costuras marcadas: linha do cabelo, borda do pescoço, interior e fundo da boca, linha dos lábios, margem dos olhos e interior das narinas">
+              <figcaption>
+                <span class="evidence-meta"><span class="evidence-topic">Costuras</span><span class="news-status">Bastidores</span></span>
+                <strong>Onde a pele não pode abrir</strong>
+                <span>São os pontos em que a cabeça encosta em outra peça ou se dobra para dentro: o cabelo, o corpo, os dentes, o globo dos olhos, as narinas. Se só um lado mexe, aparece um buraco. A linha do cabelo é estimada, porque o cabelo é uma peça à parte.</span>
+              </figcaption>
+            </figure>
+            <figure class="evidence-card wide" data-state="extra">
+              <img class="evidence-chart" src="./assets/evidencias/bastidores/onde-desfigura-jason.webp" loading="lazy" width="1178" height="784" alt="Duas cabeças do Jason de frente coloridas por uma nota de naturalidade, de vermelho a verde: antes, testa, sobrancelhas e olhos em vermelho; com os pesos novos, quase tudo em verde e amarelo">
+              <figcaption>
+                <span class="evidence-meta"><span class="evidence-topic">Naturalidade</span><span class="news-status">Bastidores</span></span>
+                <strong>Onde a pele desfigura</strong>
+                <span>Cada ponto da cabeça do Jason ganha uma nota: a pior entre as 40 barras da pele, cada uma sozinha no mínimo e no máximo. Vermelho é onde a pele já desfigura; verde, onde continua natural. Com os pesos novos, que espalham a mudança pelos vizinhos como a pele acompanha o osso, a maior parte do vermelho some. Gráfico gerado sem o jogo.</span>
+              </figcaption>
+            </figure>
+            <figure class="evidence-card wide" data-state="extra">
+              <img class="evidence-chart" src="./assets/evidencias/bastidores/copiar-rosto-real-jason.webp" loading="lazy" width="1072" height="772" alt="Dois rostos de personagens do jogo, sem textura, e ao lado a cabeça do Jason ajustada a cada um com as barras de antes, as barras naturais e os 60 formatos">
+              <figcaption>
+                <span class="evidence-meta"><span class="evidence-topic">Rostos reais</span><span class="news-status">Bastidores</span></span>
+                <strong>Dá para copiar um rosto real?</strong>
+                <span>À esquerda, dois personagens do jogo que ficaram fora da base; ao lado, a cabeça do Jason ajustada a cada um. Com as barras de antes, a cópia desfigura (4 a 5 mm de erro, em média). Com as barras naturais, melhora (2,5 a 3 mm). Com os 60 formatos, fica a cerca de 1,5 mm do original. Por enquanto é só sem o jogo e no laboratório.</span>
+              </figcaption>
+            </figure>
+            <figure class="evidence-card" data-state="test">
+              <img src="./assets/evidencias/bastidores/regioes-no-gemeo-jason.webp" loading="lazy" width="1600" height="900" alt="Nove capturas do gêmeo do Jason de frente, 3/4 e perfil, com queixo, testa, boca e ponta do nariz mexidos um de cada vez">
+              <figcaption>
+                <span class="evidence-meta"><span class="evidence-topic">Mapa no jogo</span><span class="news-status">Em teste</span></span>
+                <strong>Uma região de cada vez, Jason</strong>
+                <span>Queixo, testa, boca e ponta do nariz mexidos sozinhos pelo mapa, de 6 a 10 mm, no gêmeo do Jason em primeiro plano, com uma foto de perfil antes para comparar. Teste de 16 de dezembro, fora do pacote da sala.</span>
+              </figcaption>
+            </figure>
+            <figure class="evidence-card" data-state="test">
+              <img src="./assets/evidencias/bastidores/regioes-no-gemeo-lucia.webp" loading="lazy" width="1600" height="900" alt="Nove capturas da gêmea da Lucia de frente, 3/4 e perfil, com queixo, testa, boca e ponta do nariz mexidos um de cada vez">
+              <figcaption>
+                <span class="evidence-meta"><span class="evidence-topic">Mapa no jogo</span><span class="news-status">Em teste</span></span>
+                <strong>Uma região de cada vez, Lucia</strong>
+                <span>O mesmo teste na gêmea da Lucia: a mudança fica só na gêmea, e a Lucia da jogadora não muda. Ainda não vai para os outros jogadores.</span>
+              </figcaption>
+            </figure>
+            <figure class="evidence-card wide" data-state="game">
+              <img src="./assets/evidencias/bastidores/controles-por-osso-lucia.webp" loading="lazy" width="1600" height="745" alt="Grade com 21 capturas da Lucia, cada uma com um controle do rosto no mínimo ou no máximo: altura, avanço e largura da boca, lábios, ângulo da mandíbula e orelhas">
+              <figcaption>
+                <span class="evidence-meta"><span class="evidence-topic">Ossos no jogo</span><span class="news-status">No jogo de teste</span></span>
+                <strong>Os controles por osso, do mínimo ao máximo</strong>
+                <span>Boca, lábios, ângulo da mandíbula e orelhas da Lucia, cada controle num extremo (m100 é o mínimo, p100 o máximo). Nos extremos aparecem exageros, como os dentes à mostra; esses testes serviram para ajustar os limites do menu.</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </details>
     </section>
   </main>
 
   <footer class="shell site-footer">
     <a class="brand" href="./" aria-label="Voltar à página inicial do NanVI"><img src="./assets/nanvi.webp" width="185" height="82" alt="NanVI"></a>
     <p>Projeto independente da comunidade NanVI.</p>
-    <a href="./#evidencias">Ver as capturas do jogo de teste</a>
+    <a href="#evidencias">Ver as capturas do jogo de teste</a>
   </footer>
   </div>
 </body>
 </html>
+
+
+
